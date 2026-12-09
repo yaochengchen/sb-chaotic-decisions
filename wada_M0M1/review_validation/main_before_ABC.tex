@@ -1,0 +1,1101 @@
+% =============================================================================
+%  geodesic / SB paper -- working draft v0.5 (2026-10-31)
+%  Target: Chaos (AIP) or Phys. Rev. E.  Compile: pdflatex main; bibtex main; pdflatex main x2
+%  Red [TBD: ...] boxes mark numbers, figures and checks still to be filled in.
+%  Figures are read from figs/ (made by wada_M0M1/make_figures.py); a framed placeholder is printed if absent.
+% =============================================================================
+\documentclass[aip,chaos,reprint,amsmath,amssymb]{revtex4-2}
+\usepackage{graphicx}
+\usepackage{bm}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+\newcommand{\TBD}[1]{\textcolor{red}{\textbf{[TBD:} #1\textbf{]}}}
+\renewcommand{\Re}{\operatorname{Re}}
+\renewcommand{\Im}{\operatorname{Im}}
+\newcommand{\Tr}{T_{\mathrm{r}}}            % ramp time
+\newcommand{\epsstar}{\varepsilon_*}
+\newcommand{\Wv}{W_{\mathrm{v}}}
+% \figfile[fraction of \linewidth]{path}: the figure if the file exists, else a framed placeholder
+\newcommand{\figfile}[2][1]{%
+  \IfFileExists{#2}{\includegraphics[width=#1\linewidth]{#2}}%
+  {\fbox{\parbox{\dimexpr#1\linewidth-2\fboxsep-2\fboxrule\relax}{\centering\scriptsize
+   \nolinkurl{#2}\\[2pt]\textcolor{red}{(figure to be produced)}}}}}
+
+\begin{document}
+
+\title[Chaotic decisions in simulated bifurcation]{Chaotic decisions in a multistate simulated-bifurcation unit:
+exponential sensitivity from geodesic deviation, Wada basins and quantum wave packets}
+
+\author{Yaocheng Chen}
+\email{yaochengchen@usp.br}
+\affiliation{Instituto de Astronomia, Geof\'isica e Ci\^encias Atmosf\'ericas, Universidade de S\~ao Paulo,
+S\~ao Paulo, SP, Brazil}
+% \author{TBD: co-authors}
+
+\date{\today}
+
+\begin{abstract}
+Simulated bifurcation (SB) solves combinatorial problems by pumping nonlinear oscillators through a bifurcation; its
+decisions are said to rest on adiabatic and chaotic evolution. We make this quantitative for the elementary multistate
+SB unit, a particle in the plane with potential $U=\gamma\Re z^K+\kappa|z|^P/P-\mu(t)|z|^2/2$. For $K=3$ the rising
+pump turns the decision into a H\'enon--Heiles escape whose scaled energy is swept through threshold. The exit basins
+are Wada ($\Wv=0.96$--$0.99$ for ramp times $\Tr\ge50$), and the perturbation that changes the outcome shrinks
+exponentially, $\ln\epsstar=-4.66-0.0354\,\Tr$, over eleven $e$-folds. Through the Eisenhart--Duval lift the
+trajectories are null geodesics of a pp-wave whose tidal tensor splits into Ricci (pump) and Weyl (coupling) parts.
+The Jacobi field predicts $\epsstar$ to about a factor of two with one fitted length, and stretching rates of frozen
+landscapes integrated up to the decision point give its growth rate without fitted parameters and explain why the growth
+slows when the decision point moves with the ramp.
+Deciding before the pump crosses zero requires a first-order (Landau) transition, $K<P$. Under a bias, slow pumping makes
+the choice statistical but favourable to the deepest well. Split-operator simulations of the unit quantised
+on the same spacetime ($\hbar=5\times10^{-4}$--$0.02$) show that the mean outcome
+entropy of minimum-uncertainty packets depends only on $\sqrt{\hbar/2}/\epsstar$; that the wave reproduces the
+truncated-Wigner ensemble up to $O(\hbar)$ corrections, all towards a later and more ordered decision; that the vacuum
+decides later than its Wigner ensemble by $\delta\mu=0.61\sqrt\hbar$, with sign and size accounted for by the transverse
+zero-point energy at the saddle (the sign reverses in a one-dimensional control); and that, at fixed packet width, the
+fraction of undecided packets that split into all $K$ exits follows the classical Wada measure for $\Tr\ge20$.
+\end{abstract}
+
+\maketitle
+
+\begin{quotation}
+\noindent\textbf{Lead paragraph.}
+A machine that solves an optimisation problem by letting oscillators fall into one of several wells has to
+``decide'' which well. In the simulated-bifurcation algorithm the decision is driven by a slowly rising pump.
+We show that this decision is a chaotic scattering event in a curved, time-dependent spacetime: the pump
+curves it isotropically (Ricci curvature), the coupling between states shears it (Weyl curvature), and
+slower pumping makes the outcome exponentially more sensitive to the initial condition, with a rate that the
+curvature predicts. The same spacetime also carries the quantum version of the unit, which turns the
+classical sensitivity into a statement about when the outcome is set by vacuum fluctuations.
+\end{quotation}
+
+% =============================================================================
+\section{Introduction}
+\label{sec:intro}
+
+Simulated bifurcation (SB)~\cite{Goto2019SciAdv,Goto2021SciAdv} is a classical, quantum-inspired heuristic
+for Ising and related problems. It descends from networks of Kerr parametric oscillators driven through a
+bifurcation~\cite{Goto2016SciRep,Goto2019JPSJ,Puri2017npj}: each spin becomes a particle in a
+double well whose barrier grows as a pump $\mu(t)$ rises, and the final signs of the positions encode the
+solution. The original paper attributes the performance to ``adiabatic and chaotic (ergodic)
+evolution''~\cite{Goto2019SciAdv}, but it is not known which part of the dynamics is adiabatic, which
+is chaotic, when the decision is taken and how sensitive it is. Multistate generalisations, in which each
+variable chooses among $K\ge3$ states (Potts and clock variables~\cite{PdSB,ClockdSB}), make the question
+sharper, because a choice among three or more exits can have Wada basin
+boundaries~\cite{KennedyYorke1991,Aguirre2001PRE,Aguirre2009RMP}, where every boundary point touches all
+basins.
+
+The elementary multistate unit is a particle in the plane,
+\begin{equation}
+U(z,t)=\gamma\Re z^K+\frac{\kappa}{P}|z|^P-\frac{\mu(t)}{2}|z|^2-\bm h\cdot\bm x,
+\label{eq:U}
+\end{equation}
+with Hamiltonian $H=\tfrac12|\bm p|^2+U$, $z=x+iy$, a confining term $\kappa|z|^P$, a pump $\mu(t)$ that rises from negative to positive values,
+and an optional bias $\bm h$. For $\mu=\kappa=h=0$ this is exactly the potential whose geodesic
+interpretation was studied by Rossetto and coworkers: by the Eisenhart lift~\cite{Eisenhart1928,
+Duval1985PRD,Duval1991PRD,Cariglia2014RMP} a particle in a harmonic polynomial potential moves along null
+geodesics of a vacuum pp-wave, and the escape basins are Wada for every degree~\cite{Rossetto2020IASCS,
+Rossetto2026Chaos}. SB adds two ingredients to that picture: a time-dependent isotropic term (the pump) and
+readout of the decision in finite wells.
+
+In geometric language, the pump is Ricci curvature and the $K$-fold coupling is Weyl curvature
+[Sec.~\ref{sec:geometry}, Fig.~\ref{fig:schematic}]. Algebraically this is the split of $\operatorname{Hess}U$
+into its trace and its traceless part, and every potential flow is geodesic after the lift; the geometry earns its
+place only through the Jacobi equation, which turns the curvature met along the decision into a quantitative
+prediction of its sensitivity. Geometric descriptions of Hamiltonian chaos through the Jacobi
+(geodesic-deviation) equation are well developed~\cite{Pettini1993PRE,CerrutiSola1996PRE,Casetti1996PRE,
+Casetti2000PhysRep}; chaos under parameter drift has been characterised by J\'anosi and
+T\'el~\cite{Janosi2019Chaos,Janosi2024PhysRep} and others~\cite{Su2026PRE}; chaotic scattering has been
+studied with time-dependent Hamiltonians~\cite{LaiGrebogi1991IJBC} and with weak dissipation, which moves the energy of
+the H\'enon--Heiles system down through its escape threshold~\cite{Seoane2007PRE,Burton2023PRE}; and the selectivity of
+reactions with bifurcating paths has been analysed with phase-space transport tools~\cite{Collins2013JCP}.
+We use these tools; our contribution is to apply them to the decision of an SB unit and to obtain
+quantitative laws with a geometric reading:
+\begin{enumerate}
+\item With the pump frozen, the exit basins of the confined unit are Wada inside an energy window, and the
+readout depth is a physical control parameter: shallower readout gives more fractal but less Wada
+boundaries [Sec.~\ref{sec:static}].
+\item With the pump rising, the decision of the $K=3$ unit is a H\'enon--Heiles escape whose scaled energy is
+swept through threshold [Sec.~\ref{sec:hh}]. The basins stay Wada and the outcome becomes exponentially
+sensitive in the ramp time, $\ln\epsstar\simeq a-\lambda_{\mathrm{eff}}\Tr$ [Sec.~\ref{sec:ramp}].
+\item The sensitivity is geodesic deviation: the quantile of the Jacobi stretching predicts $\epsstar$ with
+one fitted length, a curvature integral along the trajectories accounts for the median stretching, and frozen landscapes
+give its growth rate once the decision point is known [Sec.~\ref{sec:jacobi}].
+\item Decisions before the pump crosses zero require a first-order (Landau) transition, $K<P$
+[Sec.~\ref{sec:landau}].
+\item Under a bias, slow pumping makes the selection statistical but favourable: the probability of the
+deepest well rises and collapses on one variable [Sec.~\ref{sec:bias}].
+\item The quantised unit lives on the same spacetime as a wave. We derive the crossover to vacuum-noise
+decisions, the semiclassical behaviour of wave packets on Wada basins and curvature-quantised selection, and test
+them with split-operator simulations against the truncated Wigner approximation; the sign and size of the quantum delay of the decision
+are accounted for by the zero-point energy of the transverse mode at the saddle [Sec.~\ref{sec:quantum}].
+\end{enumerate}
+Section~\ref{sec:discussion} discusses what this means for SB, and Appendix~\ref{app:multispin} reports that
+the exponential sensitivity was not observed in small Sherrington--Kirkpatrick instances of Ising SB.
+
+% =============================================================================
+\section{Model and geometry}
+\label{sec:geometry}
+
+\subsection{The multistate SB unit}
+We integrate Hamilton's equations for Eq.~\eqref{eq:U} with $K=3$, $\gamma=0.5$, $\kappa=1$, $P=4$ unless
+stated otherwise, and the linear ramp
+\begin{equation}
+\mu(t)=\mu_0+(\mu_1-\mu_0)\min(t/\Tr,1),\qquad \mu_0=-1,\ \mu_1=0.5,
+\label{eq:ramp}
+\end{equation}
+followed by a hold of length $T_{\mathrm{hold}}=200$. At $\mu_1$ the landscape has $K$ wells at
+$|z|\approx1.78$ and depth $\approx-1.1$ (for $K=3$). The readout is a set of absorbing disks
+(``holes'') of radius $f_{\mathrm h}d_k$ around the final minima, with $d_k$ the distance from minimum $k$ to
+the nearest other critical point; a trajectory is assigned to the first hole it enters. We call
+$f_{\mathrm h}$ the readout or commitment depth; $f_{\mathrm h}=0.3$ unless stated. Three families of initial
+conditions are used: the SB start $z=0$ with momenta in a square $[-L,L]^2$ or disk (\emph{origin}), and, for
+frozen pumps, position slices at fixed energy $E=U_s+\Delta E\,(U_s-U_{\min})$ with tangential momenta
+(\emph{q-plane}), where $U_s$ is the lowest saddle. The $K$-fold symmetry of Eq.~\eqref{eq:U} at $\bm h=0$
+implies that every exit has probability $1/K$; all runs pass this check.
+
+\subsection{Eisenhart--Duval lift}
+On the $(d+2)$-dimensional Lorentzian manifold with coordinates $(t,s,\bm x)$,
+\begin{equation}
+\mathrm ds^2=\mathrm d\bm x\cdot\mathrm d\bm x+2\,\mathrm dt\,\mathrm ds-2U(\bm x,t)\,\mathrm dt^2,
+\label{eq:ppwave}
+\end{equation}
+$\partial_s$ is a null Killing vector, $t$ is an affine parameter along null geodesics, and their projection
+to $\bm x$ obeys $\ddot{\bm x}=-\nabla U$; the null condition gives $\dot s=-L$, so $s$ is minus the
+action~\cite{Eisenhart1928,Duval1985PRD,Duval1991PRD}. Equation~\eqref{eq:ppwave} is a pp-wave (a
+plane-fronted wave with parallel rays) with profile $2U$. Every SB trajectory is therefore a light ray in
+this spacetime, and the decision of the unit is the scattering of light rays into $K$ exit channels.
+
+\subsection{Curvature: pump $=$ Ricci, coupling $=$ Weyl}
+The only non-vanishing components of the Riemann tensor of Eq.~\eqref{eq:ppwave} are
+$R_{titj}=\partial_i\partial_jU$. Hence
+\begin{align}
+R_{tt}&=\nabla^2U=P\kappa|z|^{P-2}-2\mu(t),\label{eq:ricci}\\
+C_{titj}&=\partial_i\partial_jU-\tfrac12\delta_{ij}\nabla^2U.\label{eq:weyl}
+\end{align}
+Because $\Re z^K$ is harmonic, the $K$-fold coupling does not contribute to $R_{tt}$: \emph{the coupling is
+pure Weyl curvature} (by itself it is a vacuum gravitational wave, the case of
+Refs.~\onlinecite{Rossetto2020IASCS,Rossetto2026Chaos}), while \emph{the pump is pure Ricci curvature} (a
+null-dust term); the confinement contributes to both, and the bias contributes to neither. Near the origin
+$R_{tt}\simeq-2\mu$, so the null energy condition $R_{tt}\ge0$ holds before the pump crosses zero and fails
+after it: by the Raychaudhuri equation, a bundle of rays is focused on average for $\mu<0$ and defocused for
+$\mu>0$. Any defocusing before $\mu=0$ must come from Weyl shear.
+
+Writing $\operatorname{Hess}U=h_R\mathbb 1+S$ with $h_R=\tfrac12\nabla^2U$ and $s=\|S\|$ (eigenvalues
+$h_R\pm s$), a deviation vector $\bm\xi$ between neighbouring rays obeys the Jacobi equation
+\begin{equation}
+\ddot{\bm\xi}=-\operatorname{Hess}U\,\bm\xi,
+\label{eq:jacobi}
+\end{equation}
+and grows locally at rate $\sigma=\sqrt{\max(0,s-h_R)}$. Our perturbations are perturbations of the initial
+momentum, $\bm\xi(0)=0$, $\dot{\bm\xi}(0)=\hat{\bm e}$, so we measure the phase-space tangent vector
+$\bm\delta=(\bm\xi,\dot{\bm\xi})$ with the Euclidean norm in model units ($m=\omega_0=1$) and define along each trajectory
+\begin{equation}
+\Lambda=\ln\frac{\|\bm\delta(t_{\mathrm{exit}})\|}{\|\bm\delta(0)\|},\qquad
+I_{\mathrm{tot}}=\int_0^{t_{\mathrm{exit}}}\sigma\,\mathrm dt.
+\label{eq:Lambda}
+\end{equation}
+Once the growth is exponential, position and momentum components grow at the same rate, so another choice of norm changes
+$\Lambda$ by $O(1)$, which the fitted length $\ell$ of Eq.~\eqref{eq:pred} largely absorbs. We also record the Weyl share $1-I_{\mathrm{Ricci}}/I_{\mathrm{tot}}$ with $I_{\mathrm{Ricci}}=\int\sqrt{\max(0,-h_R)}\,
+\mathrm dt$. For Eq.~\eqref{eq:U}, $s_\gamma=\gamma K(K-1)|z|^{K-2}$ from the coupling and
+$h_R=\tfrac P2\kappa|z|^{P-2}-\mu$.
+
+\begin{figure*}
+\figfile{figs/fig1_schematic.pdf}
+\caption{The multistate SB unit ($K=3$, $\gamma=0.5$, $\kappa=1$, $P=4$). (a) Potential in the decision window,
+$\mu=-0.45$: central well, three saddles ($\times$) and three outer wells ($\circ$). (b) Cut along an escape ray,
+$\cos3\theta=-1$: outer wells appear at $\mu=-9\gamma^2/4\kappa=-0.5625$ and are separated from the central well by
+barriers until $\mu=0$ (first-order transition, $K<P$). (c) Tidal tensor along the same cut: the isotropic (Ricci) part
+$h_R=\tfrac12\nabla^2U$ is shifted by the pump, the norm $s$ of the traceless (Weyl) part does not depend on it; neighbouring
+rays separate where $s>h_R$ (shaded, $\mu=-0.45$), which includes the saddle region before the pump crosses zero.}
+\label{fig:schematic}
+\end{figure*}
+
+\subsection{Order of the transition}
+On the ray $\cos K\theta=-1$ the potential is $U(r)=-\mu r^2/2-\gamma r^K+\kappa r^P/P$, a Landau free energy.
+If $K<P$ the anisotropic term dominates at small $r$ and outer wells appear at negative $\mu$, separated from the
+central well by barriers: the transition is first order. For $K=3$, $P=4$ the outer wells appear at
+$\mu=-9\gamma^2/4\kappa=-0.5625$ and the barrier vanishes at $\mu=0$. If $K>P$, or $K=P$ with
+$\gamma<\kappa/P$, the wells appear continuously at $\mu=0$: the transition is second order. The Ising case
+$K=2$ is a pitchfork with two exits, which cannot be Wada.
+
+\subsection{The $K=3$ unit is a H\'enon--Heiles system with a moving energy}
+\label{sec:hh}
+For $\mu<0$ and small $|z|$, rescaling $z=a\rho$, $t=\tau/\sqrt{|\mu|}$ with $a=|\mu|/3\gamma$ gives
+\begin{equation}
+\frac{U}{\epsilon_\mu}=\frac{\rho^2}{2}+\frac{\rho^3}{3}\cos3\theta+\frac{\kappa|\mu|}{36\gamma^2}\rho^4,\qquad
+\epsilon_\mu=\frac{|\mu|^3}{9\gamma^2},
+\label{eq:hh}
+\end{equation}
+i.e. the H\'enon--Heiles potential~\cite{HenonHeiles1964} (rotated) plus a quartic correction that vanishes
+as $\mu\to0^-$. The scaled energy is
+\begin{equation}
+E_{\mathrm{HH}}(t)=\frac{9\gamma^2E(t)}{|\mu(t)|^3},
+\label{eq:Ehh}
+\end{equation}
+and escape becomes possible at $E_{\mathrm{HH}}=1/6$ (barrier $\Delta U\simeq|\mu|^3/54\gamma^2$, raised by
+the quartic term at finite $|\mu|$). The H\'enon--Heiles escape basins are Wada above
+threshold~\cite{Aguirre2001PRE,Barrio2008EPL}. During a ramp, $E$ changes slowly while $|\mu|^3$ falls, so
+$E_{\mathrm{HH}}$ is \emph{swept upward through the escape threshold}. If the motion in the central well is
+ergodic on the energy shell, the phase volume $\Omega(E,\mu)=2\pi\int_{U<E}(E-U)\,\mathrm dA$ is an adiabatic
+invariant~\cite{Ott1979PRL}; in the harmonic limit this is the conservation of $E/\omega$ with
+$\omega=\sqrt{|\mu|}$. Escape becomes possible at the first $\mu$ with
+$\Omega(U_s(\mu),\mu)\le\Omega_0$. In the H\'enon--Heiles limit with harmonic adiabaticity,
+\begin{equation}
+|\mu_{\mathrm{cross}}|\simeq\left(54\gamma^2E_0/\sqrt{|\mu_0|}\right)^{2/5}.
+\label{eq:mucross}
+\end{equation}
+This picture explains three observations made below: (i) slow ramps decide before $\mu=0$, at the barrier
+crossing; (ii) the origin family, which is smooth for a frozen pump at $\mu_1$ (no central well), becomes
+Wada under a ramp; (iii) the time spent in the chaotic band just below and above threshold is proportional to
+$\Tr$, which gives the linear law of Sec.~\ref{sec:ramp}.
+The numbers support this picture. The scaled energy of the saddle tends to the H\'enon--Heiles threshold,
+$E_{\mathrm{HH}}=0.1707$, $0.1689$, $0.1678$ at $\mu=-0.035$, $-0.020$, $-0.010$ ($1/6=0.1667$). For the SB start
+(momenta uniform in $[-0.3,0.3]^2$) the adiabatic crossing occurs at $\mu_{\mathrm{cross}}=-0.53$ (median; 10--90\%
+range $-0.56$ to $-0.32$; phase volume conserved to better than 1\% along the adiabatic energy), and the
+exit-independent decision time of Sec.~\ref{sec:ramp} lies at $\mu\approx-0.45$ for every ramp, shortly after the
+crossing. Equation~\eqref{eq:mucross} overestimates $|\mu_{\mathrm{cross}}|$ at these energies ($0.68$) because the
+quartic term raises the barrier at finite $|\mu|$; it becomes exact as $E_0\to0$ (Sec.~\ref{sec:quantum}). The
+stretching rate of the frozen dynamics at the adiabatic energy is $\approx0.01$ while the central well is regular and
+rises to $0.2$--$0.3$ when $E(\mu)$ approaches the saddle energy: this is the chaotic band (Sec.~\ref{sec:jacobi}).
+
+% =============================================================================
+\section{Frozen pump: static geodesic scattering}
+\label{sec:static}
+
+\subsection{Diagnostics}
+Basins are computed on grids of $600^2$--$2000^2$ initial conditions. The Wada measure $W$ is obtained with
+the grid method of Daza \emph{et al.}~\cite{Daza2015SciRep}, refining boundary boxes up to $q=11$ levels;
+because a refined point can be wrong when it lies within integration error of a boundary, we also report
+$\Wv$, which counts only grid colours and refined colours confirmed by a run at $\Delta t/2$ (a lower bound).
+Refined points are additionally checked with an adaptive DOP853 integrator. A complementary,
+resolution-based test (merging test) records the distance in pixels over which all $K$ colours appear around a
+boundary point; for Wada boundaries its 99th percentile ($p_{99}$) does not grow with resolution. The
+uncertainty exponent $\alpha$~\cite{Grebogi1983PLA} is measured from boundary-box counting ($\alpha_{\mathrm
+b}$) and from the fraction $f(\varepsilon)\propto\varepsilon^{\alpha_\varepsilon}$ of initial conditions whose
+outcome changes under a perturbation of size $\varepsilon$; $\epsstar(f)$ denotes the perturbation for which
+this fraction equals $f$.
+
+\subsection{Reproduction and energy window}
+Table~\ref{tab:static} and Fig.~\ref{fig:static} summarise the frozen-pump runs. The unconfined case (M0, $\kappa=\mu=0$) reproduces
+the Wada scattering of Refs.~\onlinecite{Rossetto2020IASCS,Rossetto2026Chaos} ($\Wv=0.995$ for $K=3$). In the
+confined unit (M1, $\mu=0.5$), the boundaries are Wada only inside an energy window, $\Delta E\approx0.02$--$0.5$
+of the barrier: at $\Delta E=0.3$, $p_{99}=3.1$, $3.0$, $3.1$ px at $600^2$, $800^2$, $1600^2$ (Wada), while at
+$\Delta E=3$ it grows as $77$, $100$, $190$ px (not Wada). Above the window the central $|z|^4$ term
+dominates, the coupling is a weak perturbation and the boundaries become partly regular two-colour
+boundaries; below it, trajectories hardly reach the Weyl-dominated saddle region and the basins are three
+smooth lobes. Fractality and the Wada property are anticorrelated across the window ($\alpha_{\mathrm b}\approx1$
+inside, $0.82$ above).
+
+\begin{table}
+\caption{Frozen pump. $W$: Wada measure (grid method); $\Wv$: verified lower bound; agreement of refined
+points with $\Delta t/2$ and DOP853; $p_{99}$ of the merging test. M1: $K=3$, $\mu=0.5$, $f_{\mathrm h}=0.3$,
+q-plane slices at $600^2$.}
+\label{tab:static}
+\begin{ruledtabular}
+\begin{tabular}{lccccc}
+run & $W$ & $\Wv$ & $\Delta t/2$ & DOP853 & $p_{99}$ (px)\\
+\hline
+M0 $K=3$ ($1000^2$) & 0.996 & 0.995 & 0.998 & 1.00 & 4.0\\
+M0 $K=5$ ($1000^2$) & 0.996 & 0.95 & 0.977 & 0.97 & 6.4\\
+M1 $\Delta E=0.01$ & 0.921 & 0.913 & 0.988 & 0.99 & 18.8\\
+M1 $\Delta E=0.3$ & 0.999 & 0.995 & 0.992 & 0.99 & 3.1\\
+M1 $\Delta E=1$ & 0.929 & 0.927 & 0.995 & 0.99 & 13.8\\
+M1 $\Delta E=3$ & 0.59 & 0.578 & 0.959 & 0.97 & 76.5\\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+\subsection{Readout depth}
+Shrinking the holes changes the basins even on an identical region of initial conditions (a common mask of
+radius $0.45\,d_k$ removed for all runs, Table~\ref{tab:holes}). Smaller holes give more fractal boundaries
+($\alpha_{\mathrm b}=0.63$ at $f_{\mathrm h}=0.1$ vs $0.98$ at $0.3$; boundary-box fraction and basin entropy
+2--4 times larger) but a \emph{smaller} Wada measure ($\Wv=0.76$ vs $1.0$): the extra fractal boundary is
+mostly two-coloured. Runs with $f_{\mathrm h}=0.3$ and $0.45$ give identical labels (only the exit times
+differ): a trajectory that reaches $0.45\,d_k$ of a well always reaches $0.3\,d_k$ of the same well before any other
+hole, while $f_{\mathrm h}=0.2$ changes labels, so in this operational sense the commitment radius lies between $0.2$
+and $0.3\,d_k$. With very small holes a sticky, non-hyperbolic component appears (survival closer to a power
+law than to an exponential), as in the small-exit limit of open Hamiltonian systems~\cite{Aguirre2003PRE}. In SB
+terms, the readout depth decides how late a decision counts as taken.
+
+\begin{table}
+\caption{Readout depth at $\Delta E=0.3$ on a common region (mask $0.45\,d_k$).}
+\label{tab:holes}
+\begin{ruledtabular}
+\begin{tabular}{lcccc}
+$f_{\mathrm h}$ & $\Wv$ & $\alpha_{\mathrm b}$ & $\alpha_\varepsilon$ & $\epsstar(0.1)$\\
+\hline
+0.10 & 0.758 & 0.63 & 0.47 & 0.011\\
+0.15 & 0.81 & 0.71 & 0.49 & 0.032\\
+0.20 & 0.896 & 0.98 & 0.70 & 0.069\\
+0.30 & 1.0 & 0.98 & 0.78 & 0.070\\
+0.45 & 1.0 & 0.98 & 0.78 & 0.070\\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+\subsection{The SB start with a frozen pump is regular}
+Starting at the origin with the pump already at $\mu_1$ (origin at a maximum) gives three smooth sectors for
+small momenta ($|\bm p|\lesssim0.2$): the outcome is fixed by the direction of the initial momentum.
+Wada-compatible boundaries appear only for $0.2\lesssim|\bm p|\lesssim2.4$. The chaotic decision of SB is
+therefore not a property of the final landscape; it is created by the ramp (Sec.~\ref{sec:hh}).
+
+\begin{figure*}
+\figfile{figs/fig2_static.pdf}
+\caption{Frozen pump (colours: the three exits; grey: masked or unresolved). (a) M0 ($K=3$, $\kappa=\mu=0$),
+reproduction of the Wada scattering of Ref.~\onlinecite{Rossetto2026Chaos}. (b), (c) M1 q-plane slices at
+$\Delta E=0.3$ (Wada) and $\Delta E=3$ (partly regular two-colour boundaries). (d) Verified Wada measure across the
+energy window; inset: 99th percentile of the merging distance against grid resolution, flat for Wada boundaries.}
+\label{fig:static}
+\end{figure*}
+
+% =============================================================================
+\section{Rising pump: exponential decision sensitivity}
+\label{sec:ramp}
+
+\subsection{The ramped basins are Wada}
+For the origin family ($L=0.3$, $600^2$) the basins become Wada as the ramp slows
+(Table~\ref{tab:ramp}, Fig.~\ref{fig:ramp}): $\Wv=0.28$ at $\Tr=10$, $0.69$ at $30$, and $0.96$--$0.99$ for $\Tr\ge50$, with
+$p_{99}=1.4$--$2$ px. At $\Tr=300$ the label of an individual pixel still changes for about 6\% of the
+trajectories between $\Delta t=2\times10^{-3}$ and $10^{-3}$, because $\epsstar\sim3\times10^{-7}$ approaches the
+integration error; the statistics converge ($\Wv=0.972$, $0.985$, $0.993$ for $\Delta t=4,2,1\times10^{-3}$;
+$\epsstar$ changes by less than 5\%).
+
+\begin{table}
+\caption{Rising pump, origin family, $K=3$. $\epsstar(f)$: perturbation of the initial momentum that changes the
+outcome of a fraction $f$ of initial conditions. Last column: agreement with $\Delta t/2$. The $\Tr=300$ row uses
+$\Delta t=10^{-3}$.}
+\label{tab:ramp}
+\begin{ruledtabular}
+\begin{tabular}{lccccc}
+$\Tr$ & $\Wv$ & $\ln\epsstar(0.1)$ & $\ln\epsstar(0.01)$ & $\alpha_\varepsilon$ & $\Delta t/2$\\
+\hline
+10 & 0.28 & $-3.98$ & $-6.45$ & 0.96 & 1.00\\
+30 & 0.686 & $-5.03$ & $-7.95$ & 0.81 & 1.00\\
+50 & 0.961 & $-6.19$ & $-9.61$ & 0.69 & 1.00\\
+100 & 0.987 & $-8.29$ & $-12.62$ & 0.57 & 0.997\\
+150 & 0.986 & $-10.09$ & $-15.12$ & 0.47 & 0.989\\
+200 & 0.988 & $-11.92$ & $-17.68$ & 0.41 & 0.962\\
+300 & 0.993 & $-15.03$ & $-22.8$ & 0.31 & 0.94\\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+\subsection{Exponential law}
+For $\Tr\ge50$,
+\begin{equation}
+\ln\epsstar(0.1)=-4.66-0.0354\,\Tr\quad(R^2=0.997),
+\label{eq:law}
+\end{equation}
+and $\ln\epsstar(0.01)$ has slope $-0.052$ ($R^2=0.999$); an independent ensemble of $10^4$ trajectories gives
+the same values ($-3.90$, $-4.97$, $-8.25$, $-15.06$ at $\Tr=10$, $30$, $100$, $300$). Slower pumping thus makes the
+decision \emph{exponentially} more sensitive, against the intuition that an adiabatic protocol is
+deterministic. For comparison, adiabatic separatrix crossing in one degree of freedom gives only power-law
+(logarithmic-phase) sensitivity~\cite{Cary1986PRA}; the exponential law requires the chaotic band of
+Sec.~\ref{sec:hh}. At the same time the boundaries become more fractal: $\alpha_\varepsilon$ falls from
+$0.96$ to $0.31$.
+
+\subsection{When and where the decision is taken}
+\label{sec:decision}
+With slow ramps the trajectory leaves the central region at $\mu\approx-0.4$, before the pump crosses zero
+(median exit times $0.90$, $0.56$, $0.46$, $0.41\,\Tr$ for $\Tr=10$, $30$, $100$, $300$); at that point the outer
+wells exist, the origin is still a minimum, and the barriers are only $\sim0.003$--$0.012$. Opening the readout
+holes only after the ramp gives the same labels at $\Tr=100$: a trajectory that enters a hole region during the ramp is
+still in that well when the ramp ends, so within the simulated time the first well entered is final. (Permanent capture
+after the ramp follows from energy conservation only for trajectories whose energy lies below the saddle energy of the
+final landscape; we have not checked this trajectory by trajectory.) The decision is therefore an escape over shrinking barriers (a H\'enon--Heiles escape,
+Sec.~\ref{sec:hh}), not the bifurcation at $\mu=0$ itself.
+
+Because $\mu_{\mathrm{exit}}$ marks the entry into a hole, we also record two exit-independent decision times
+along each trajectory ($n=10^4$): the last change of the angular sector (the direction of the nearest final well)
+and the last exit from the central cell $|z|<r_s(\mu)$ bounded by the saddles of the frozen landscape. For $K=3$
+the last sector change occurs at $\mu=-0.44$, $-0.44$, $-0.42$, $-0.45$, $-0.46$ for $\Tr=10$, $30$, $100$, $300$,
+$1000$ (medians), almost independent of the ramp, and the final sector always equals the label; at $\Tr=10$ the
+decision precedes the hole entry ($\mu=+0.35$) by most of the ramp. The sensitivity is acquired before the
+decision: for $\Tr\ge100$ the 90th percentile of $\Lambda$ at the last sector change grows with slope $0.0359$, the
+same as at the exit ($0.0358$) and as $-\ln\epsstar$ ($0.034$), whereas at $\Tr=10$ most of the stretching
+($\Lambda_{90}=5.1$ at the exit against $1.4$ at the decision) is accumulated afterwards inside a well and does
+not affect the outcome. $\Lambda_{90}$ at the exit is linear in $\Tr$ over a decade ($8.8$, $16.0$, $41.1$ at
+$\Tr=100$, $300$, $1000$), so Eq.~\eqref{eq:law} extends to $\ln\epsstar(0.1)\approx-40$ at $\Tr=1000$.
+
+\begin{figure*}
+\figfile{figs/fig3_ramp.pdf}
+\caption{Rising pump. (a)--(c) Basins of the SB start in the plane of initial momenta ($\bm z=0$, $L=0.3$) for
+$\Tr=10$, $100$, $300$. (d) Outcome-changing perturbation $\epsstar(f)$ against ramp time: $K=3$ for $f=0.1$
+(filled) and $f=0.01$ (open) with the fit Eq.~\eqref{eq:law}, the independent $n=10^4$ ensemble ($+$), and the two
+$K=4$ cases of Sec.~\ref{sec:landau} ($f=0.1$).}
+\label{fig:ramp}
+\end{figure*}
+
+% =============================================================================
+\section{Geodesic deviation predicts the sensitivity}
+\label{sec:jacobi}
+
+We integrate Eq.~\eqref{eq:jacobi} with the exact linearisation of the velocity-Verlet map, using the analytic
+Hessian, for $n=2000$ and $n=10^4$ trajectories per configuration (Table~\ref{tab:jacobi}). Three results
+follow.
+
+\emph{(i) Collapse.} The probability that a perturbation of size $\varepsilon$ flips the outcome depends only on
+$x=\Lambda+\ln\varepsilon$ [Fig.~\ref{fig:jacobi}(a)]: the spread of the median $x$ across configurations is $0.13$--$0.14$ of the spread
+of $\ln\epsstar$, and the flip probability saturates at $1-1/K$ (complete randomisation).
+
+\emph{(ii) One-parameter prediction.} Consequently
+\begin{equation}
+\ln\epsstar(f)\simeq\ln\ell-\Lambda_{1-f},
+\label{eq:pred}
+\end{equation}
+with $\Lambda_{1-f}$ the $(1-f)$ quantile of $\Lambda$ and a single length $\ln\ell=0.80$--$0.85$. Over eleven
+$e$-folds of $\epsstar$ the largest error is $0.61$ ($n=2000$) and $0.70$ ($n=10^4$) [Fig.~\ref{fig:jacobi}(b)],
+i.e.\ a factor of two in $\epsstar$. Because $\ell$ is fitted to all configurations, we also test it out of sample at $f=0.1$:
+calibrated on the four $\gamma=0.5$ ramps alone ($\ln\ell=0.97$), Eq.~\eqref{eq:pred} predicts $\ln\epsstar$ for
+$\gamma=0.35$ and $0.7$ with errors $0.33$--$0.83$ (a factor up to $2.3$), and for $K=4$, $P=6$ at $\Tr=300$ and $1000$
+within $0.33$. The errors for the other couplings have a systematic sign ($\ln\epsstar+\Lambda_{90}=0.29$, $0.97$,
+$1.40$ on average for $\gamma=0.35$, $0.5$, $0.7$): $\ell$ is not universal but depends weakly on the coupling. The relevant
+quantile for $f=0.1$ is $\Lambda_{90}$, whose slope $(16.18-8.85)/200=0.037$ matches the slope $0.035$ of
+Eq.~\eqref{eq:law}.
+
+\emph{(iii) Curvature without fit parameters.} The local integral $I_{\mathrm{tot}}$ of Eq.~\eqref{eq:Lambda}
+agrees with the median $\Lambda_{50}$ within 15\% (Spearman correlation per trajectory $0.75$--$0.82$).
+Changing $\gamma$ (Weyl only) and changing $\Tr$ (the speed at which the Ricci term sweeps) place the
+configurations on the same relation. The Weyl share rises from $0.89$ ($\Tr=10$, exit at $\mu=+0.34$) to
+$1.00$ ($\Tr=300$, exit at $\mu=-0.39$); the integrals run to the exit, and for $\Tr\ge100$ the stretching acquired
+after the decision is negligible (Sec.~\ref{sec:decision}). Since $\mu<0$ focuses on average, the instability before
+$\mu=0$ is Weyl-driven by construction; the non-trivial facts are that the decision occurs there and that
+$I_{\mathrm{tot}}$ predicts $\Lambda$ quantitatively.
+
+\emph{Origin of the linear law.} Writing $\mathrm dt=\Tr\,\mathrm d\mu/\Delta\mu$ during the ramp,
+\begin{equation}
+\Lambda\simeq\int\sigma\,\mathrm dt=\frac{\Tr}{\Delta\mu}\int_{\mu_0}^{\mu_{\mathrm{dec}}}\bar\sigma(\mu)\,
+\mathrm d\mu,\qquad \Delta\mu=\mu_1-\mu_0,
+\label{eq:linear}
+\end{equation}
+where $\bar\sigma(\mu)$ is the instability rate averaged over the (adiabatically evolving) trajectory at pump
+value $\mu$. As long as $\mu_{\mathrm{dec}}$ converges with $\Tr$ (Sec.~\ref{sec:hh}), $\Lambda$ and hence
+$\ln\epsstar$ are linear in $\Tr$, and the slope is a pump-integral of the instability rate: frozen landscapes give
+$\lambda_{\mathrm{eff}}$ once the decision point $\mu_{\mathrm{dec}}$ is known.
+
+We evaluate Eq.~\eqref{eq:linear} with frozen landscapes only. Each decile of the initial energy is carried to
+$E(\mu)$ by the adiabatic law $\mathrm dE/\mathrm d\mu=-\langle|z|^2\rangle/2$ (microcanonical average over the
+central cell; equivalent to conservation of the phase volume, which holds to $<1\%$), the stretching rate
+$\lambda(\mu)$ of the frozen dynamics is measured on a microcanonical ensemble at $E(\mu)$ (a finite-time rate obtained by
+integrating the tangent dynamics, not a curvature formula), and the integral is taken up to the decision point measured in
+the slow ramps ($\mu=-0.457$, the last exit from the central cell). $\lambda(\mu)$ stays near $0.01$ while the well is regular, rises to $0.2$--$0.3$ as
+$E(\mu)$ approaches the saddle (the chaotic H\'enon--Heiles band) and falls after the crossing; higher initial
+energies enter the band earlier. Without fitted parameters, but with this measured upper limit, the predicted slopes of the ten deciles span
+$0.002$--$0.048$; their median, $0.019$, and 90th percentile, $0.043$, compare with the measured slopes of
+$\Lambda_{50}$ ($0.017$) and $\Lambda_{90}$ ($0.036$). Given the decision point, the linear law and its rate are
+therefore properties of the frozen landscape swept adiabatically. Taking instead, for each decile, the crossing point
+predicted by the adiabatic invariant (no trajectory information) as the upper limit gives a median of $0.013$ and a
+90th percentile of $0.026$, $25$--$30\%$ below the measurements: an a-priori estimate within $30\%$, not a
+parameter-free prediction of the whole process. (Matching deciles of energy to quantiles of $\Lambda$ assumes that $\Lambda$
+grows with the initial energy, which is true on average but not trajectory by trajectory.) The same strategy, to
+describe the drifting system by the frozen one at its current energy, describes the survival probability of weakly
+dissipative H\'enon--Heiles scattering~\cite{Burton2023PRE}; here it gives the sensitivity of the decision.
+
+\begin{table*}
+\caption{Jacobi fields, $n=10^4$, $K=3$. $\Lambda_{50}$, $\Lambda_{90}$: quantiles of the stretching;
+$I_{\mathrm{tot}}$: median parameter-free curvature integral; $\mu_{\mathrm{exit}}$: median pump value at
+exit; prediction from Eq.~\eqref{eq:pred} with one fitted $\ell$.}
+\label{tab:jacobi}
+\begin{ruledtabular}
+\begin{tabular}{ccccccccc}
+$\gamma$ & $\Tr$ & $\mu_{\mathrm{exit}}$ & $\Lambda_{50}$ & $\Lambda_{90}$ & $I_{\mathrm{tot}}$ & Weyl share &
+$\ln\epsstar$ & pred.\\
+\hline
+0.5 & 10 & $+0.345$ & 3.19 & 5.12 & 3.49 & 0.894 & $-3.90$ & $-4.32$\\
+0.5 & 30 & $-0.159$ & 3.20 & 5.91 & 3.62 & 0.976 & $-4.97$ & $-5.10$\\
+0.5 & 100 & $-0.306$ & 4.95 & 8.85 & 4.99 & 0.997 & $-8.25$ & $-8.05$\\
+0.5 & 300 & $-0.388$ & 8.91 & 16.18 & 8.52 & 0.999 & $-15.06$ & $-15.38$\\
+0.35 & 30 & $+0.074$ & 2.58 & 5.03 & 3.01 & 0.956 & $-4.59$ & $-4.22$\\
+0.35 & 100 & $-0.099$ & 3.68 & 6.99 & 3.56 & 0.992 & $-6.85$ & $-6.19$\\
+0.7 & 30 & $-0.311$ & 4.35 & 7.26 & 5.02 & 0.989 & $-5.76$ & $-6.46$\\
+0.7 & 100 & $-0.538$ & 6.00 & 10.27 & 6.86 & 0.998 & $-8.97$ & $-9.47$\\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}
+
+\begin{figure}
+\figfile{figs/fig4_jacobi.pdf}
+\caption{Geodesic deviation predicts the sensitivity ($n=10^4$ per configuration). (a) Probability that a perturbation
+of size $\varepsilon$ flips the outcome, against $x=\Lambda+\ln\varepsilon$, for all configurations of
+Tables~\ref{tab:jacobi} and~\ref{tab:landau}; it saturates at $1-1/K$ (dotted). (b) Measured $\ln\epsstar(0.1)$ against
+the one-parameter prediction Eq.~\eqref{eq:pred}; open triangles: $K=4$, $P=6$ at $\Tr=1000$ ($\Delta t$ and $\Delta t/2$); band: $\pm0.7$.}
+\label{fig:jacobi}
+\end{figure}
+
+% =============================================================================
+\section{First- versus second-order decisions}
+\label{sec:landau}
+
+Section~\ref{sec:geometry} predicts that a decision before $\mu=0$ needs barriers at negative $\mu$, i.e. $K<P$.
+We test this with $K=4$, for which $P=6$ ($\gamma=0.375$, outer wells from $\mu=-0.5625$) is first order and
+$P=4$ ($\gamma=0.15<\kappa/4$) is second order (Table~\ref{tab:landau}). The prediction holds: in the second-order
+case all ramps decide at $\mu>0$ ($\mu_{\mathrm{exit}}\to+0.25$), while the first-order $K=4$ case decides at
+$\mu<0$ for slow ramps, like $K=3$; larger $\gamma$ moves the decision earlier. Exponential sensitivity, however,
+appears in all three cases, so it does not require a first-order transition. The slopes are $-0.034$ ($K=3$),
+$-0.016$ ($K=4$, $P=6$) and $-0.017$ ($K=4$, $P=4$): they do not depend on the order but on $K$ and on
+$\gamma$ relative to the barrier. The frozen-landscape evaluation of Eq.~\eqref{eq:linear} traces the factor 2
+to the length of the chaotic band before the decision: the peak stretching rates are similar (up to $0.3$ for
+$K=3$, up to $0.27$ for $K=4$, $P=6$), but for $K=3$ the band opens when the outer wells appear and lasts until
+$\mu\approx-0.45$, whereas for $K=4$, $P=6$ it is confined to $-0.45\lesssim\mu\lesssim-0.19$. The prediction is
+quantitative for $K=3$ (Sec.~\ref{sec:jacobi}), for the pre-bifurcation part of $K=4$, $P=4$ (median $0.0085$
+against $0.0099$; the post-bifurcation, Ricci-driven part is not included) and for $K=4$, $P=6$ once the integral is
+taken to the actual decision point, which for this case moves earlier as the ramp slows ($\mu=-0.13$ at $\Tr=300$,
+$-0.18$ at $\Tr=1000$; for $K=3$ it stays at $-0.45$) and cuts off the end of the chaotic band. The sensitivity follows
+the Jacobi field through this slowing: between $\Tr=300$ and $1000$, $\ln\epsstar$ falls with slope $0.009$ against
+$0.010$ for $\Lambda_{90}$ and $0.011$ for the frozen integral (all three $0.016$--$0.017$ over $\Tr=100$--$300$), so
+$\ln(1/\epsstar)\simeq\Lambda_{90}-1$ holds throughout; a single $\Tr$-independent rate exists only when the decision
+point does not move (Appendix~\ref{app:k4p6}). The exit-independent decision time confirms
+the classification: for $\Tr=1000$ the last sector change occurs at $\mu=-0.46$ ($K=3$), $-0.19$ ($K=4$, $P=6$) and
+$+0.11$ ($K=4$, $P=4$).
+The geometric collapse and the one-parameter prediction pass in all three cases (ratio $0.10$--$0.14$, largest
+error $\le0.70$ at $n=10^4$). The Weyl share is lowest in the second-order case ($0.67$--$0.87$): there the
+origin destabilises through $\operatorname{Hess}U(0)=-\mu\mathbb 1$, a pure Ricci effect, so the pump takes
+part in the amplification. This is the quantitative content of the statement ``Weyl curvature selects, Ricci
+curvature times''. Increasing $n$ to $10^4$ and halving $\Delta t$ at $\Tr=300$ change the numbers by at most
+$0.14$ and $0.02$.
+
+\begin{table*}
+\caption{Landau test. Median $\mu$ at exit and $\ln\epsstar(0.1)$ for $\Tr=10/30/100/300$ ($n=10^4$).}
+\label{tab:landau}
+\begin{ruledtabular}
+\begin{tabular}{lccc}
+case & $\mu_{\mathrm{exit}}$ & $\ln\epsstar$ & Weyl share\\
+\hline
+$K=3$, $P=4$ (1st) & $+0.35/-0.16/-0.31/-0.39$ & $-3.9/-5.0/-8.3/-15.1$ & 0.89--1.00\\
+$K=4$, $P=6$ (1st) & $+0.34/+0.17/-0.05/-0.13$ & $-3.1/-4.7/-6.7/-10.0$ & 0.82--0.99\\
+$K=4$, $P=4$ (2nd) & $+0.50/+0.36/+0.28/+0.25$ & $-3.2/-4.3/-5.6/-9.0$ & 0.67--0.87\\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}
+
+% =============================================================================
+\section{Bias: statistical but favourable selection}
+\label{sec:bias}
+
+A bias $h_x<0$ makes the well at $\theta=\pi$ the deepest. One might expect slow pumping either to follow the
+lowest state adiabatically ($p_{\mathrm{lowest}}\to1$) or to wash out the bias by chaos ($\to1/3$). Neither
+happens (Table~\ref{tab:bias}; $n=4000$ trajectories per point, momentum disk $|\bm p|<0.3$, $\Delta t/2$
+changes $p_{\mathrm{lowest}}$ by $\le0.005$). The probability of the deepest well rises with $\Tr$ even for
+fields three orders of magnitude smaller than the well depth, while the single-trajectory sensitivity keeps
+growing (median $\Lambda$ from $3$ to $17.5$). Chaos turns a deterministic choice into a statistical one,
+and the statistics favour the deepest well more as the ramp slows.
+
+\begin{table}
+\caption{Probability of the deepest well, $K=3$, $\mu:-1\to0.5$. At $h_x=0$, $p_{\mathrm{lowest}}=0.324$--$0.340$.}
+\label{tab:bias}
+\begin{ruledtabular}
+\begin{tabular}{lcc}
+$h_x$ & $\Tr=10$ & $\Tr=1000$\\
+\hline
+$-0.002$ & 0.35 & 0.465\\
+$-0.005$ & 0.39 & 0.61\\
+$-0.01$ & 0.45 & 0.77\\
+$-0.02$ & 0.62 & 0.93\\
+$-0.05$ & 0.87 & 1.00\\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+The mechanism is local to the decision window. There the barriers around the central well are only
+$\sim0.003$--$0.012$, so the bias competes with the excess energy $E_{\mathrm{excess}}$ above the lowest saddle
+when the saddle region is crossed, not with the well depth. All points collapse on
+$|h|/E_{\mathrm{excess}}$: $p_{\mathrm{lowest}}\approx0.45$, $0.58$, $0.76$, $0.92$, $\approx1$ for
+$|h|/E_{\mathrm{excess}}\approx0.5$, $1$, $1.6$, $2.5$, $>4$. Slow ramps lower $E_{\mathrm{excess}}$
+($0.0117\to0.0061$ at $h_x=-0.01$) and move the crossing earlier ($\mu\approx-0.31\to-0.45$), where the
+saddles are farther out and the splitting $h\,r_s$ is larger. A transition-state estimate with no free
+parameter,
+\begin{equation}
+p_k\propto w_k=\frac{\max(0,E-U_{s,k})}{\nu_k},
+\label{eq:tst}
+\end{equation}
+with $U_{s,k}$ and $\nu_k$ the energy and transverse frequency of the saddle towards well $k$ (the stable
+curvature eigenvalue, $\nu_k^2=R_{t\perp t\perp}$), reproduces the trend and magnitude with a systematic
+overestimate of $\approx0.03$ (range $-0.04$ to $+0.075$). Recrossing is not the reason: the first saddle crossed
+leads to the final well in $97$--$99\%$ of the trajectories for $\Tr\ge100$ ($90$--$94\%$ at $\Tr=10$). Nor is a
+split into regular and chaotic trajectories. The less chaotic half of the crossed trajectories ($\Lambda$ below its
+median) selects the deepest well much more often than the chaotic half ($0.79$ against $0.50$ at $h_x=-0.01$, $\Tr=300$;
+$0.93$ against $0.58$ at $\Tr=1000$), but it also crosses with less energy ($E=0.008$ against $0.020$ at $\Tr=1000$), and
+Eq.~\eqref{eq:tst} evaluated with each trajectory's own crossing energy reproduces the difference ($0.85$ against $0.57$;
+$0.95$ against $0.67$). Over the nine combinations of $h_x=-0.005$, $-0.01$, $-0.02$ and $\Tr=100$, $300$, $1000$ the
+predicted gap between the two halves lies within $0.07$ of the measured gap ($0.09$--$0.35$), and the estimate exceeds the
+measurement by $0$--$0.08$ in both halves (mean $0.04$ and $0.05$). The low-$\Lambda$ trajectories are the slow,
+low-energy crossings for which the bias outweighs the excess energy: $\Lambda$ and the selection are correlated through
+the crossing energy, and the residual overestimate is common to both halves, a property of the flux estimate rather than
+of chaotic mixing. Both parts of the decision, its sensitivity and its probabilities, are therefore set by the curvature
+and the energy in the decision window.
+
+% =============================================================================
+\section{Quantum waves on the same spacetime}
+\label{sec:quantum}
+
+\subsection{Schr\"odinger equation as null reduction}
+The Bargmann structure behind Eq.~\eqref{eq:ppwave} quantises in the same geometric way as it
+lifts~\cite{Duval1985PRD,Duval1991PRD,Cariglia2014RMP}. The metric has $\sqrt{|g|}=1$ and inverse components
+$g^{ts}=1$, $g^{ss}=2U$, $g^{ij}=\delta^{ij}$, so the massless wave equation reads
+$\nabla^2\Phi+2\partial_t\partial_s\Phi+2U\partial_s^2\Phi=0$. With $\Phi=e^{is/\hbar}\psi(\bm x,t)$,
+\begin{equation}
+i\hbar\,\partial_t\psi=-\frac{\hbar^2}{2}\nabla^2\psi+U(\bm x,t)\,\psi .
+\label{eq:schr}
+\end{equation}
+The eikonal limit of the wave equation, $g^{\mu\nu}\partial_\mu S\partial_\nu S=0$ with $S=s+W$, is the
+Hamilton--Jacobi equation $\partial_tW+\frac12|\nabla W|^2+U=0$, whose rays are the null geodesics. Classical SB
+is the geometric-optics limit of a wave on the pp-wave, and $\hbar$ is the wavelength conjugate to the null
+coordinate $s$. Curvature acts on the wave through the same tidal tensor $\partial_i\partial_jU$ that acts on
+the rays.
+
+\subsection{Which quantum system}
+Equation~\eqref{eq:schr} is the Weyl quantisation of the separable SB Hamiltonian. For Ising SB this
+quantisation shares the canonical commutator of the Kerr-parametric-oscillator (KPO) quadratures from which
+SB was derived~\cite{Goto2016SciRep,Goto2019SciAdv}; the separable form replaces the Kerr term and is an
+approximation. The multistate unit has two degrees of freedom ($x$, $y$ and their momenta). It is \emph{not}
+the classical limit of a single $K$-photon-driven KPO~\cite{Chang2020PRX}, whose $K$-fold quasi-potential
+lives in a one-degree-of-freedom phase space and is integrable. Physical realisations of Eq.~\eqref{eq:schr}
+are a particle in a two-dimensional, $K$-fold anisotropic trap with a time-dependent quadratic term, or two
+coupled bosonic modes. In the units of Eq.~\eqref{eq:U} ($m=1$, $\omega_0=\sqrt{|\mu_0|}=1$, length unit set
+by $\kappa=1$, so that the wells sit at $|z|\approx1.78$) the dimensionless Planck constant is
+$\hbar_{\mathrm{eff}}=\hbar/(m\omega_0\ell^2)$ with $\ell$ the physical length of one model unit. For
+$^{87}$Rb atoms in a painted or DMD-projected optical potential~\cite{Henderson2009NJP,Gauthier2016Optica}, with
+$\omega_0=2\pi\times(50$--$200)\,$Hz and $\ell=10$--$30\,\mu$m, $\hbar_{\mathrm{eff}}=10^{-3}$--$2\times10^{-2}$,
+the range simulated below, with a model time unit of $1$--$3\,$ms and ramps of $0.1$--$1\,$s; the pump is the
+harmonic part of the potential turned from confining to anti-confining, and the readout is the imaged population of
+the $K$ wells. Cold-atom scattering off painted potentials has been proposed precisely as a test of fractal
+basins at finite wave-packet resolution~\cite{Daza2017PRA,Daza2018chapter}. A trapped ion in a shaped
+two-dimensional potential ($m=40\,$u, $\omega_0=2\pi\times1\,$MHz, $\ell=0.1$--$1\,\mu$m) gives
+$\hbar_{\mathrm{eff}}=2\times10^{-4}$--$2\times10^{-2}$. Two coupled Kerr parametric
+oscillators~\cite{Goto2021PRR,Margiani2023PRR,Heugel2024PRE,Ameye2025PRR} realise two degrees of freedom with
+$\hbar_{\mathrm{eff}}\simeq1/\bar n$, the inverse photon number of the bifurcated state, which is of order
+$0.1$--$1$ in present superconducting devices~\cite{Grimm2020Nature}: the deep vacuum-noise regime of
+Sec.~\ref{sec:qnum}, with a Hamiltonian that only approximates Eq.~\eqref{eq:U}.
+
+\subsection{Jacobi fields are semiclassical out-of-time-order commutators}
+The deviation $\partial x_i(t)/\partial p_j(0)$ is the Poisson bracket $-\{x_i(t),x_j(0)\}$. Its quantum
+counterpart is the commutator, and the out-of-time-order correlator~\cite{Larkin1969,Maldacena2016}
+\begin{equation}
+C_{ij}(t)=-\frac{\langle[x_i(t),x_j(0)]^2\rangle}{\hbar^2}\simeq
+\left\langle\left(\frac{\partial x_i(t)}{\partial p_j(0)}\right)^2\right\rangle
+\label{eq:otoc}
+\end{equation}
+until the Ehrenfest time. The derivative $\partial\bm x(t)/\partial p_j(0)$ is exactly the position part $\bm\xi(t)$ of
+the tangent vector started as in Eq.~\eqref{eq:Lambda} with $\hat{\bm e}=\hat{\bm e}_j$, so $C_{jj}\simeq\langle
+e^{2\Lambda}\rangle$ up to an $O(1)$ factor once the growth is exponential. The Ricci/Weyl decomposition of the Jacobi field therefore decomposes the early growth
+of quantum scrambling in the unit: the pump contributes $\sqrt{\max(0,-h_R)}$, the coupling $s$. We use
+Eq.~\eqref{eq:otoc} only to fix the Ehrenfest condition of the next subsection and do not evaluate the correlator.
+
+\subsection{Crossover to vacuum-noise decisions}
+The SB start of the quantum unit is the vacuum of the $\mu_0$ well, a minimum-uncertainty packet with variance
+$\hbar/2$ in each phase-space coordinate. Geometric optics fails for the decision when the stretched bundle
+resolves the basin structure, $\Lambda\simeq\frac12\ln(\ell^2/\hbar)$, the Ehrenfest condition written with
+the curvature integral of Eq.~\eqref{eq:linear}. Using Eq.~\eqref{eq:law} with $\epsstar=\sqrt{\hbar/2}$, the
+outcome is set by vacuum fluctuations for
+\begin{equation}
+\Tr\gtrsim T_c(\hbar)=\frac{\frac12\ln(2/\hbar)-4.66}{0.0354}.
+\label{eq:Tc}
+\end{equation}
+Equation~\eqref{eq:Tc} falls below the range $\Tr\ge50$ in which Eq.~\eqref{eq:law} was measured for
+$\hbar\gtrsim5\times10^{-6}$, and is negative for $\hbar\gtrsim2\times10^{-4}$: for any effective $\hbar$ in this
+range, slow ramps amplify vacuum noise into the decision, as assumed in the quantum-annealing picture of oscillator
+networks~\cite{Goto2016SciRep,Puri2017npj}. Classical SB with random initial momenta of size $L$ mimics this
+noise with $L\leftrightarrow\sqrt{\hbar/2}$. The simulations of Sec.~\ref{sec:qnum} support this quantitatively
+(Table~\ref{tab:qline}): the outcome entropy $H$ of a packet, averaged over lines of initial momenta, is to a good
+approximation a function of $x=\sqrt{\hbar/2}/\epsstar(\Tr)$ alone [Fig.~\ref{fig:quantum}(c)]. For $\Tr=10$, $H/\ln3=0.29$, $0.38$, $0.53$,
+$0.65$, $0.77$, $0.87$ at $x=0.83$, $1.2$, $1.9$, $2.6$, $3.7$, $5.3$; for $\Tr=30$, $0.66$, $0.78$, $0.89$, $0.94$,
+$0.95$, $0.97$ at $x=2.4$, $3.4$, $5.4$, $7.7$, $11$, $15$; for $\Tr\ge100$ ($x>10^2$) it saturates at
+$0.97$--$0.99$. Interpolating the $\Tr=10$ curve to the $x$ values of $\Tr=30$ gives $0.62$, $0.74$, $0.87$ against
+$0.66$, $0.78$, $0.89$: the collapse holds to within $0.04$. The classical sensitivity scale, which the curvature
+predicts, therefore sets the quantum randomness of the decision.
+
+\subsection{Wave packets on Wada basins}
+\label{sec:qwada}
+A packet of width $\sqrt{\hbar/2}$ placed on a two-colour boundary splits into two outcomes; on a Wada boundary it
+must split into all $K$. The natural quantum observables for a line of coherent states $|\bm z=0,\bm p_0\rangle$
+crossing the basins are the fraction of undecided packets, $f_{\mathrm{unc}}$ ($\max_kP_k<0.9$), and, among them,
+the fraction with all $K$ outcomes present, $f_{\mathrm{all}K}$ ($P_k>0.05$ for every $k$). Two semiclassical
+expectations follow: (i) $f_{\mathrm{unc}}\propto\hbar^{\alpha/2}$ with $\alpha$ the classical uncertainty exponent
+($\alpha_\varepsilon=0.96\to0.31$ for $\Tr=10\to300$), once $\sqrt{\hbar/2}$ is small compared with the basin
+blocks; (ii) $f_{\mathrm{all}K}$ reflects the classical Wada measure $\Wv$ once $\sqrt{\hbar/2}\ll\epsstar$. The
+truncated Wigner approximation (TWA)~\cite{Polkovnikov2010}, classical trajectories sampled from the Wigner function
+of the packet, satisfies both by construction and is the correct classical reference at the resolution of the
+packet; deviations of the full quantum dynamics from TWA measure interference and tunnelling across the fractal
+boundary. Three effects limit $f_{\mathrm{all}K}$ as a Wada diagnostic and must be separated from it: at large
+$\sqrt{\hbar/2}/\epsstar$ a packet covers many boundary layers and shows all $K$ exits whatever the boundary
+(covering); at small width the weight of the minority basin inside the packet falls below the fixed threshold
+(threshold); and for fast ramps the three sector basins of the $\bm p_0$-plane meet at $\bm p_0=0$, where any packet
+sees all three exits (junction). Smearing of Wada basins by classical noise is known~\cite{Seoane2010IJBC}; to our
+knowledge the quantum counterpart has not been reported (a title search of the Wada-basin literature from
+Ref.~\onlinecite{KennedyYorke1991} to Ref.~\onlinecite{Wagemakers2021DCDSB} finds no wave or quantum study); the
+closest work treats wave-packet dynamics in the H\'enon--Heiles potential~\cite{FeitFleck1984,Joseph2016IJBC}, the
+finite-resolution basin entropy of cold-atom scattering~\cite{Daza2017PRA,Daza2018chapter}, and the resonances of
+open chaotic systems~\cite{Lu2003PRL,Nonnenmacher2011}.
+
+\subsection{Curvature-quantised selection}
+Quantising the transition-state estimate~\eqref{eq:tst} uses both curvature eigenvalues at saddle $k$: the stable
+one quantises the transverse motion and the unstable one, $\omega_{u,k}^2=-R_{t\parallel t\parallel}$, controls
+barrier transmission~\cite{Kemble1935}:
+\begin{equation}
+p_k\propto\sum_{n\ge0}\left[1+\exp\left(-\frac{2\pi\,(E-U_{s,k}-\hbar\nu_k(n+\frac12))}{\hbar\,\omega_{u,k}}\right)
+\right]^{-1}.
+\label{eq:qtst}
+\end{equation}
+For $\hbar\to0$ the sum becomes $\max(0,E-U_{s,k})/\hbar\nu_k$ and Eq.~\eqref{eq:tst} is recovered. Two quantum
+effects compete: the zero-point term $\hbar\nu_k/2$ raises every effective barrier, and tunnelling lets the wave
+leave before the classical threshold. Both enter through the curvature of the pp-wave at the saddles. The vacuum
+simulations (Table~\ref{tab:qvac}) show that the quantum probability of the deepest well is never below the TWA value
+and exceeds it by up to $0.13$ ($0.91$ against $0.78$ at $\hbar=0.01$, $\Tr=300$, $h_x=-0.01$); the excess grows
+with $\Tr$, i.e. as the excess energy at the crossing decreases and the discreteness of the transverse channels
+matters more. A zero-parameter test evaluates Eq.~\eqref{eq:qtst} and its classical limit at the first saddle
+crossing of every trajectory of the Wigner ensemble, with the saddle energies and both curvature eigenvalues of the
+frozen landscape at that pump value; the predicted excess is the crossed fraction times the mean difference of the two
+estimates (the Wigner ensembles used here reproduce the truncated-Wigner probabilities of Table~\ref{tab:qvac} to
+within $0.011$). Over the 16 entries of the table the predicted excess has the sign of the measured one in 14 cases (the
+other two are predictions of zero, $|\Delta|\le0.002$) and the same ordering (rank correlation $0.59$), but it accounts for
+only part of its size: $30$--$90\%$ at $\hbar=0.01$ (e.g.\ $0.062$ against $0.127$ and $0.066$ against $0.077$ at
+$\Tr=300$ for $h_x=-0.01$ and $-0.005$) and almost nothing at $\hbar=2.5\times10^{-3}$ ($\le0.02$ against $0.02$--$0.12$).
+Discrete transverse channels at the classical crossing thus explain the excess only where $\hbar\nu_k$ is comparable with
+the excess energy. The remainder is consistent with the later quantum decision derived below,
+Eq.~\eqref{eq:dmu}: the wave crosses only once its available energy, reduced by the transverse zero-point energy, clears
+the barrier, i.e.\ with little excess energy, which is the regime in which the bias dominates the selection in the
+classical ramps (Sec.~\ref{sec:bias}). Testing this quantitatively requires the crossing energy of the wave itself, which
+the truncated Wigner ensemble does not provide.
+
+\subsection{Quantum decision point}
+In the semiclassical count the vacuum occupies the phase volume $(2\pi\hbar)^2/2$ (half a state of a
+two-dimensional oscillator). The adiabatic argument of Sec.~\ref{sec:hh} then gives the quantum crossing point,
+and in the H\'enon--Heiles limit, from Eq.~\eqref{eq:mucross} with $E_0=\hbar\sqrt{|\mu_0|}$,
+\begin{equation}
+|\mu^{\mathrm Q}_{\mathrm{cross}}|\simeq(54\gamma^2\hbar)^{2/5},
+\label{eq:muq}
+\end{equation}
+i.e. $0.45$, $0.34$, $0.26$, $0.18$, $0.071$ for $\hbar=10^{-2}$, $5\times10^{-3}$, $2.5\times10^{-3}$, $10^{-3}$,
+$10^{-4}$ at $\gamma=0.5$. The exponent $2/5$ combines the H\'enon--Heiles scaling of the barrier, $|\mu|^3$, with
+the adiabatic scaling of the energy, $|\mu|^{1/2}$. The full landscape, with the quartic term, gives
+$|\mu^{\mathrm Q}_{\mathrm{cross}}|=0.38$, $0.30$, $0.23$, $0.17$, $0.068$ for the same $\hbar$, approaching
+Eq.~\eqref{eq:muq} as $\hbar\to0$. In the wave simulations the median absorption occurs later, at
+$\mu=-0.19$, $-0.13$, $-0.08$ for $\hbar=10^{-2}$, $5\times10^{-3}$, $2.5\times10^{-3}$ ($\Tr=300$, $h_x=0$),
+following the same trend. It is also later than in TWA, by an amount that depends on $\hbar$ but not on the ramp:
+$\delta\mu=0.020$, $0.031$, $0.043$, $0.060$, $0.084$ for $\hbar=10^{-3}$, $2.5\times10^{-3}$, $5\times10^{-3}$,
+$10^{-2}$, $2\times10^{-2}$ [Fig.~\ref{fig:quantum}(d)] (for $\hbar\le10^{-2}$ each value is the same for $\Tr=30$, $100$, $300$ to
+$\pm0.005$; at $\hbar=0.02$ the three ramps give $0.091$, $0.084$, $0.072$), i.e.
+\begin{equation}
+\delta\mu_{\mathrm{dec}}=\mu^{\mathrm Q}_{\mathrm{dec}}-\mu^{\mathrm{TWA}}_{\mathrm{dec}}\simeq0.61\sqrt{\hbar}
+=0.86\sqrt{\hbar/2}
+\label{eq:dmu}
+\end{equation}
+over a factor $20$ in $\hbar$. Being independent of $\Tr$, the shift is a shift in the pump value at which the
+packet leaves, not a fixed time delay. A channel argument gives its size and sign. In the H\'enon--Heiles scaling
+of Sec.~\ref{sec:hh} the crossing occurs when the available energy $e\,\hbar\omega$ equals the barrier, i.e.
+$|\mu|=(54\gamma^2\hbar\,e)^{2/5}$. For the Wigner ensemble the energies are distributed as
+$\hbar\omega\,\chi^2_4/4$, so the median trajectory has $e_{\mathrm{cl}}=0.84$; for the wave the ground-state
+energy $\hbar\omega$ must also pay for the rise of the transverse zero-point energy from $\hbar\omega/2$ in the
+well to $\sqrt3\,\hbar\omega/2$ at the H\'enon--Heiles saddle, $e_{\mathrm Q}=1-(\sqrt3-1)/2=0.63$. Hence
+\begin{equation}
+\delta\mu_{\mathrm{dec}}\simeq(54\gamma^2\hbar)^{2/5}\left(e_{\mathrm{cl}}^{2/5}-e_{\mathrm Q}^{2/5}\right)
+=0.099\,(54\gamma^2\hbar)^{2/5},
+\label{eq:dmu_est}
+\end{equation}
+which is $0.018$, $0.026$, $0.035$, $0.046$, $0.061$ for the five $\hbar$ above, against the measured $0.020$,
+$0.031$, $0.043$, $0.060$, $0.084$: the sign, the magnitude and the independence of $\Tr$ are reproduced without
+a free parameter; the measured exponent ($0.48$) is steeper than the H\'enon--Heiles $2/5$ because the quartic term
+is $25$--$50\%$ of the cubic one at the relevant $|\mu|$. The same argument predicts the opposite sign in one
+dimension, where there is no transverse channel and the Wigner median $e_{\mathrm{cl}}=0.35$ lies below the
+ground state $e_{\mathrm Q}=1/2$: the wave should leave \emph{earlier}. A one-dimensional control (the radial cut
+of the unit along the escape direction, same ramp, packet and readout; \texttt{qsb\_1d.py}) indeed gives
+$\delta\mu<0$: at $\Tr=300$, where the whole packet is absorbed, $\delta\mu=-0.062$, $-0.051$, $-0.037$,
+$-0.026$, $-0.015$, $-0.0095$ for $\hbar=0.02$, $0.01$, $5\times10^{-3}$, $2.5\times10^{-3}$, $10^{-3}$,
+$5\times10^{-4}$, against the one-dimensional channel estimate $-0.061$, $-0.046$, $-0.035$, $-0.027$, $-0.018$,
+$-0.014$, with the same exponent $0.5$ as in two dimensions (faster ramps are not used in one dimension, where part of
+the packet is left in the shallow well that the cut produces on the ridge side). The transverse zero-point energy
+at the saddle, i.e. the stable curvature eigenvalue of Eq.~\eqref{eq:qtst}, is therefore what delays the quantum
+decision, and the estimate~\eqref{eq:dmu_est} fixes its size to $10$--$30\%$ in both dimensions.
+
+\subsection{Numerical protocol and results}
+\label{sec:qnum}
+We solve Eq.~\eqref{eq:schr} with a second-order split-operator Fourier method~\cite{Feit1982} on an $N\times N$
+grid, $N\approx2L_{\mathrm{box}}p_{\max}/\pi\hbar$ ($N=320$ at $\hbar=0.02$ to $12288$ at $\hbar=5\times10^{-4}$), with
+the box and momentum range set from an energy bound of the packets (during the ramp $U(\bm x,t)\ge U(\bm x,\mu_1)$,
+so the accessible region lies inside $\{U(\bm x,\mu_1)<E_{\mathrm{bound}}\}$; $L_{\mathrm{box}}\ge3$, $p_{\max}\ge3$)
+and $\Delta t=4\times10^{-3}$ as in the classical runs. The readout holes are replaced by a complex absorbing
+potential $-iW_0(1-d^2/R_k^2)^2$ inside hole $k$ ($W_0=0.5$); the probability absorbed in hole $k$ is the outcome
+probability $P_k$, and a weak absorber near the box edge catches anything that would reach it. The same model, holes
+and ramp as in the classical runs are used ($T_{\mathrm{hold}}=100$), and each quantum run is accompanied by a TWA
+ensemble ($2000$ trajectories per packet; $8000$ for the vacuum runs of Table~\ref{tab:qvac} at
+$\hbar\le0.01$) and by the classical trajectory of the packet centre. Packets are placed on lines of 41 initial
+momenta, $\bm p_0=s(\cos\varphi,\sin\varphi)$, $|s|\le0.3$, at $\bm z=0$ (ramped unit), or on lines of 41 positions
+with tangential momenta at fixed energy (static unit). Because adjacent packets on a line overlap
+(spacing $0.015$, width $\sqrt{\hbar/2}=0.016$--$0.1$) and a line crosses the basin boundary only a few times, a single
+line carries a statistical error of order $0.1$ in $f_{\mathrm{all}K}$; we therefore pool $8$ lines with
+directions $\varphi\in[0,\pi/6)$ (the fundamental domain of the $C_{3v}$ symmetry) at $\Tr=10$ for
+$\hbar\ge2.5\times10^{-3}$, $3$ lines elsewhere, and quote bootstrap errors over lines. For the static unit $5$
+lines through the origin are pooled. Since the quantum results agree with TWA to $O(\hbar)$ (below), the
+$(\Tr,\hbar)$ plane of the ramped unit was mapped with TWA alone ($\Tr=5$--$50$, $\hbar=10^{-4}$--$0.02$, $8$ lines
+each) and the full wave equation was solved at selected points.
+
+\emph{Checks.} At $h_x=0$ the three outcome probabilities of the vacuum are $1/3$ to four digits; the probability
+left in the box at the end is below $10^{-4}$ and the edge absorber collects less than $10^{-3}$. Halving $\Delta t$
+at $\Tr=10$, where the outcome probabilities are sensitive, leaves $f_{\mathrm{unc}}$, $f_{\mathrm{all}K}$ and $H$
+unchanged to three digits at $\hbar=2.5\times10^{-3}$ and $10^{-3}$; raising $p_{\max}$ to $4.5$ ($N=1184\to1760$) at
+$\hbar=5\times10^{-3}$ leaves them unchanged as well. For the static unit at $\Delta E=3$, where the packets cross
+the holes at speed $\sim2$, the absorber strength matters: the mean $L_1$ distance between quantum and TWA outcome
+distributions is $0.19$, $0.14$, $0.11$ for $W_0=0.25$, $0.5$, $1$, so the quantum--TWA comparison there carries a
+systematic uncertainty of $\sim0.1$ (at $\Delta E=0.3$ it is $0.005$ for all $W_0$).
+
+\emph{Quantum versus TWA.} For the ramped unit the quantum outcome probabilities agree with TWA to a mean $L_1$
+distance of $0.01$--$0.03$ for $\hbar\le2.5\times10^{-3}$, growing to $0.1$ at $\hbar=0.02$. The deviation is
+systematic: the wave is always less mixed than its Wigner ensemble, $H^{\mathrm Q}<H^{\mathrm{TWA}}$, with
+$(H^{\mathrm{TWA}}-H^{\mathrm Q})/\ln3=0.036$, $0.018$, $0.009$, $0.004$ for $\hbar=5\times10^{-3}$, $2.5\times10^{-3}$,
+$10^{-3}$, $5\times10^{-4}$ at $\Tr=10$, i.e. proportional to $\hbar$ (it saturates at $0.05$--$0.06$ for
+$\hbar\ge0.01$, where $H$ itself saturates). Together with the excess probability of the deepest well and the
+later decision of the vacuum (Eq.~\eqref{eq:dmu}), the quantum corrections all act in the direction of a more
+ordered, later decision.
+
+\emph{Ramped unit} (Table~\ref{tab:qline}). The classical scale $\epsstar(0.1)$ is $0.019$ at $\Tr=10$ and
+$6.5\times10^{-3}$, $2.5\times10^{-4}$, $3\times10^{-7}$ at $\Tr=30$, $100$, $300$, so all accessible $\hbar$ have
+$x=\sqrt{\hbar/2}/\epsstar>1$ except $\hbar=5\times10^{-4}$ at $\Tr=10$ ($x=0.83$). For $\Tr\ge30$ and
+$\hbar\ge2.5\times10^{-3}$ every packet is undecided and sees all three exits ($x\ge5$): this is the vacuum-noise
+regime of Eq.~\eqref{eq:Tc} and the covering effect, not a test of the Wada property. At $\Tr=10$,
+$f_{\mathrm{unc}}$ falls from $1$ to $0.43$ as $\hbar$ decreases from $0.02$ to $5\times10^{-4}$, with an overall
+logarithmic slope $0.28$ (TWA $0.30$) that steepens to $0.36$ between the two smallest $\hbar$, towards the
+semiclassical $\alpha/2=0.48$; the shallow slope at larger $\hbar$ is a finite-width effect (the width is comparable
+with the $0.1$--$0.2$ blocks of the basins), present in TWA as well. $f_{\mathrm{all}K}$ at a fixed threshold falls
+monotonically, $1\to0.74\to0.59\to0.48\to0.32\to0.21$, through the classical $\Wv=0.28$ without settling, and
+depends on the threshold ($0.36$, $0.21$, $0.17$ for thresholds $0.02$, $0.05$, $0.1$ at $\hbar=5\times10^{-4}$);
+by itself it is not an estimate of $\Wv$.
+
+\emph{Wada ladder} (Table~\ref{tab:qladder}, Fig.~\ref{fig:ladder}). The threshold and junction effects are removed by (i) comparing
+different ramps at the same packet width and (ii) excluding the packets with $|s|<0.1$, which sit on the
+$\bm p_0=0$ junction. The TWA map then shows, at $\hbar=10^{-4}$ (width $7\times10^{-3}$, $x=0.2$--$0.6$ for
+$\Tr\le20$), $f_{\mathrm{all}K}=0.00$, $0.02$, $0.55$, $0.54$, $0.70$, $0.89$ for $\Tr=5$, $10$, $15$, $20$, $30$, $50$,
+against the classical $\Wv=0.22$, $0.28$, $0.22$, $0.51$, $0.69$, $0.96$ measured with the refinement test of
+Sec.~\ref{sec:ramp} ($\Tr=5$, $15$, $20$ added for this purpose). For $\Tr\ge20$ the two agree within $0.07$. For
+$\Tr\le10$ the basins of the $\bm p_0$-plane are smooth sectors meeting at the origin (six sectors at $\Tr=5$); away
+from the junction the packets split into two exits only, and the classical $\Wv$ of $0.2$--$0.3$ comes from the
+boxes at the sector vertices that the exclusion removes. With the junction included the fast ramps show instead a
+plateau $f_{\mathrm{all}K}\simeq0.55$ independent of $\hbar$ (both the junction packets and the undecided packets
+scale with the width), which is the junction, not Wada. $\Tr=15$ is the one irregular case, with
+$f_{\mathrm{all}K}=0.55$, $0.36$, $0.24$, $0.29$ for $\hbar=10^{-4}$ to $10^{-3}$ against $\Wv=0.22$; its basins are
+sectors with thin Wada stripes along the sector edges, which dominate the undecided set only at the smallest widths.
+The full wave equation, solved at seven points of the ladder, reproduces the TWA values of the junction-excluded
+$f_{\mathrm{all}K}$ to within the errors (Table~\ref{tab:qladder}, last column). The operational statement is
+therefore: the outcome distribution of a wave packet is the classical basin structure seen at the resolution
+$\sqrt{\hbar/2}$, and at resolutions below $\epsstar$ the fraction of undecided packets that split into all $K$ exits
+tracks the Wada measure of the ramp; the quantum corrections are $O(\hbar)$ and reduce the mixing.
+
+\begin{figure}
+\figfile{figs/fig5_ladder.pdf}
+\caption{Wada ladder. (a) Fraction of undecided packets that split into all three exits (threshold $0.05$, TWA, 8 lines,
+bootstrap errors) against $\hbar$ for six ramps, packets on the $\bm p_0=0$ junction excluded; dashed: junction included
+($\Tr=5$, $10$). (b) The same fraction at $\hbar=10^{-4}$ against the classical Wada measure of each ramp (labels:
+$\Tr$); open diamonds: full wave equation at the $\hbar$ of Table~\ref{tab:qladder}; line: equality.}
+\label{fig:ladder}
+\end{figure}
+
+\emph{Static unit} (Table~\ref{tab:qstatic}). With the pump frozen at $\mu_1$ most packets are decided
+($f_{\mathrm{unc}}=0.20$--$0.23$). Inside the Wada window ($\Delta E=0.3$, $\Wv=0.995$) the undecided packets split
+into all three exits in $0.72\pm0.05$ of the cases at the $0.05$ threshold ($0.95$ at $0.02$); outside it
+($\Delta E=3$, $\Wv=0.58$) in $0.43\pm0.12$ ($0.62$ at $0.02$); with shallow readout ($f_{\mathrm h}=0.1$, $\Wv=0.76$)
+in $0.75$ (one line). The ordering follows $\Wv$ at every threshold. Quantum and TWA coincide at $\Delta E=0.3$
+($L_1=0.005$); at $\Delta E=3$ the quantum fraction of undecided packets is higher ($0.23$ against $0.18$), within the
+absorber uncertainty quoted above.
+
+\emph{Vacuum and bias} (Table~\ref{tab:qvac}). The probability of the deepest well grows with $\Tr$ and with decreasing
+$\hbar$ in both descriptions, and the quantum value exceeds TWA (Sec.~\ref{sec:quantum}, curvature-quantised selection);
+at $\hbar=10^{-3}$, $\Tr=100$ it is $0.98$ against $0.92$ for $h_x=-0.005$.
+
+\begin{table*}
+\caption{Quantised ramped unit, lines of 41 packets at $\bm z=0$, pooled over line directions ($n_\ell$ lines;
+errors from a bootstrap over lines). $x=\sqrt{\hbar/2}/\epsstar(0.1)$; $f_{\mathrm{unc}}$: fraction of undecided
+packets ($\max_kP_k<0.9$); $f_{\mathrm{all}K}$: fraction of undecided packets with all $P_k>0.05$; $H$: mean outcome
+entropy; $L_1$: mean distance between quantum and TWA outcome distributions. Quantum / TWA.}
+\label{tab:qline}
+\begin{ruledtabular}
+\begin{tabular}{ccccccc}
+$\Tr$ & $\hbar$ & $x$ & $n_\ell$ & $f_{\mathrm{unc}}$ & $f_{\mathrm{all}K}$ & $H/\ln3$ (q / TWA), $L_1$\\
+\hline
+10 & 0.0005 & 0.83 & 3 & 0.43(4) / 0.45 & 0.21(2) / 0.20 & 0.290 / 0.294, 0.010\\
+10 & 0.001 & 1.2 & 3 & 0.55(1) / 0.55 & 0.32(2) / 0.32 & 0.382 / 0.391, 0.014\\
+10 & 0.0025 & 1.9 & 8 & 0.70(3) / 0.71 & 0.48(3) / 0.49 & 0.528 / 0.546, 0.025\\
+10 & 0.005 & 2.6 & 8 & 0.83(5) / 0.88 & 0.59(4) / 0.67 & 0.653 / 0.689, 0.044\\
+10 & 0.01 & 3.7 & 8 & 0.98(2) / 1.00 & 0.74(2) / 0.99 & 0.766 / 0.825, 0.080\\
+10 & 0.02 & 5.3 & 8 & 1.00 / 1.00 & 1.00 / 1.00 & 0.866 / 0.920, 0.109\\
+30 & 0.0005 & 2.4 & 1 & 0.85 / 0.85 & 0.71 / 0.80 & 0.663 / 0.679, 0.030\\
+30 & 0.001 & 3.4 & 1 & 0.95 / 0.95 & 0.97 / 1.00 & 0.781 / 0.795, 0.040\\
+30 & 0.0025 & 5.4 & 1 & 1.00 / 1.00 & 1.00 / 1.00 & 0.891 / 0.903, 0.048\\
+30 & 0.005--0.02 & 7.7--15 & 1 & 1.00 / 1.00 & 1.00 / 1.00 & 0.94--0.97 / 0.95--0.99, 0.06--0.10\\
+100 & 0.0025--0.02 & 141--398 & 1 & 1.00 / 1.00 & 1.00 / 1.00 & 0.97--0.98 / 0.98--1.00, 0.09--0.18\\
+300 & 0.0025--0.01 & $\sim10^5$ & 1 & 1.00 / 1.00 & 1.00 / 1.00 & 0.98--0.99 / 0.99--1.00, 0.09--0.12\\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}
+
+\begin{table}
+\caption{Wada ladder: fraction of undecided packets that split into all three exits, packets with $|s|<0.1$
+(the $\bm p_0=0$ junction) excluded. TWA map at $\hbar=10^{-4}$ and $10^{-3}$ (8 lines each, bootstrap errors);
+classical $\Wv$ from the refinement test on a $600^2$ grid of initial momenta; last column: full wave equation at the
+indicated $\hbar$ (3 lines; 1 line at $\Tr=30$; quantum / TWA).}
+\label{tab:qladder}
+\begin{ruledtabular}
+\begin{tabular}{cccccc}
+$\Tr$ & $\epsstar(0.1)$ & $\Wv$ & $f_{\mathrm{all}K}$, $\hbar=10^{-4}$ & $\hbar=10^{-3}$ & wave (q / TWA)\\
+\hline
+5 & 0.030 & 0.22 & 0.00 & 0.15(6) & $\hbar=2.5\times10^{-3}$: 0.34 / 0.34\\
+10 & 0.019 & 0.28 & 0.02(2) & 0.20(2) & $\hbar=10^{-3}$: 0.18 / 0.18\\
+15 & 0.014 & 0.22 & 0.55(8) & 0.29(5) & $\hbar=10^{-3}$: 0.25 / 0.26\\
+20 & 0.011 & 0.51 & 0.54(11) & 0.77(5) & $\hbar=5\times10^{-4}$: 0.62 / 0.62\\
+30 & 0.0065 & 0.69 & 0.70(2) & 0.94(3) & $\hbar=5\times10^{-4}$: 0.79 / 0.79\\
+50 & 0.0020 & 0.96 & 0.89(4) & 1.00 & --\\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+\begin{table}
+\caption{Quantised static unit ($\mu=0.5$), $\hbar=0.005$, five lines of 41 packets at fixed energy pooled
+($f_{\mathrm h}=0.1$: one line). $n_{\mathrm{unc}}$: undecided packets; $f_{\mathrm{all}K}$ among them at the
+thresholds $0.05$ and $0.02$ (quantum; TWA at $0.05$ in parentheses); classical $\Wv$ from Table~\ref{tab:static}
+and Table~\ref{tab:holes}.}
+\label{tab:qstatic}
+\begin{ruledtabular}
+\begin{tabular}{lcccc}
+slice & $n_{\mathrm{unc}}$ & $f_{\mathrm{all}K}$ (0.05) & (0.02) & $\Wv$\\
+\hline
+$\Delta E=0.3$ & 39 & 0.72(5) (0.67) & 0.95 & 0.995\\
+$\Delta E=3$ & 47 & 0.43(12) (0.41) & 0.62 & 0.58\\
+$\Delta E=0.3$, $f_{\mathrm h}=0.1$ & 24 & 0.75 (0.81) & 0.96 & 0.76\\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+\begin{table}
+\caption{Vacuum of the $\mu_0$ well under a bias: probability of the deepest well, quantum / TWA ($8000$
+trajectories), for $\Tr=10/30/100/300$.}
+\label{tab:qvac}
+\begin{ruledtabular}
+\begin{tabular}{lcl}
+$\hbar$ & $h_x$ & $p_{\mathrm{lowest}}$ at $\Tr=10/30/100/300$\\
+\hline
+0.0025 & $-0.005$ & .56/.54, .65/.60, .85/.75, .95/.83\\
+0.0025 & $-0.01$ & .77/.74, .89/.83, .99/.93, 1.00/.97\\
+0.01 & $-0.005$ & .44/.43, .49/.45, .58/.51, .67/.59\\
+0.01 & $-0.01$ & .56/.53, .65/.58, .81/.69, .91/.78\\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+\begin{figure*}
+\figfile{figs/fig6_quantum.pdf}
+\caption{Quantised unit. (a) Amplitude $|\psi|$ of the vacuum of the $\mu_0$ well ($\hbar=0.01$, $\Tr=300$, no bias)
+at successive pump values, with the readout holes; the packet leaves the central well over the three saddles before the pump
+crosses zero. (b) Outcome probabilities along a line of 41 packets ($\Tr=10$, $\hbar=2.5\times10^{-3}$): wave (lines)
+and truncated Wigner (circles). (c) Outcome entropy against $x=\sqrt{\hbar/2}/\epsstar(\Tr)$ for two ramps.
+(d) Decision shift of the wave relative to its Wigner ensemble in two dimensions (later) and in the one-dimensional control
+(earlier), with the channel estimates Eq.~\eqref{eq:dmu_est} (lines).}
+\label{fig:quantum}
+\end{figure*}
+
+% =============================================================================
+\section{Discussion}
+\label{sec:discussion}
+
+\emph{What the geometry adds.} Any potential system is a geodesic flow after the Eisenhart lift, so the lift by
+itself is not a result. It becomes useful here because (i) the two ingredients of SB map onto the two
+irreducible parts of the curvature, (ii) the Jacobi field turns the curvature into a quantitative prediction of
+the decision sensitivity, including its linear growth with the ramp time, and (iii) the same spacetime carries
+the quantum unit, which makes the classical sensitivity a statement about when vacuum fluctuations decide, a
+statement the wave simulations confirm ($H$ a function of $\sqrt{\hbar/2}/\epsstar$ alone).
+
+\emph{Implications for SB (interpretive).} In a multistate unit with (near-)degenerate exits: run-to-run diversity of
+results grows exponentially with the ramp time; the decision is taken while the barriers are being lowered
+(before $\mu=0$ when $K<P$), which is where schedule tuning should act; the first well entered was final in all our runs,
+which suggests an early-stopping rule; and slow ramps amplify small biases statistically. We make no
+claim on solution quality of full SB. In the small multi-spin Ising instances we tested, the exponential
+sensitivity was not observed (Appendix~\ref{app:multispin}).
+
+\emph{Relation to earlier work.} Our static results extend the Wada geodesic scattering of
+Refs.~\onlinecite{Rossetto2020IASCS,Rossetto2026Chaos} to confined units with readout. The rising pump is a
+parameter drift~\cite{Janosi2019Chaos,Janosi2024PhysRep}; here the drift ends in a decision, and we quantify its
+sensitivity law and its selection probabilities. The Riemannian estimate of instability follows
+Refs.~\onlinecite{Pettini1993PRE,Casetti1996PRE,Casetti2000PhysRep}; the selection problem is the
+bifurcating-reaction problem of Ref.~\onlinecite{Collins2013JCP}. The post-bifurcation decision of the
+second-order case ($K=4$, $P=4$) is a slow passage through a pitchfork bifurcation; in dissipative systems the
+passage is delayed by the memory of the stable phase~\cite{Mandel1987JSP,Baer1989SIAM,Neishtadt2009DCDSS,Maree1996SIAM},
+in Hamiltonian systems it changes the action~\cite{Haberman2000Chaos,Diminnie2002SAM}, and here it is followed by
+the chaotic exit selection that produces the exponential sensitivity even without a first-order transition. The
+dependence of the Wada measure on the readout depth parallels the ``uncertain basins'' of open Hamiltonian systems
+with small exits~\cite{Aguirre2003PRE}. On the SB side, the Goto group has since added thermal
+fluctuations~\cite{Kanao2022CommPhys}, higher-order cost functions~\cite{Kanao2023APEX} and a study of chaos in
+coupled Kerr parametric oscillators~\cite{Goto2021PRR}; coherent Ising machines~\cite{McMahon2016Science,
+Inagaki2016Science} decide through the same kind of pumped bifurcation, with two exits per spin.
+
+\emph{Limitations.} One unit with one complex variable; the frozen-landscape rate needs the decision point as input
+(estimated a priori to within $30\%$), and the one-parameter prediction holds to a factor of two in and out of sample; the curvature decomposition is the trace/traceless split of
+the Hessian and adds predictive power only through the Jacobi field; the quantum simulations reach $\hbar=5\times10^{-4}$
+(packet width $0.016$), below the classical sensitivity scale only for the fastest ramps, and the channel estimate
+of the quantum decision shift is semi-quantitative (exponent $0.4$ against the measured $0.5$), and the quantised flux
+estimate accounts for only part of the quantum excess of the deepest well; the exit time is used
+as a proxy for the decision time in the
+classical ramps, with the sector-based decision time of Sec.~\ref{sec:decision} as the independent check.
+
+\emph{Outlook.} Fractal Weyl laws~\cite{Lu2003PRL} for the resonances of the frozen unit; networks of Potts or clock
+units with planted near-degeneracy, the setting in which the single-unit laws should carry over (Appendix~\ref{app:multispin});
+the time-dependent transition-state theory of chemical reactions~\cite{Bartsch2008ACP} as a route to the selection
+probabilities beyond the frozen saddle; an experiment in which $\hbar$ can be tuned.
+
+% =============================================================================
+\appendix
+
+\section{Numerics and verification}
+\label{app:numerics}
+Velocity Verlet with $\Delta t=4\times10^{-3}$ unless stated ($2\times10^{-3}$ and $10^{-3}$ at $\Tr=300$). Refined
+boundary points are confirmed with $\Delta t/2$ and DOP853; the agreement rates are listed in
+Tables~\ref{tab:static} and~\ref{tab:ramp}. In M0 with $K=5$ the reported energy drift (0.44) is recorded at the exit
+step ($|z|\ge5$, $|U|\sim10^3$) and does not affect labels ($\Delta t/2$ and DOP853 agreement 1.0). The Jacobi
+fields use the exact linearisation of the Verlet map with the analytic Hessian (checked against finite differences
+to $\sim10^{-10}$). GPU code (PyTorch) and CPU code give identical labels. Basin grids and wave-packet simulations ran on
+two NVIDIA GH200 superchips: a ramped $600^2$ grid with refinement takes $3$--$4$ minutes for $\Tr\le20$, a vacuum packet on a $608^2$ grid
+($\hbar=0.01$, $\Tr=300$) $40$ seconds, and the finest grids ($12288^2$, $\hbar=5\times10^{-4}$) proportionally longer.
+Jacobi fields, transition-state estimates and the one-dimensional control ran on CPUs (minutes per configuration).
+
+\section{A moving decision point: $K=4$, $P=6$}
+\label{app:k4p6}
+For $K=4$, $P=6$ the frozen-landscape integral of Eq.~\eqref{eq:linear}, taken to the $\Tr=300$ exit, overestimates the
+slope measured over $\Tr=300$--$1000$ by a factor 2--3, and $\Lambda_{90}$ is not linear in $\Tr$ ($10.8\to17.5$ between
+$\Tr=300$ and $1000$, slope $0.010$, against $0.017$ over $100$--$300$). Two explanations were tested and excluded. (i) An
+ensemble effect: a frozen ensemble restricted to zero angular momentum, like the ramped ensemble started at $\bm z=0$,
+lowers the predicted slope by only $13\%$ ($0.0138$ against $0.0159$ for the median class). (ii) A failure of the
+adiabatic energy law: the phase volume below the saddle is conserved to $0.2\%$ along the ramp, and the median energy of
+the trajectories still in the central cell falls below the law only because the energetic ones leave first, for $K=3$ as
+much as for $K=4$. The measured sensitivity confirms that the slowing is real: $\ln\epsstar(0.1)=-9.9$ at $\Tr=300$ and
+$-16.2$ at $\Tr=1000$ ($-16.1$ with $\Delta t/2$), slope $0.009$. The cause is the decision point, which moves from
+$\mu=-0.13$ to $-0.18$ (median exit; last sector change $-0.19$ at $\Tr=1000$) and truncates the chaotic band
+$-0.45\lesssim\mu\lesssim-0.19$. Taking the frozen integral to the actual decision point gives $0.011$, against the
+measured $0.009$--$0.010$; taking it to the $\Tr=300$ exit gives $0.016$, against $0.016$--$0.017$ measured over
+$\Tr=100$--$300$.
+
+\section{Multi-spin Ising SB: scope}
+\label{app:multispin}
+We repeated the sensitivity analysis for adiabatic SB on Sherrington--Kirkpatrick instances ($N=4$, $8$, $16$;
+three instances each; $h=0$, labels modulo global flip; $\Tr=10$--$1000$) to delimit the scope of the single-unit
+results. We did not observe them: in 7 of 9 instances $\epsstar$ \emph{increases} with $\Tr$ and the ground-state probability rises to 1;
+the decision takes place after the bifurcation ($p_{\mathrm{last}}-p_c\approx0.1$--$0.3$); the collapse fails
+(ratio $0.43$). In these instances the ground state is non-degenerate and a slow ramp follows it adiabatically. Fast ramps ($\Tr=10$) produce apparent sensitivity only because the conservative
+dynamics keeps flipping signs during the hold. Genuine sensitivity appears in two instances at secondary
+bifurcations (power-law $f(\varepsilon)$ with $\alpha\approx0.2$--$0.25$), which are the instances where
+adiabatic SB follows a wrong branch. Nine small instances do not establish a necessary condition. They differ from
+the unit in having a non-degenerate ground state, which may be why the exponential law is absent; three exits are needed
+for Wada basins but not, as far as we know, for exponential sensitivity, and a network of two-valued variables can have
+many final states. Networks with planted near-degeneracy, of Ising, Potts or clock variables, are the natural place to
+look for it; a systematic study, with a decision criterion suited to the
+conservative dynamics, is left for future work.
+
+\begin{acknowledgments}
+This study was financed, in part, by the S\~ao Paulo Research Foundation (FAPESP), Brasil. Process Numbers
+\#2025/25586-5 and \#2021/02120-0. The author thanks Elisabete M. de Gouveia Dal Pino for her support.
+\end{acknowledgments}
+
+\section*{Data availability}
+The simulation codes (classical basins and Wada tests, Jacobi fields, transition-state estimates, split-operator and
+truncated-Wigner solvers, one-dimensional control, figure scripts) and the data underlying all tables and figures are
+available from the author on reasonable request and will be deposited in a public repository with a DOI upon publication.
+
+\bibliography{refs}
+
+\end{document}

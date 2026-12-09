@@ -1,0 +1,18 @@
+adiabatic_decision.py 0.1.0 (2026-10-30)
+args: {"K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu_end": 0.2, "n_mu": 41, "hx": 0.0, "hy": 0.0, "L": 0.3, "n_sample": 2000, "hbar": [0.02, 0.01, 0.005, 0.0025, 0.001, 0.0001], "grid": 201, "seed": 1, "out": "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/smoke/adiabatic"}
+
+outer wells appear at mu ~ -0.5500;  central well last seen at mu ~ -0.0100
+Henon-Heiles check (E_HH at the saddle -> 1/6 = 0.1667 as mu -> 0-): mu=-0.160: 0.1875, mu=-0.130: 0.1830, mu=-0.100: 0.1789, mu=-0.070: 0.1750, mu=-0.040: 0.1713, mu=-0.010: 0.1678
+
+classical start z=0 (crossing mu = lower bound of the decision; compare mu_exit as T_ramp grows)
+  square L=0.3: mu_cross median -0.530  (q10 -0.550, q90 -0.316), never 0.000, median E0 0.0290, HH closed form -0.688
+  disk   L=0.3: mu_cross median -0.498  (q10 -0.550, q90 -0.293), never 0.000, median E0 0.0232, HH closed form -0.628
+  mu_exit reference (jacobi_n1e4, square L=0.3): Tr10: +0.345, Tr30: -0.159, Tr100: -0.306, Tr300: -0.388
+
+quantum vacuum (Omega_0 = (2 pi hbar)^2 / 2): crossing mu; tunnelling makes the true decision earlier
+  hbar=0.02     E0_equiv=0.01994  mu_cross=-0.477  HH closed form -0.592
+  hbar=0.01     E0_equiv=0.009981  mu_cross=-0.383  HH closed form -0.449
+  hbar=0.005    E0_equiv=0.004995  mu_cross=-0.302  HH closed form -0.340
+  hbar=0.0025   E0_equiv=0.002492  mu_cross=-0.235  HH closed form -0.258
+  hbar=0.001    E0_equiv=0.001006  mu_cross=-0.167  HH closed form -0.179
+  hbar=0.0001   E0_equiv=2.08e-05  mu_cross=-0.069  HH closed form -0.071

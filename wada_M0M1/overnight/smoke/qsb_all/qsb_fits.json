@@ -1,0 +1,12 @@
+{
+ "fits": [],
+ "args": {
+  "collect_from": [
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/smoke/qsb_line",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/smoke/qsb_static",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/smoke/qsb_vac"
+  ],
+  "static": false
+ },
+ "version": "0.1.0 (2026-10-30)"
+}

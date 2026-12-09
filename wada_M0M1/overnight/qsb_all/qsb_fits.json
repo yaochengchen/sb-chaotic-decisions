@@ -1,0 +1,109 @@
+{
+ "fits": [
+  {
+   "series": "origin_p Tr=10",
+   "T_ramp": 10.0,
+   "which": "f_unc_q",
+   "slope": 0.3119440063147403,
+   "intercept": 1.5227252177997608,
+   "n": 2,
+   "alpha_half_ref": 0.48
+  },
+  {
+   "series": "qline static Tr=300 dE=0.3 hf=0.1",
+   "T_ramp": 300.0,
+   "which": "f_unc_q",
+   "slope": 0.2223924213364477,
+   "intercept": 0.642787391799207,
+   "n": 2,
+   "alpha_half_ref": NaN
+  },
+  {
+   "series": "qline static Tr=300 dE=0.3 hf=0.1",
+   "T_ramp": 300.0,
+   "which": "f_unc_twa",
+   "slope": 0.25153876699596406,
+   "intercept": 0.6636825885539118,
+   "n": 2,
+   "alpha_half_ref": NaN
+  },
+  {
+   "series": "qline static Tr=300 dE=0.3",
+   "T_ramp": 300.0,
+   "which": "f_unc_q",
+   "slope": 0.1520030934450497,
+   "intercept": -0.7109868595991573,
+   "n": 2,
+   "alpha_half_ref": NaN
+  },
+  {
+   "series": "qline static Tr=300 dE=0.3",
+   "T_ramp": 300.0,
+   "which": "f_unc_twa",
+   "slope": 0.1520030934450497,
+   "intercept": -0.7109868595991573,
+   "n": 2,
+   "alpha_half_ref": NaN
+  },
+  {
+   "series": "qline static Tr=300 dE=3.0",
+   "T_ramp": 300.0,
+   "which": "f_unc_q",
+   "slope": 0.45943161863729637,
+   "intercept": 0.8000839987427907,
+   "n": 2,
+   "alpha_half_ref": NaN
+  },
+  {
+   "series": "qline static Tr=300 dE=3.0",
+   "T_ramp": 300.0,
+   "which": "f_unc_twa",
+   "slope": 0.6520766965796925,
+   "intercept": 1.6872473681604652,
+   "n": 2,
+   "alpha_half_ref": NaN
+  }
+ ],
+ "args": {
+  "collect_from": [
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_conv_line_h0.005_Tr30_bigN",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_conv_line_h0.005_Tr30_dthalf",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_conv_vac_h0.005_Tr100_dthalf",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.0025_Tr10",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.0025_Tr100",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.0025_Tr30",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.0025_Tr300",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.005_Tr10",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.005_Tr100",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.005_Tr30",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.005_Tr300",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.01_Tr10",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.01_Tr100",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.01_Tr30",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.01_Tr300",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.02_Tr10",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.02_Tr100",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.02_Tr30",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_static_dE0.3_h0.005",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_static_dE0.3_h0.01",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_static_dE0.3_hf0.1_h0.005",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_static_dE0.3_hf0.1_h0.01",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_static_dE3_h0.005",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_static_dE3_h0.01",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_vac_h0.0025_Tr10",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_vac_h0.0025_Tr100",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_vac_h0.0025_Tr30",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_vac_h0.0025_Tr300",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_vac_h0.005_Tr10",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_vac_h0.005_Tr100",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_vac_h0.005_Tr30",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_vac_h0.005_Tr300",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_vac_h0.01_Tr10",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_vac_h0.01_Tr100",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_vac_h0.01_Tr30",
+   "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_vac_h0.01_Tr300"
+  ],
+  "static": false
+ },
+ "version": "0.1.0 (2026-10-30)"
+}

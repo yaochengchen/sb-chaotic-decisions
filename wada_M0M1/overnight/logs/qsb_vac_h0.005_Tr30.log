@@ -1,0 +1,45 @@
+# 2026-10-30 14:19:22  /home/cyc/miniconda3_aarch64/envs/matching-cd/bin/python -u qsb_wave.py --mode vacuum --hbar 0.005 --T-ramp 30 --hx 0 -0.005 -0.01 -0.02 --n-twa 8000 --device cuda:1 --out /home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_vac_h0.005_Tr30
+[14:19:23] qsb_wave.py 0.1.0 (2026-10-30)  backend torch:cuda:1  out=/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_vac_h0.005_Tr30
+[14:19:24] [vac_h0.005_Tr30_hx0] E_bound=0.06 r_access=2.43 -> Lbox=3.03 pmax=3; N=1184 dx=0.00512 pmax_grid=3.07 dt=0.004 T=130 deepest well 0 backend=torch:cuda:1
+[14:19:27]     vac_h0.005_Tr30_hx0 step 3250/32500  t=13  mu=-0.350  elapsed 2.6s
+[14:19:29]     vac_h0.005_Tr30_hx0 step 6500/32500  t=26  mu=+0.300  elapsed 5.2s
+[14:19:31]     vac_h0.005_Tr30_hx0 t=35.22: all norms < 0.0001, stop
+[14:19:37] [vac_h0.005_Tr30_hx0] P_q = 0.3333;0.3333;0.3333  P_TWA = 0.3342;0.3239;0.3419  p_lowest q/TWA = 0.333/0.334  mu_dec q/TWA = +0.218/+0.175
+[14:19:37] [vac_h0.005_Tr30_hx-0.005] E_bound=0.06 r_access=2.42 -> Lbox=3.03 pmax=3; N=1184 dx=0.00511 pmax_grid=3.07 dt=0.004 T=130 deepest well 1 backend=torch:cuda:1
+[14:19:40]     vac_h0.005_Tr30_hx-0.005 step 3250/32500  t=13  mu=-0.350  elapsed 2.6s
+[14:19:43]     vac_h0.005_Tr30_hx-0.005 step 6500/32500  t=26  mu=+0.300  elapsed 5.1s
+[14:19:44]     vac_h0.005_Tr30_hx-0.005 t=34.97: all norms < 0.0001, stop
+[14:19:51] [vac_h0.005_Tr30_hx-0.005] P_q = 0.2243;0.5514;0.2243  P_TWA = 0.2431;0.5068;0.2501  p_lowest q/TWA = 0.551/0.507  mu_dec q/TWA = +0.206/+0.167
+[14:19:51] [vac_h0.005_Tr30_hx-0.01] E_bound=0.06 r_access=2.42 -> Lbox=3.03 pmax=3; N=1184 dx=0.00511 pmax_grid=3.07 dt=0.004 T=130 deepest well 1 backend=torch:cuda:1
+[14:19:53]     vac_h0.005_Tr30_hx-0.01 step 3250/32500  t=13  mu=-0.350  elapsed 2.6s
+[14:19:56]     vac_h0.005_Tr30_hx-0.01 step 6500/32500  t=26  mu=+0.300  elapsed 5.2s
+[14:19:58]     vac_h0.005_Tr30_hx-0.01 t=34.22: all norms < 0.0001, stop
+[14:20:04] [vac_h0.005_Tr30_hx-0.01] P_q = 0.1183;0.7633;0.1183  P_TWA = 0.1469;0.7010;0.1521  p_lowest q/TWA = 0.763/0.701  mu_dec q/TWA = +0.165/+0.139
+[14:20:04] [vac_h0.005_Tr30_hx-0.02] E_bound=0.06 r_access=2.42 -> Lbox=3.03 pmax=3; N=1184 dx=0.005111 pmax_grid=3.07 dt=0.004 T=130 deepest well 1 backend=torch:cuda:1
+[14:20:07]     vac_h0.005_Tr30_hx-0.02 step 3250/32500  t=13  mu=-0.350  elapsed 2.6s
+[14:20:09]     vac_h0.005_Tr30_hx-0.02 step 6500/32500  t=26  mu=+0.300  elapsed 5.1s
+[14:20:10]     vac_h0.005_Tr30_hx-0.02 t=31.74: all norms < 0.0001, stop
+[14:20:16] [vac_h0.005_Tr30_hx-0.02] P_q = 0.0116;0.9767;0.0116  P_TWA = 0.0411;0.9216;0.0372  p_lowest q/TWA = 0.977/0.922  mu_dec q/TWA = +0.024/+0.029
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "vacuum", "family": "origin_p", "hbar": [0.005], "T_ramp": [30.0], "hx": [0.0, -0.005, -0.01, -0.02], "static": false, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 0.3, "n_line": 41, "phi": 0.3, "center": [0.0, 0.0], "dE": 0.3, "Lbox": 3.0, "N": 0, "pmax": 3.0, "dt": 0.004, "W0": 0.5, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 8, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 8000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:1", "seed": 12345, "tag": "", "out": "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_vac_h0.005_Tr30"}
+
+VACUUM  hbar T_ramp hx | P_q | P_TWA | p_lowest q / TWA | mu_dec q / TWA | resolved left | N
+  0.005   30     0       | 0.3333;0.3333;0.3333 | 0.3342;0.3239;0.3419 | 0.333 / 0.334 | +0.218 / +0.175 | 1.000 8.07e-05 | 1184
+  0.005   30     -0.005  | 0.2243;0.5514;0.2243 | 0.2431;0.5068;0.2501 | 0.551 / 0.507 | +0.206 / +0.167 | 1.000 8.30e-05 | 1184
+  0.005   30     -0.01   | 0.1183;0.7633;0.1183 | 0.1469;0.7010;0.1521 | 0.763 / 0.701 | +0.165 / +0.139 | 1.000 8.98e-05 | 1184
+  0.005   30     -0.02   | 0.0116;0.9767;0.0116 | 0.0411;0.9216;0.0372 | 0.977 / 0.922 | +0.024 / +0.029 | 1.000 7.85e-05 | 1184
+checks: hx = 0 -> P_k = 1/K (quantum exactly by symmetry up to grid; TWA within sampling);
+        resolved_q + left_norm close to 1 (otherwise probability reached the edge absorber).
+classical mu_exit reference (jacobi_n1e4, momentum square L=0.3, not the vacuum): Tr10: +0.345, Tr30: -0.159, Tr100: -0.306, Tr300: -0.388
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "vacuum", "family": "origin_p", "hbar": [0.005], "T_ramp": [30.0], "hx": [0.0, -0.005, -0.01, -0.02], "static": false, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 0.3, "n_line": 41, "phi": 0.3, "center": [0.0, 0.0], "dE": 0.3, "Lbox": 3.0, "N": 0, "pmax": 3.0, "dt": 0.004, "W0": 0.5, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 8, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 8000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:1", "seed": 12345, "tag": "", "out": "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_vac_h0.005_Tr30"}
+
+VACUUM  hbar T_ramp hx | P_q | P_TWA | p_lowest q / TWA | mu_dec q / TWA | resolved left | N
+  0.005   30     0       | 0.3333;0.3333;0.3333 | 0.3342;0.3239;0.3419 | 0.333 / 0.334 | +0.218 / +0.175 | 1.000 8.07e-05 | 1184
+  0.005   30     -0.005  | 0.2243;0.5514;0.2243 | 0.2431;0.5068;0.2501 | 0.551 / 0.507 | +0.206 / +0.167 | 1.000 8.30e-05 | 1184
+  0.005   30     -0.01   | 0.1183;0.7633;0.1183 | 0.1469;0.7010;0.1521 | 0.763 / 0.701 | +0.165 / +0.139 | 1.000 8.98e-05 | 1184
+  0.005   30     -0.02   | 0.0116;0.9767;0.0116 | 0.0411;0.9216;0.0372 | 0.977 / 0.922 | +0.024 / +0.029 | 1.000 7.85e-05 | 1184
+checks: hx = 0 -> P_k = 1/K (quantum exactly by symmetry up to grid; TWA within sampling);
+        resolved_q + left_norm close to 1 (otherwise probability reached the edge absorber).
+classical mu_exit reference (jacobi_n1e4, momentum square L=0.3, not the vacuum): Tr10: +0.345, Tr30: -0.159, Tr100: -0.306, Tr300: -0.388
+[14:20:16] done

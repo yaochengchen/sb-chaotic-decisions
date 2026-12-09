@@ -1,0 +1,9 @@
+{
+  "training_isolation": "pass",
+  "cache_round_trip": "pass",
+  "capture_force_energy": "pass",
+  "capture_vs_adaptive": "pass",
+  "saddle_frequency": "pass",
+  "HH_closed_form": "pass",
+  "phase_volume_cartesian_relative_error": 0.0004423446518926344
+}

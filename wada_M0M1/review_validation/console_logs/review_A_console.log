@@ -1,0 +1,55 @@
+[01:55:55] 11 configs, 209 tasks, 10 worker processes, n = 2000
+[01:56:05]   10/209 tasks done (10s)
+[01:56:10]   20/209 tasks done (14s)
+[01:56:13]   30/209 tasks done (18s)
+[01:56:17]   40/209 tasks done (22s)
+[01:56:20]   50/209 tasks done (25s)
+[01:56:21]   60/209 tasks done (26s)
+[01:56:23]   70/209 tasks done (28s)
+[01:56:26]   80/209 tasks done (30s)
+[01:56:28]   90/209 tasks done (33s)
+[01:56:30]   100/209 tasks done (35s)
+[01:56:33]   110/209 tasks done (38s)
+[01:56:35]   120/209 tasks done (40s)
+[01:56:37]   130/209 tasks done (41s)
+[01:56:38]   140/209 tasks done (43s)
+[01:56:39]   150/209 tasks done (44s)
+[01:56:40]   160/209 tasks done (45s)
+[01:56:41]   170/209 tasks done (46s)
+[01:56:42]   180/209 tasks done (47s)
+[01:56:43]   190/209 tasks done (48s)
+[01:56:44]   200/209 tasks done (48s)
+[01:56:44]   209/209 tasks done (49s)
+[01:56:45] config gamma=0.5 T_ramp=10 dt=0.004: Lambda p50/p90 = 3.19/5.09, weyl_share = 0.898, eps* = 0.01874655001673564, label agreement A = 1.0
+[01:56:45] config gamma=0.5 T_ramp=30 dt=0.004: Lambda p50/p90 = 3.16/5.94, weyl_share = 0.976, eps* = 0.007055323214431091, label agreement A = 1.0
+[01:56:45] config gamma=0.5 T_ramp=50 dt=0.004: Lambda p50/p90 = 3.92/7.06, weyl_share = 0.992, eps* = 0.0018787232257431164, label agreement A = 1.0
+[01:56:45] config gamma=0.5 T_ramp=100 dt=0.004: Lambda p50/p90 = 4.93/8.92, weyl_share = 0.997, eps* = 0.00025697029032843894, label agreement A = 1.0
+[01:56:45] config gamma=0.5 T_ramp=150 dt=0.004: Lambda p50/p90 = 6.14/10.82, weyl_share = 0.998, eps* = 2.9532415808113582e-05, label agreement A = 1.0
+[01:56:45] config gamma=0.5 T_ramp=200 dt=0.004: Lambda p50/p90 = 6.96/12.72, weyl_share = 0.999, eps* = 4.5984965544075364e-06, label agreement A = 1.0
+[01:56:45] config gamma=0.5 T_ramp=300 dt=0.004: Lambda p50/p90 = 9.09/16.15, weyl_share = 1.000, eps* = 3.2769413412850777e-07, label agreement A = 1.0
+[01:56:45] config gamma=0.35 T_ramp=30 dt=0.004: Lambda p50/p90 = 2.56/5.17, weyl_share = 0.956, eps* = 0.009939522901170584, label agreement A = 1.0
+[01:56:45] config gamma=0.35 T_ramp=100 dt=0.004: Lambda p50/p90 = 3.76/7.16, weyl_share = 0.991, eps* = 0.0009757444966598846, label agreement A = 1.0
+[01:56:45] config gamma=0.7 T_ramp=30 dt=0.004: Lambda p50/p90 = 4.42/7.30, weyl_share = 0.988, eps* = 0.0025971105031838545, label agreement A = 1.0
+[01:56:45] config gamma=0.7 T_ramp=100 dt=0.004: Lambda p50/p90 = 6.03/10.24, weyl_share = 0.998, eps* = 0.0001377663848650074, label agreement A = 1.0
+[01:56:45] all tasks finished in 50s wall time
+jacobi_quick  ln(ell) = 1.050; training full-curve mean squared log error = 0.032307133737902484
+fit selectors: ['0.5:10', '0.5:30', '0.5:100', '0.5:300']; external calibration: False
+gamma T_ramp dt | agreeA | mu_exit | Lam50 Lam90 | I_tot weyl_share | ln eps*_meas ln eps*_pred | x50
+  0.5     10 4e-03 | 1.0 | +0.342 |  3.19  5.09 |   3.47 0.898 |   -3.98   -4.04 |   1.37
+  0.5     30 4e-03 | 1.0 | -0.158 |  3.16  5.94 |   3.64 0.976 |   -4.95   -4.89 |   0.71
+  0.5     50 4e-03 | 1.0 | -0.225 |  3.92  7.06 |   4.19 0.992 |   -6.28   -6.00 |   0.96
+  0.5    100 4e-03 | 1.0 | -0.313 |  4.93  8.92 |   5.05 0.997 |   -8.27   -7.86 |   0.58
+  0.5    150 4e-03 | 1.0 | -0.350 |  6.14 10.82 |   5.89 0.998 |  -10.43   -9.78 |   0.70
+  0.5    200 4e-03 | 1.0 | -0.373 |  6.96 12.72 |   6.76 0.999 |  -12.29  -11.68 |   0.22
+  0.5    300 4e-03 | 1.0 | -0.387 |  9.09 16.15 |   8.53 1.000 |  -14.93  -15.14 |   0.46
+ 0.35     30 4e-03 | 1.0 | +0.073 |  2.56  5.17 |   3.05 0.956 |   -4.61   -4.12 |   0.39
+ 0.35    100 4e-03 | 1.0 | -0.099 |  3.76  7.16 |   3.58 0.991 |   -6.93   -6.09 |  -0.03
+  0.7     30 4e-03 | 1.0 | -0.307 |  4.42  7.30 |   5.08 0.988 |   -5.95   -6.28 |   1.45
+  0.7    100 4e-03 | 1.0 | -0.529 |  6.03 10.24 |   6.83 0.998 |   -8.89   -9.20 |   1.50
+
+A  integrator sanity: min label agreement = 1.0  (expect >= 0.99)
+B  collapse: spread of ln eps* across configs = 10.95; spread of x50 = 1.52; ratio = 0.14  (geometry explains sensitivity if ratio << 1, e.g. < 0.2)
+C  one-parameter prediction: max |ln eps*_pred - ln eps*_meas| = 0.84
+  train: 4 configs; max log error 0.409; factor 1.506
+  held_out: 7 configs; max log error 0.839; factor 2.313
+D  attribution: see weyl_share and median mu at exit per row (decision before mu = 0 with high weyl_share = 'Weyl makes the decision, the pump sets when').

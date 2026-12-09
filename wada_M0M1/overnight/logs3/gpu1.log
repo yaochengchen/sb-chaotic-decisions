@@ -1,0 +1,790 @@
+nohup: ignoring input
+[05:28:12]   tracking the landscape at 21 pump values
+[05:28:16] run v3_m2_Tr5_origin_p_dt4e-3  v0.3.0 (2026-10-30)  backend=torch:cuda:1  E=None  T=205.0  dt=0.004
+[05:28:16]   (final) minima=3  U_min=-1.1023  U_saddle=-0.0070875  hole radii=['0.497', '0.497', '0.497']
+[05:28:16]   grid 600x600: 360000 valid initial conditions
+[05:28:20]   grid done in 4.1s
+[05:28:21]   basin entropy
+[05:28:21]   merging-type boundary coincidence
+[05:28:21]   Wada grid test
+[05:28:47]     Wada grid q=1: new points=2385, promoted=0, W=0.0010
+[05:28:50]     Wada grid q=2: new points=4770, promoted=2, W=0.0030
+[05:28:54]     Wada grid q=3: new points=9532, promoted=2, W=0.0050
+[05:28:58]     Wada grid q=4: new points=19016, promoted=5, W=0.0100
+[05:29:02]     Wada grid q=5: new points=37776, promoted=4, W=0.0140
+[05:29:06]     Wada grid q=6: new points=75200, promoted=12, W=0.0260
+[05:29:11]     Wada grid q=7: new points=147584, promoted=22, W=0.0480
+[05:29:16]     Wada grid q=8: new points=286976, promoted=33, W=0.0810
+[05:29:21]     Wada grid q=9: new points=550912, promoted=58, W=0.1390
+[05:29:26]     Wada grid q=10: new points=1020416, promoted=75, W=0.2140
+[05:29:31]     Wada grid q=11: new points=1861632, promoted=64, W=0.2780
+[05:29:31]     Wada grid: re-checking 277 promotion points with dt/2
+[05:29:38]     Wada grid: W_verified(dt/2) = 0.2200  (confirmed fraction 0.7906137184115524)
+[05:29:38]     Wada grid: DOP853 on 100 promotion points
+[05:29:39]   uncertainty f(eps)
+[05:29:46]     f(eps): eps=1.00e-12  f=0.0000  pairs=50000
+[05:29:49]     f(eps): eps=3.16e-12  f=0.0000  pairs=50000
+[05:29:53]     f(eps): eps=1.00e-11  f=0.0000  pairs=50000
+[05:29:56]     f(eps): eps=3.16e-11  f=0.0000  pairs=50000
+[05:29:59]     f(eps): eps=1.00e-10  f=0.0000  pairs=50000
+[05:30:02]     f(eps): eps=3.16e-10  f=0.0000  pairs=50000
+[05:30:06]     f(eps): eps=1.00e-09  f=0.0000  pairs=50000
+[05:30:09]     f(eps): eps=3.16e-09  f=0.0000  pairs=50000
+[05:30:12]     f(eps): eps=1.00e-08  f=0.0000  pairs=50000
+[05:30:16]     f(eps): eps=3.16e-08  f=0.0000  pairs=50000
+[05:30:19]     f(eps): eps=1.00e-07  f=0.0000  pairs=50000
+[05:30:22]     f(eps): eps=3.16e-07  f=0.0000  pairs=50000
+[05:30:26]     f(eps): eps=1.00e-06  f=0.0000  pairs=50000
+[05:30:29]     f(eps): eps=3.16e-06  f=0.0000  pairs=50000
+[05:30:32]     f(eps): eps=1.00e-05  f=0.0000  pairs=50000
+[05:30:36]     f(eps): eps=3.16e-05  f=0.0001  pairs=50000
+[05:30:39]     f(eps): eps=1.00e-04  f=0.0004  pairs=50000
+[05:30:42]     f(eps): eps=3.16e-04  f=0.0010  pairs=50000
+[05:30:46]     f(eps): eps=1.00e-03  f=0.0034  pairs=50000
+[05:30:49]     f(eps): eps=3.16e-03  f=0.0114  pairs=50000
+[05:30:52]     f(eps): eps=1.00e-02  f=0.0351  pairs=50000
+[05:30:56]     f(eps): eps=3.16e-02  f=0.1057  pairs=50000
+[05:30:59]     f(eps): eps=1.00e-01  f=0.2978  pairs=50000
+[05:30:59]   verification: dt/2
+[05:31:06]   verification: DOP853
+[05:31:07] done v3_m2_Tr5_origin_p_dt4e-3 in 176.2s -> runs_v3b/v3_m2_Tr5_origin_p_dt4e-3_metrics.json
+[05:31:09]   tracking the landscape at 21 pump values
+[05:31:13] run v3_m2_Tr15_origin_p_dt4e-3  v0.3.0 (2026-10-30)  backend=torch:cuda:1  E=None  T=215.0  dt=0.004
+[05:31:13]   (final) minima=3  U_min=-1.1023  U_saddle=-0.0070875  hole radii=['0.497', '0.497', '0.497']
+[05:31:13]   grid 600x600: 360000 valid initial conditions
+[05:31:18]     step 5375/53750  t=21.5  active=90/360000  elapsed=4.2s
+[05:31:18]   grid done in 5.1s
+[05:31:18]   basin entropy
+[05:31:19]   merging-type boundary coincidence
+[05:31:19]   Wada grid test
+[05:31:46]     Wada grid q=1: new points=2269, promoted=17, W=0.0960
+[05:31:50]     Wada grid q=2: new points=4430, promoted=23, W=0.1190
+[05:31:54]     Wada grid q=3: new points=8576, promoted=15, W=0.1340
+[05:31:58]     Wada grid q=4: new points=16848, promoted=24, W=0.1580
+[05:32:02]     Wada grid q=5: new points=32832, promoted=18, W=0.1760
+[05:32:07]     Wada grid q=6: new points=64480, promoted=15, W=0.1910
+[05:32:12]     Wada grid q=7: new points=126720, promoted=12, W=0.2030
+[05:32:17]     Wada grid q=8: new points=250496, promoted=8, W=0.2110
+[05:32:22]     Wada grid q=9: new points=495616, promoted=18, W=0.2290
+[05:32:27]     Wada grid q=10: new points=966144, promoted=11, W=0.2400
+[05:32:34]     Wada grid q=11: new points=1906688, promoted=11, W=0.2510
+[05:32:34]     Wada grid: re-checking 172 promotion points with dt/2
+[05:32:41]     Wada grid: W_verified(dt/2) = 0.2240  (confirmed fraction 0.8430232558139535)
+[05:32:41]     Wada grid: DOP853 on 100 promotion points
+[05:32:42]   uncertainty f(eps)
+[05:32:50]     f(eps): eps=1.00e-12  f=0.0000  pairs=50000
+[05:32:55]     f(eps): eps=3.16e-12  f=0.0000  pairs=50000
+[05:32:59]     f(eps): eps=1.00e-11  f=0.0000  pairs=50000
+[05:33:03]     f(eps): eps=3.16e-11  f=0.0000  pairs=50000
+[05:33:07]     f(eps): eps=1.00e-10  f=0.0000  pairs=50000
+[05:33:11]     f(eps): eps=3.16e-10  f=0.0000  pairs=50000
+[05:33:15]     f(eps): eps=1.00e-09  f=0.0000  pairs=50000
+[05:33:20]     f(eps): eps=3.16e-09  f=0.0000  pairs=50000
+[05:33:24]     f(eps): eps=1.00e-08  f=0.0000  pairs=50000
+[05:33:28]     f(eps): eps=3.16e-08  f=0.0000  pairs=50000
+[05:33:32]     f(eps): eps=1.00e-07  f=0.0000  pairs=50000
+[05:33:36]     f(eps): eps=3.16e-07  f=0.0000  pairs=50000
+[05:33:40]     f(eps): eps=1.00e-06  f=0.0000  pairs=50000
+[05:33:45]     f(eps): eps=3.16e-06  f=0.0000  pairs=50000
+[05:33:49]     f(eps): eps=1.00e-05  f=0.0001  pairs=50000
+[05:33:53]     f(eps): eps=3.16e-05  f=0.0004  pairs=50000
+[05:33:57]     f(eps): eps=1.00e-04  f=0.0010  pairs=50000
+[05:34:02]     f(eps): eps=3.16e-04  f=0.0032  pairs=50000
+[05:34:06]     f(eps): eps=1.00e-03  f=0.0100  pairs=50000
+[05:34:10]     f(eps): eps=3.16e-03  f=0.0293  pairs=50000
+[05:34:14]     f(eps): eps=1.00e-02  f=0.0756  pairs=50000
+[05:34:19]     f(eps): eps=3.16e-02  f=0.2049  pairs=50000
+[05:34:23]     f(eps): eps=1.00e-01  f=0.5005  pairs=50000
+[05:34:23]   verification: dt/2
+[05:34:31]   verification: DOP853
+[05:34:32] done v3_m2_Tr15_origin_p_dt4e-3 in 204.8s -> runs_v3b/v3_m2_Tr15_origin_p_dt4e-3_metrics.json
+[05:34:34]   tracking the landscape at 21 pump values
+[05:34:38] run v3_m2_Tr20_origin_p_dt4e-3  v0.3.0 (2026-10-30)  backend=torch:cuda:1  E=None  T=220.0  dt=0.004
+[05:34:38]   (final) minima=3  U_min=-1.1023  U_saddle=-0.0070875  hole radii=['0.497', '0.497', '0.497']
+[05:34:39]   grid 600x600: 360000 valid initial conditions
+[05:34:43]     step 5500/55000  t=22  active=2730/360000  elapsed=4.4s
+[05:34:45]   grid done in 6.1s
+[05:34:45]   basin entropy
+[05:34:45]   merging-type boundary coincidence
+[05:34:45]   Wada grid test
+[05:35:15]     Wada grid q=1: new points=2223, promoted=37, W=0.1320
+[05:35:20]     Wada grid q=2: new points=4206, promoted=77, W=0.2090
+[05:35:25]     Wada grid q=3: new points=7520, promoted=81, W=0.2900
+[05:35:30]     Wada grid q=4: new points=13248, promoted=101, W=0.3910
+[05:35:36]     Wada grid q=5: new points=22848, promoted=48, W=0.4390
+[05:35:41]     Wada grid q=6: new points=42336, promoted=41, W=0.4800
+[05:35:47]     Wada grid q=7: new points=80064, promoted=24, W=0.5040
+[05:35:53]     Wada grid q=8: new points=155008, promoted=10, W=0.5140
+[05:36:00]     Wada grid q=9: new points=306176, promoted=3, W=0.5170
+[05:36:06]     Wada grid q=10: new points=609280, promoted=1, W=0.5180
+[05:36:13]     Wada grid q=11: new points=1216512, promoted=1, W=0.5190
+[05:36:13]     Wada grid: re-checking 424 promotion points with dt/2
+[05:36:21]     Wada grid: W_verified(dt/2) = 0.5140  (confirmed fraction 0.9882075471698113)
+[05:36:21]     Wada grid: DOP853 on 100 promotion points
+[05:36:22]   uncertainty f(eps)
+[05:36:32]     f(eps): eps=1.00e-12  f=0.0000  pairs=50000
+[05:36:37]     f(eps): eps=3.16e-12  f=0.0000  pairs=50000
+[05:36:43]     f(eps): eps=1.00e-11  f=0.0000  pairs=50000
+[05:36:48]     f(eps): eps=3.16e-11  f=0.0000  pairs=50000
+[05:36:53]     f(eps): eps=1.00e-10  f=0.0000  pairs=50000
+[05:36:58]     f(eps): eps=3.16e-10  f=0.0000  pairs=50000
+[05:37:03]     f(eps): eps=1.00e-09  f=0.0000  pairs=50000
+[05:37:09]     f(eps): eps=3.16e-09  f=0.0000  pairs=50000
+[05:37:14]     f(eps): eps=1.00e-08  f=0.0000  pairs=50000
+[05:37:19]     f(eps): eps=3.16e-08  f=0.0000  pairs=50000
+[05:37:24]     f(eps): eps=1.00e-07  f=0.0000  pairs=50000
+[05:37:30]     f(eps): eps=3.16e-07  f=0.0000  pairs=50000
+[05:37:35]     f(eps): eps=1.00e-06  f=0.0000  pairs=50000
+[05:37:40]     f(eps): eps=3.16e-06  f=0.0000  pairs=50000
+[05:37:45]     f(eps): eps=1.00e-05  f=0.0002  pairs=50000
+[05:37:51]     f(eps): eps=3.16e-05  f=0.0008  pairs=50000
+[05:37:56]     f(eps): eps=1.00e-04  f=0.0018  pairs=50000
+[05:38:01]     f(eps): eps=3.16e-04  f=0.0048  pairs=50000
+[05:38:07]     f(eps): eps=1.00e-03  f=0.0123  pairs=50000
+[05:38:12]     f(eps): eps=3.16e-03  f=0.0367  pairs=50000
+[05:38:18]     f(eps): eps=1.00e-02  f=0.0931  pairs=50000
+[05:38:23]     f(eps): eps=3.16e-02  f=0.2331  pairs=50000
+[05:38:29]     f(eps): eps=1.00e-01  f=0.4432  pairs=50000
+[05:38:29]   verification: dt/2
+[05:38:39]   verification: DOP853
+[05:38:40] done v3_m2_Tr20_origin_p_dt4e-3 in 247.1s -> runs_v3b/v3_m2_Tr20_origin_p_dt4e-3_metrics.json
+wrote runs_v3b/SUMMARY.csv (3 runs)
+[05:38:41] qsb_wave.py 0.1.0 (2026-10-30)  backend torch:cuda:1  out=overnight/qsb_static_dE3_W00.25
+[05:38:42] [line_qline_static_h0.005_Tr300_dE3_W00.25] E_bound=3.87 r_access=2.94 p_need=3.15 -> Lbox=3.64 pmax=3.94; N=1856 dx=0.003921 pmax_grid=4.01 dt=0.004 T=300 points=41/41 backend=torch:cuda:1
+[05:38:46]     line_qline_static_h0.005_Tr300_dE3_W00.25 batch 1 t=2.232: all norms < 0.0001, stop
+[05:38:49]     line_qline_static_h0.005_Tr300_dE3_W00.25 batch 2 t=1.984: all norms < 0.0001, stop
+[05:38:57]     line_qline_static_h0.005_Tr300_dE3_W00.25 batch 3 t=9.176: all norms < 0.0001, stop
+[05:39:01]     line_qline_static_h0.005_Tr300_dE3_W00.25 batch 4 t=3.472: all norms < 0.0001, stop
+[05:39:16]     line_qline_static_h0.005_Tr300_dE3_W00.25 batch 5 t=17.86: all norms < 0.0001, stop
+[05:39:18]     line_qline_static_h0.005_Tr300_dE3_W00.25 batch 6 t=13.14: all norms < 0.0001, stop
+[05:39:19] [line_qline_static_h0.005_Tr300_dE3_W00.25] f_unc q/TWA = 0.195/0.171  f_allK q/TWA = 0.000/0.000  L1 = 0.188  (36s quantum, 1s classical)
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "line", "family": "qline", "hbar": [0.005], "T_ramp": [10.0, 30.0, 100.0], "hx": [0.0], "static": true, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 1.0, "n_line": 41, "phi": 0.3, "center": [0.0, 0.0], "dE": 3.0, "Lbox": 3.0, "N": 0, "pmax": 3.0, "dt": 0.004, "W0": 0.25, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 8, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 2000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:1", "seed": 12345, "tag": "_W00.25", "out": "overnight/qsb_static_dE3_W00.25"}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  qline static Tr=300 dE=3.0 _W00.25 | 0.005   | 0.195 / 0.171 | 0.000 / 0.000 | 0.138 / 0.122 | 0.188 | 1.000 1.24e-05 | 1856
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "line", "family": "qline", "hbar": [0.005], "T_ramp": [10.0, 30.0, 100.0], "hx": [0.0], "static": true, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 1.0, "n_line": 41, "phi": 0.3, "center": [0.0, 0.0], "dE": 3.0, "Lbox": 3.0, "N": 0, "pmax": 3.0, "dt": 0.004, "W0": 0.25, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 8, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 2000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:1", "seed": 12345, "tag": "_W00.25", "out": "overnight/qsb_static_dE3_W00.25"}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  qline static Tr=300 dE=3.0 _W00.25 | 0.005   | 0.195 / 0.171 | 0.000 / 0.000 | 0.138 / 0.122 | 0.188 | 1.000 1.24e-05 | 1856
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+[05:39:20] done
+[05:39:21] qsb_wave.py 0.1.0 (2026-10-30)  backend torch:cuda:1  out=overnight/qsb_static_dE3_W01.0
+[05:39:21] [line_qline_static_h0.005_Tr300_dE3_W01.0] E_bound=3.87 r_access=2.94 p_need=3.15 -> Lbox=3.64 pmax=3.94; N=1856 dx=0.003921 pmax_grid=4.01 dt=0.004 T=300 points=41/41 backend=torch:cuda:1
+[05:39:25]     line_qline_static_h0.005_Tr300_dE3_W01.0 batch 1 t=2.232: all norms < 0.0001, stop
+[05:39:27]     line_qline_static_h0.005_Tr300_dE3_W01.0 batch 2 t=1.984: all norms < 0.0001, stop
+[05:39:35]     line_qline_static_h0.005_Tr300_dE3_W01.0 batch 3 t=7.936: all norms < 0.0001, stop
+[05:39:38]     line_qline_static_h0.005_Tr300_dE3_W01.0 batch 4 t=3.472: all norms < 0.0001, stop
+[05:39:46]     line_qline_static_h0.005_Tr300_dE3_W01.0 batch 5 t=7.936: all norms < 0.0001, stop
+[05:39:47]     line_qline_static_h0.005_Tr300_dE3_W01.0 batch 6 t=4.464: all norms < 0.0001, stop
+[05:39:48] [line_qline_static_h0.005_Tr300_dE3_W01.0] f_unc q/TWA = 0.171/0.171  f_allK q/TWA = 0.000/0.000  L1 = 0.106  (25s quantum, 1s classical)
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "line", "family": "qline", "hbar": [0.005], "T_ramp": [10.0, 30.0, 100.0], "hx": [0.0], "static": true, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 1.0, "n_line": 41, "phi": 0.3, "center": [0.0, 0.0], "dE": 3.0, "Lbox": 3.0, "N": 0, "pmax": 3.0, "dt": 0.004, "W0": 1.0, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 8, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 2000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:1", "seed": 12345, "tag": "_W01.0", "out": "overnight/qsb_static_dE3_W01.0"}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  qline static Tr=300 dE=3.0 _W01.0 | 0.005   | 0.171 / 0.171 | 0.000 / 0.000 | 0.125 / 0.122 | 0.106 | 1.000 6.61e-06 | 1856
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "line", "family": "qline", "hbar": [0.005], "T_ramp": [10.0, 30.0, 100.0], "hx": [0.0], "static": true, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 1.0, "n_line": 41, "phi": 0.3, "center": [0.0, 0.0], "dE": 3.0, "Lbox": 3.0, "N": 0, "pmax": 3.0, "dt": 0.004, "W0": 1.0, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 8, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 2000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:1", "seed": 12345, "tag": "_W01.0", "out": "overnight/qsb_static_dE3_W01.0"}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  qline static Tr=300 dE=3.0 _W01.0 | 0.005   | 0.171 / 0.171 | 0.000 / 0.000 | 0.125 / 0.122 | 0.106 | 1.000 6.61e-06 | 1856
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+[05:39:48] done
+[05:39:50] qsb_wave.py 0.1.0 (2026-10-30)  backend torch:cuda:1  out=overnight/qsb_static_dE0.3_W00.25
+[05:39:50] [line_qline_static_h0.005_Tr300_dE0.3_W00.25] E_bound=0.606 r_access=2.54 p_need=1.85 -> Lbox=3.16 pmax=3; N=1216 dx=0.005205 pmax_grid=3.02 dt=0.004 T=300 points=41/41 backend=torch:cuda:1
+[05:39:56]     line_qline_static_h0.005_Tr300_dE0.3_W00.25 batch 1 t=13.39: all norms < 0.0001, stop
+[05:40:01]     line_qline_static_h0.005_Tr300_dE0.3_W00.25 batch 2 t=11.9: all norms < 0.0001, stop
+[05:40:05]     line_qline_static_h0.005_Tr300_dE0.3_W00.25 batch 3 t=10.42: all norms < 0.0001, stop
+[05:40:07]     line_qline_static_h0.005_Tr300_dE0.3_W00.25 batch 4 t=2.976: all norms < 0.0001, stop
+[05:40:08]     line_qline_static_h0.005_Tr300_dE0.3_W00.25 batch 5 t=2.728: all norms < 0.0001, stop
+[05:40:09]     line_qline_static_h0.005_Tr300_dE0.3_W00.25 batch 6 t=6.944: all norms < 0.0001, stop
+[05:40:13] [line_qline_static_h0.005_Tr300_dE0.3_W00.25] f_unc q/TWA = 0.220/0.220  f_allK q/TWA = 0.889/0.778  L1 = 0.005  (19s quantum, 3s classical)
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "line", "family": "qline", "hbar": [0.005], "T_ramp": [10.0, 30.0, 100.0], "hx": [0.0], "static": true, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 1.0, "n_line": 41, "phi": 0.3, "center": [0.0, 0.0], "dE": 0.3, "Lbox": 3.0, "N": 0, "pmax": 3.0, "dt": 0.004, "W0": 0.25, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 8, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 2000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:1", "seed": 12345, "tag": "_W00.25", "out": "overnight/qsb_static_dE0.3_W00.25"}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  qline static Tr=300 dE=0.3 _W00.25 | 0.005   | 0.220 / 0.220 | 0.889 / 0.778 | 0.195 / 0.194 | 0.005 | 1.000 2.51e-05 | 1216
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "line", "family": "qline", "hbar": [0.005], "T_ramp": [10.0, 30.0, 100.0], "hx": [0.0], "static": true, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 1.0, "n_line": 41, "phi": 0.3, "center": [0.0, 0.0], "dE": 0.3, "Lbox": 3.0, "N": 0, "pmax": 3.0, "dt": 0.004, "W0": 0.25, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 8, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 2000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:1", "seed": 12345, "tag": "_W00.25", "out": "overnight/qsb_static_dE0.3_W00.25"}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  qline static Tr=300 dE=0.3 _W00.25 | 0.005   | 0.220 / 0.220 | 0.889 / 0.778 | 0.195 / 0.194 | 0.005 | 1.000 2.51e-05 | 1216
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+[05:40:13] done
+[05:40:14] qsb_twa_map.py 0.1.0 (2026-10-31)  backend torch:cuda:1  out=overnight/twa_map
+[05:40:29]   Tr=5 hbar=0.02 phi=0.05: f_unc 0.927 f_allK 1.000 H/lnK 0.857 minP 0.719 (2.9s)
+[05:40:32]   Tr=5 hbar=0.01 phi=0.05: f_unc 0.805 f_allK 1.000 H/lnK 0.770 minP 0.702 (3.1s)
+[05:40:36]   Tr=5 hbar=0.005 phi=0.05: f_unc 0.732 f_allK 1.000 H/lnK 0.674 minP 0.632 (3.2s)
+[05:40:39]   Tr=5 hbar=0.0025 phi=0.05: f_unc 0.683 f_allK 0.893 H/lnK 0.574 minP 0.534 (3.3s)
+[05:40:42]   Tr=5 hbar=0.001 phi=0.05: f_unc 0.512 f_allK 0.810 H/lnK 0.434 minP 0.499 (3.0s)
+[05:40:45]   Tr=5 hbar=0.0005 phi=0.05: f_unc 0.366 f_allK 0.867 H/lnK 0.336 minP 0.542 (3.2s)
+[05:40:48]   Tr=5 hbar=0.00025 phi=0.05: f_unc 0.293 f_allK 0.833 H/lnK 0.259 minP 0.545 (3.1s)
+[05:40:52]   Tr=5 hbar=0.0001 phi=0.05: f_unc 0.220 f_allK 0.889 H/lnK 0.192 minP 0.545 (3.3s)
+[05:41:06]   Tr=5 hbar=0.02 phi=0.12: f_unc 0.927 f_allK 0.974 H/lnK 0.856 minP 0.684 (2.8s)
+[05:41:10]   Tr=5 hbar=0.01 phi=0.12: f_unc 0.829 f_allK 0.971 H/lnK 0.767 minP 0.629 (3.6s)
+[05:41:13]   Tr=5 hbar=0.005 phi=0.12: f_unc 0.732 f_allK 0.967 H/lnK 0.673 minP 0.563 (3.2s)
+[05:41:16]   Tr=5 hbar=0.0025 phi=0.12: f_unc 0.683 f_allK 0.750 H/lnK 0.583 minP 0.468 (3.1s)
+[05:41:20]   Tr=5 hbar=0.001 phi=0.12: f_unc 0.634 f_allK 0.577 H/lnK 0.476 minP 0.356 (3.7s)
+[05:41:23]   Tr=5 hbar=0.0005 phi=0.12: f_unc 0.610 f_allK 0.480 H/lnK 0.401 minP 0.294 (3.4s)
+[05:41:26]   Tr=5 hbar=0.00025 phi=0.12: f_unc 0.390 f_allK 0.562 H/lnK 0.326 minP 0.365 (3.2s)
+[05:41:30]   Tr=5 hbar=0.0001 phi=0.12: f_unc 0.268 f_allK 0.636 H/lnK 0.232 minP 0.401 (3.3s)
+[05:41:44]   Tr=5 hbar=0.02 phi=0.19: f_unc 0.951 f_allK 0.949 H/lnK 0.854 minP 0.640 (2.8s)
+[05:41:47]   Tr=5 hbar=0.01 phi=0.19: f_unc 0.829 f_allK 0.971 H/lnK 0.763 minP 0.585 (3.3s)
+[05:41:50]   Tr=5 hbar=0.005 phi=0.19: f_unc 0.756 f_allK 0.806 H/lnK 0.670 minP 0.503 (3.0s)
+[05:41:53]   Tr=5 hbar=0.0025 phi=0.19: f_unc 0.683 f_allK 0.679 H/lnK 0.587 minP 0.425 (2.9s)
+[05:41:56]   Tr=5 hbar=0.001 phi=0.19: f_unc 0.634 f_allK 0.538 H/lnK 0.507 minP 0.327 (3.2s)
+[05:42:00]   Tr=5 hbar=0.0005 phi=0.19: f_unc 0.610 f_allK 0.440 H/lnK 0.464 minP 0.270 (3.2s)
+[05:42:03]   Tr=5 hbar=0.00025 phi=0.19: f_unc 0.585 f_allK 0.375 H/lnK 0.431 minP 0.226 (3.2s)
+[05:42:06]   Tr=5 hbar=0.0001 phi=0.19: f_unc 0.561 f_allK 0.304 H/lnK 0.394 minP 0.176 (3.4s)
+[05:42:21]   Tr=5 hbar=0.02 phi=0.26: f_unc 0.976 f_allK 0.925 H/lnK 0.852 minP 0.601 (3.0s)
+[05:42:24]   Tr=5 hbar=0.01 phi=0.26: f_unc 0.854 f_allK 0.914 H/lnK 0.757 minP 0.538 (2.8s)
+[05:42:27]   Tr=5 hbar=0.005 phi=0.26: f_unc 0.756 f_allK 0.774 H/lnK 0.657 minP 0.469 (3.3s)
+[05:42:30]   Tr=5 hbar=0.0025 phi=0.26: f_unc 0.707 f_allK 0.621 H/lnK 0.570 minP 0.385 (2.9s)
+[05:42:33]   Tr=5 hbar=0.001 phi=0.26: f_unc 0.634 f_allK 0.500 H/lnK 0.479 minP 0.308 (3.1s)
+[05:42:36]   Tr=5 hbar=0.0005 phi=0.26: f_unc 0.610 f_allK 0.400 H/lnK 0.418 minP 0.254 (3.2s)
+[05:42:39]   Tr=5 hbar=0.00025 phi=0.26: f_unc 0.488 f_allK 0.400 H/lnK 0.356 minP 0.254 (3.4s)
+[05:42:43]   Tr=5 hbar=0.0001 phi=0.26: f_unc 0.366 f_allK 0.400 H/lnK 0.273 minP 0.255 (3.3s)
+[05:42:57]   Tr=5 hbar=0.02 phi=0.3: f_unc 1.000 f_allK 0.902 H/lnK 0.850 minP 0.575 (3.0s)
+[05:43:00]   Tr=5 hbar=0.01 phi=0.3: f_unc 0.854 f_allK 0.857 H/lnK 0.753 minP 0.523 (3.1s)
+[05:43:04]   Tr=5 hbar=0.005 phi=0.3: f_unc 0.780 f_allK 0.719 H/lnK 0.648 minP 0.441 (3.1s)
+[05:43:07]   Tr=5 hbar=0.0025 phi=0.3: f_unc 0.707 f_allK 0.586 H/lnK 0.554 minP 0.373 (3.2s)
+[05:43:10]   Tr=5 hbar=0.001 phi=0.3: f_unc 0.610 f_allK 0.520 H/lnK 0.446 minP 0.312 (3.4s)
+[05:43:13]   Tr=5 hbar=0.0005 phi=0.3: f_unc 0.463 f_allK 0.526 H/lnK 0.369 minP 0.326 (3.2s)
+[05:43:17]   Tr=5 hbar=0.00025 phi=0.3: f_unc 0.366 f_allK 0.533 H/lnK 0.295 minP 0.332 (3.3s)
+[05:43:20]   Tr=5 hbar=0.0001 phi=0.3: f_unc 0.268 f_allK 0.545 H/lnK 0.213 minP 0.337 (3.2s)
+[05:43:35]   Tr=5 hbar=0.02 phi=0.33: f_unc 1.000 f_allK 0.902 H/lnK 0.849 minP 0.567 (3.4s)
+[05:43:38]   Tr=5 hbar=0.01 phi=0.33: f_unc 0.878 f_allK 0.833 H/lnK 0.750 minP 0.501 (3.0s)
+[05:43:41]   Tr=5 hbar=0.005 phi=0.33: f_unc 0.780 f_allK 0.688 H/lnK 0.641 minP 0.432 (3.1s)
+[05:43:44]   Tr=5 hbar=0.0025 phi=0.33: f_unc 0.707 f_allK 0.586 H/lnK 0.540 minP 0.366 (3.2s)
+[05:43:47]   Tr=5 hbar=0.001 phi=0.33: f_unc 0.561 f_allK 0.522 H/lnK 0.421 minP 0.337 (2.9s)
+[05:43:51]   Tr=5 hbar=0.0005 phi=0.33: f_unc 0.415 f_allK 0.588 H/lnK 0.337 minP 0.358 (3.2s)
+[05:43:54]   Tr=5 hbar=0.00025 phi=0.33: f_unc 0.317 f_allK 0.615 H/lnK 0.264 minP 0.376 (3.3s)
+[05:43:57]   Tr=5 hbar=0.0001 phi=0.33: f_unc 0.220 f_allK 0.667 H/lnK 0.189 minP 0.402 (3.3s)
+[05:44:12]   Tr=5 hbar=0.02 phi=0.4: f_unc 1.000 f_allK 0.927 H/lnK 0.848 minP 0.554 (3.1s)
+[05:44:15]   Tr=5 hbar=0.01 phi=0.4: f_unc 0.902 f_allK 0.757 H/lnK 0.743 minP 0.472 (3.1s)
+[05:44:18]   Tr=5 hbar=0.005 phi=0.4: f_unc 0.805 f_allK 0.636 H/lnK 0.625 minP 0.406 (3.5s)
+[05:44:21]   Tr=5 hbar=0.0025 phi=0.4: f_unc 0.634 f_allK 0.615 H/lnK 0.510 minP 0.398 (3.0s)
+[05:44:25]   Tr=5 hbar=0.001 phi=0.4: f_unc 0.439 f_allK 0.667 H/lnK 0.373 minP 0.418 (3.6s)
+[05:44:28]   Tr=5 hbar=0.0005 phi=0.4: f_unc 0.341 f_allK 0.714 H/lnK 0.290 minP 0.431 (3.3s)
+[05:44:31]   Tr=5 hbar=0.00025 phi=0.4: f_unc 0.268 f_allK 0.727 H/lnK 0.225 minP 0.438 (3.2s)
+[05:44:35]   Tr=5 hbar=0.0001 phi=0.4: f_unc 0.171 f_allK 0.857 H/lnK 0.160 minP 0.494 (3.5s)
+[05:44:50]   Tr=5 hbar=0.02 phi=0.47: f_unc 1.000 f_allK 0.951 H/lnK 0.847 minP 0.548 (3.0s)
+[05:44:53]   Tr=5 hbar=0.01 phi=0.47: f_unc 0.951 f_allK 0.718 H/lnK 0.741 minP 0.442 (3.0s)
+[05:44:55]   Tr=5 hbar=0.005 phi=0.47: f_unc 0.756 f_allK 0.677 H/lnK 0.614 minP 0.425 (2.9s)
+[05:44:58]   Tr=5 hbar=0.0025 phi=0.47: f_unc 0.585 f_allK 0.667 H/lnK 0.490 minP 0.424 (2.9s)
+[05:45:01]   Tr=5 hbar=0.001 phi=0.47: f_unc 0.415 f_allK 0.706 H/lnK 0.348 minP 0.436 (3.0s)
+[05:45:04]   Tr=5 hbar=0.0005 phi=0.47: f_unc 0.317 f_allK 0.692 H/lnK 0.270 minP 0.458 (3.0s)
+[05:45:07]   Tr=5 hbar=0.00025 phi=0.47: f_unc 0.244 f_allK 0.700 H/lnK 0.210 minP 0.476 (3.1s)
+[05:45:11]   Tr=5 hbar=0.0001 phi=0.47: f_unc 0.171 f_allK 0.714 H/lnK 0.150 minP 0.494 (3.1s)
+[05:45:26]   Tr=10 hbar=0.02 phi=0.05: f_unc 1.000 f_allK 1.000 H/lnK 0.900 minP 0.670 (3.3s)
+[05:45:30]   Tr=10 hbar=0.01 phi=0.05: f_unc 1.000 f_allK 0.951 H/lnK 0.783 minP 0.488 (3.6s)
+[05:45:34]   Tr=10 hbar=0.005 phi=0.05: f_unc 0.683 f_allK 0.857 H/lnK 0.624 minP 0.452 (3.7s)
+[05:45:37]   Tr=10 hbar=0.0025 phi=0.05: f_unc 0.610 f_allK 0.600 H/lnK 0.501 minP 0.334 (3.9s)
+[05:45:41]   Tr=10 hbar=0.001 phi=0.05: f_unc 0.537 f_allK 0.455 H/lnK 0.407 minP 0.223 (3.6s)
+[05:45:45]   Tr=10 hbar=0.0005 phi=0.05: f_unc 0.512 f_allK 0.286 H/lnK 0.355 minP 0.157 (3.8s)
+[05:45:49]   Tr=10 hbar=0.00025 phi=0.05: f_unc 0.463 f_allK 0.211 H/lnK 0.314 minP 0.114 (4.0s)
+[05:45:53]   Tr=10 hbar=0.0001 phi=0.05: f_unc 0.439 f_allK 0.111 H/lnK 0.267 minP 0.069 (3.7s)
+[05:46:08]   Tr=10 hbar=0.02 phi=0.12: f_unc 1.000 f_allK 1.000 H/lnK 0.904 minP 0.667 (3.7s)
+[05:46:12]   Tr=10 hbar=0.01 phi=0.12: f_unc 1.000 f_allK 0.951 H/lnK 0.792 minP 0.480 (3.7s)
+[05:46:16]   Tr=10 hbar=0.005 phi=0.12: f_unc 0.683 f_allK 0.893 H/lnK 0.638 minP 0.435 (4.3s)
+[05:46:20]   Tr=10 hbar=0.0025 phi=0.12: f_unc 0.610 f_allK 0.600 H/lnK 0.504 minP 0.306 (3.7s)
+[05:46:24]   Tr=10 hbar=0.001 phi=0.12: f_unc 0.537 f_allK 0.364 H/lnK 0.395 minP 0.187 (3.5s)
+[05:46:27]   Tr=10 hbar=0.0005 phi=0.12: f_unc 0.512 f_allK 0.238 H/lnK 0.330 minP 0.121 (3.7s)
+[05:46:31]   Tr=10 hbar=0.00025 phi=0.12: f_unc 0.488 f_allK 0.150 H/lnK 0.271 minP 0.079 (3.7s)
+[05:46:35]   Tr=10 hbar=0.0001 phi=0.12: f_unc 0.268 f_allK 0.091 H/lnK 0.196 minP 0.090 (3.9s)
+[05:46:51]   Tr=10 hbar=0.02 phi=0.19: f_unc 1.000 f_allK 1.000 H/lnK 0.910 minP 0.667 (3.8s)
+[05:46:55]   Tr=10 hbar=0.01 phi=0.19: f_unc 1.000 f_allK 1.000 H/lnK 0.805 minP 0.478 (3.6s)
+[05:46:58]   Tr=10 hbar=0.005 phi=0.19: f_unc 0.732 f_allK 0.767 H/lnK 0.661 minP 0.399 (3.4s)
+[05:47:02]   Tr=10 hbar=0.0025 phi=0.19: f_unc 0.610 f_allK 0.600 H/lnK 0.513 minP 0.290 (3.5s)
+[05:47:05]   Tr=10 hbar=0.001 phi=0.19: f_unc 0.585 f_allK 0.333 H/lnK 0.382 minP 0.156 (3.4s)
+[05:47:09]   Tr=10 hbar=0.0005 phi=0.19: f_unc 0.537 f_allK 0.136 H/lnK 0.307 minP 0.102 (3.5s)
+[05:47:12]   Tr=10 hbar=0.00025 phi=0.19: f_unc 0.317 f_allK 0.231 H/lnK 0.235 minP 0.110 (3.6s)
+[05:47:16]   Tr=10 hbar=0.0001 phi=0.19: f_unc 0.220 f_allK 0.111 H/lnK 0.148 minP 0.110 (3.7s)
+[05:47:32]   Tr=10 hbar=0.02 phi=0.26: f_unc 1.000 f_allK 1.000 H/lnK 0.920 minP 0.671 (3.8s)
+[05:47:35]   Tr=10 hbar=0.01 phi=0.26: f_unc 1.000 f_allK 1.000 H/lnK 0.822 minP 0.484 (3.4s)
+[05:47:39]   Tr=10 hbar=0.005 phi=0.26: f_unc 0.902 f_allK 0.595 H/lnK 0.686 minP 0.327 (3.4s)
+[05:47:42]   Tr=10 hbar=0.0025 phi=0.26: f_unc 0.659 f_allK 0.519 H/lnK 0.537 minP 0.259 (3.5s)
+[05:47:46]   Tr=10 hbar=0.001 phi=0.26: f_unc 0.585 f_allK 0.333 H/lnK 0.378 minP 0.148 (3.7s)
+[05:47:49]   Tr=10 hbar=0.0005 phi=0.26: f_unc 0.463 f_allK 0.211 H/lnK 0.284 minP 0.114 (3.5s)
+[05:47:53]   Tr=10 hbar=0.00025 phi=0.26: f_unc 0.293 f_allK 0.250 H/lnK 0.205 minP 0.118 (3.6s)
+[05:47:56]   Tr=10 hbar=0.0001 phi=0.26: f_unc 0.195 f_allK 0.125 H/lnK 0.128 minP 0.133 (3.4s)
+[05:48:12]   Tr=10 hbar=0.02 phi=0.3: f_unc 1.000 f_allK 1.000 H/lnK 0.925 minP 0.673 (3.4s)
+[05:48:15]   Tr=10 hbar=0.01 phi=0.3: f_unc 1.000 f_allK 1.000 H/lnK 0.834 minP 0.489 (3.6s)
+[05:48:19]   Tr=10 hbar=0.005 phi=0.3: f_unc 1.000 f_allK 0.537 H/lnK 0.701 minP 0.301 (3.9s)
+[05:48:23]   Tr=10 hbar=0.0025 phi=0.3: f_unc 0.732 f_allK 0.467 H/lnK 0.552 minP 0.234 (3.5s)
+[05:48:26]   Tr=10 hbar=0.001 phi=0.3: f_unc 0.585 f_allK 0.292 H/lnK 0.380 minP 0.143 (3.6s)
+[05:48:30]   Tr=10 hbar=0.0005 phi=0.3: f_unc 0.439 f_allK 0.167 H/lnK 0.274 minP 0.116 (3.4s)
+[05:48:34]   Tr=10 hbar=0.00025 phi=0.3: f_unc 0.293 f_allK 0.250 H/lnK 0.194 minP 0.117 (3.9s)
+[05:48:37]   Tr=10 hbar=0.0001 phi=0.3: f_unc 0.195 f_allK 0.125 H/lnK 0.122 minP 0.133 (3.6s)
+[05:48:53]   Tr=10 hbar=0.02 phi=0.33: f_unc 1.000 f_allK 1.000 H/lnK 0.929 minP 0.675 (3.8s)
+[05:48:57]   Tr=10 hbar=0.01 phi=0.33: f_unc 1.000 f_allK 1.000 H/lnK 0.841 minP 0.493 (3.6s)
+[05:49:01]   Tr=10 hbar=0.005 phi=0.33: f_unc 1.000 f_allK 0.585 H/lnK 0.713 minP 0.303 (3.9s)
+[05:49:05]   Tr=10 hbar=0.0025 phi=0.33: f_unc 0.756 f_allK 0.452 H/lnK 0.564 minP 0.228 (3.9s)
+[05:49:08]   Tr=10 hbar=0.001 phi=0.33: f_unc 0.561 f_allK 0.304 H/lnK 0.383 minP 0.151 (3.5s)
+[05:49:12]   Tr=10 hbar=0.0005 phi=0.33: f_unc 0.366 f_allK 0.200 H/lnK 0.271 minP 0.132 (3.7s)
+[05:49:15]   Tr=10 hbar=0.00025 phi=0.33: f_unc 0.268 f_allK 0.273 H/lnK 0.188 minP 0.128 (3.5s)
+[05:49:19]   Tr=10 hbar=0.0001 phi=0.33: f_unc 0.195 f_allK 0.125 H/lnK 0.120 minP 0.133 (3.8s)
+[05:49:35]   Tr=10 hbar=0.02 phi=0.4: f_unc 1.000 f_allK 1.000 H/lnK 0.935 minP 0.677 (3.3s)
+[05:49:38]   Tr=10 hbar=0.01 phi=0.4: f_unc 1.000 f_allK 1.000 H/lnK 0.857 minP 0.500 (3.7s)
+[05:49:42]   Tr=10 hbar=0.005 phi=0.4: f_unc 1.000 f_allK 0.634 H/lnK 0.738 minP 0.310 (3.6s)
+[05:49:46]   Tr=10 hbar=0.0025 phi=0.4: f_unc 0.829 f_allK 0.382 H/lnK 0.591 minP 0.213 (3.7s)
+[05:49:49]   Tr=10 hbar=0.001 phi=0.4: f_unc 0.537 f_allK 0.318 H/lnK 0.397 minP 0.159 (3.5s)
+[05:49:53]   Tr=10 hbar=0.0005 phi=0.4: f_unc 0.390 f_allK 0.188 H/lnK 0.277 minP 0.133 (3.7s)
+[05:49:56]   Tr=10 hbar=0.00025 phi=0.4: f_unc 0.244 f_allK 0.300 H/lnK 0.188 minP 0.154 (3.3s)
+[05:50:00]   Tr=10 hbar=0.0001 phi=0.4: f_unc 0.171 f_allK 0.143 H/lnK 0.113 minP 0.165 (3.8s)
+[05:50:16]   Tr=10 hbar=0.02 phi=0.47: f_unc 1.000 f_allK 1.000 H/lnK 0.939 minP 0.680 (3.5s)
+[05:50:19]   Tr=10 hbar=0.01 phi=0.47: f_unc 1.000 f_allK 1.000 H/lnK 0.868 minP 0.504 (3.4s)
+[05:50:23]   Tr=10 hbar=0.005 phi=0.47: f_unc 1.000 f_allK 0.659 H/lnK 0.753 minP 0.316 (3.5s)
+[05:50:26]   Tr=10 hbar=0.0025 phi=0.47: f_unc 0.878 f_allK 0.417 H/lnK 0.610 minP 0.205 (3.5s)
+[05:50:29]   Tr=10 hbar=0.001 phi=0.47: f_unc 0.537 f_allK 0.318 H/lnK 0.408 minP 0.159 (3.3s)
+[05:50:33]   Tr=10 hbar=0.0005 phi=0.47: f_unc 0.390 f_allK 0.188 H/lnK 0.289 minP 0.131 (3.3s)
+[05:50:36]   Tr=10 hbar=0.00025 phi=0.47: f_unc 0.268 f_allK 0.273 H/lnK 0.207 minP 0.149 (3.3s)
+[05:50:40]   Tr=10 hbar=0.0001 phi=0.47: f_unc 0.220 f_allK 0.111 H/lnK 0.135 minP 0.140 (3.6s)
+[05:50:57]   Tr=15 hbar=0.02 phi=0.05: f_unc 1.000 f_allK 1.000 H/lnK 0.958 minP 0.850 (4.5s)
+[05:51:01]   Tr=15 hbar=0.01 phi=0.05: f_unc 1.000 f_allK 1.000 H/lnK 0.907 minP 0.744 (4.1s)
+[05:51:05]   Tr=15 hbar=0.005 phi=0.05: f_unc 0.878 f_allK 0.972 H/lnK 0.799 minP 0.640 (4.2s)
+[05:51:10]   Tr=15 hbar=0.0025 phi=0.05: f_unc 0.780 f_allK 1.000 H/lnK 0.647 minP 0.498 (4.3s)
+[05:51:14]   Tr=15 hbar=0.001 phi=0.05: f_unc 0.488 f_allK 0.850 H/lnK 0.429 minP 0.368 (4.5s)
+[05:51:19]   Tr=15 hbar=0.0005 phi=0.05: f_unc 0.366 f_allK 0.533 H/lnK 0.299 minP 0.304 (4.5s)
+[05:51:23]   Tr=15 hbar=0.00025 phi=0.05: f_unc 0.268 f_allK 0.545 H/lnK 0.223 minP 0.265 (4.6s)
+[05:51:28]   Tr=15 hbar=0.0001 phi=0.05: f_unc 0.220 f_allK 0.222 H/lnK 0.167 minP 0.212 (4.5s)
+[05:51:44]   Tr=15 hbar=0.02 phi=0.12: f_unc 1.000 f_allK 1.000 H/lnK 0.960 minP 0.842 (4.0s)
+[05:51:49]   Tr=15 hbar=0.01 phi=0.12: f_unc 1.000 f_allK 1.000 H/lnK 0.914 minP 0.739 (4.3s)
+[05:51:53]   Tr=15 hbar=0.005 phi=0.12: f_unc 0.927 f_allK 0.895 H/lnK 0.813 minP 0.580 (4.4s)
+[05:51:58]   Tr=15 hbar=0.0025 phi=0.12: f_unc 0.805 f_allK 0.939 H/lnK 0.662 minP 0.445 (4.4s)
+[05:52:02]   Tr=15 hbar=0.001 phi=0.12: f_unc 0.512 f_allK 0.619 H/lnK 0.444 minP 0.320 (4.5s)
+[05:52:06]   Tr=15 hbar=0.0005 phi=0.12: f_unc 0.390 f_allK 0.500 H/lnK 0.322 minP 0.261 (4.3s)
+[05:52:11]   Tr=15 hbar=0.00025 phi=0.12: f_unc 0.341 f_allK 0.429 H/lnK 0.249 minP 0.199 (4.6s)
+[05:52:15]   Tr=15 hbar=0.0001 phi=0.12: f_unc 0.317 f_allK 0.231 H/lnK 0.185 minP 0.153 (4.4s)
+[05:52:32]   Tr=15 hbar=0.02 phi=0.19: f_unc 1.000 f_allK 1.000 H/lnK 0.965 minP 0.840 (4.4s)
+[05:52:37]   Tr=15 hbar=0.01 phi=0.19: f_unc 1.000 f_allK 1.000 H/lnK 0.927 minP 0.742 (4.2s)
+[05:52:41]   Tr=15 hbar=0.005 phi=0.19: f_unc 1.000 f_allK 0.854 H/lnK 0.835 minP 0.527 (4.2s)
+[05:52:45]   Tr=15 hbar=0.0025 phi=0.19: f_unc 0.854 f_allK 0.886 H/lnK 0.695 minP 0.395 (4.2s)
+[05:52:49]   Tr=15 hbar=0.001 phi=0.19: f_unc 0.537 f_allK 0.545 H/lnK 0.460 minP 0.292 (4.5s)
+[05:52:54]   Tr=15 hbar=0.0005 phi=0.19: f_unc 0.415 f_allK 0.471 H/lnK 0.325 minP 0.231 (4.3s)
+[05:52:58]   Tr=15 hbar=0.00025 phi=0.19: f_unc 0.341 f_allK 0.429 H/lnK 0.234 minP 0.178 (4.5s)
+[05:53:03]   Tr=15 hbar=0.0001 phi=0.19: f_unc 0.220 f_allK 0.222 H/lnK 0.155 minP 0.181 (4.4s)
+[05:53:20]   Tr=15 hbar=0.02 phi=0.26: f_unc 1.000 f_allK 1.000 H/lnK 0.972 minP 0.840 (4.4s)
+[05:53:24]   Tr=15 hbar=0.01 phi=0.26: f_unc 1.000 f_allK 1.000 H/lnK 0.942 minP 0.748 (4.0s)
+[05:53:28]   Tr=15 hbar=0.005 phi=0.26: f_unc 1.000 f_allK 1.000 H/lnK 0.865 minP 0.536 (4.2s)
+[05:53:32]   Tr=15 hbar=0.0025 phi=0.26: f_unc 1.000 f_allK 0.756 H/lnK 0.731 minP 0.336 (4.4s)
+[05:53:37]   Tr=15 hbar=0.001 phi=0.26: f_unc 0.659 f_allK 0.519 H/lnK 0.505 minP 0.236 (4.4s)
+[05:53:41]   Tr=15 hbar=0.0005 phi=0.26: f_unc 0.415 f_allK 0.353 H/lnK 0.340 minP 0.212 (4.2s)
+[05:53:46]   Tr=15 hbar=0.00025 phi=0.26: f_unc 0.293 f_allK 0.333 H/lnK 0.225 minP 0.177 (4.5s)
+[05:53:50]   Tr=15 hbar=0.0001 phi=0.26: f_unc 0.195 f_allK 0.375 H/lnK 0.140 minP 0.194 (4.4s)
+[05:54:07]   Tr=15 hbar=0.02 phi=0.3: f_unc 1.000 f_allK 1.000 H/lnK 0.974 minP 0.838 (4.1s)
+[05:54:11]   Tr=15 hbar=0.01 phi=0.3: f_unc 1.000 f_allK 1.000 H/lnK 0.951 minP 0.755 (4.0s)
+[05:54:15]   Tr=15 hbar=0.005 phi=0.3: f_unc 1.000 f_allK 1.000 H/lnK 0.883 minP 0.545 (4.6s)
+[05:54:20]   Tr=15 hbar=0.0025 phi=0.3: f_unc 1.000 f_allK 0.756 H/lnK 0.759 minP 0.343 (4.3s)
+[05:54:24]   Tr=15 hbar=0.001 phi=0.3: f_unc 0.805 f_allK 0.455 H/lnK 0.544 minP 0.200 (4.5s)
+[05:54:28]   Tr=15 hbar=0.0005 phi=0.3: f_unc 0.439 f_allK 0.333 H/lnK 0.372 minP 0.196 (4.2s)
+[05:54:33]   Tr=15 hbar=0.00025 phi=0.3: f_unc 0.293 f_allK 0.333 H/lnK 0.234 minP 0.176 (4.5s)
+[05:54:37]   Tr=15 hbar=0.0001 phi=0.3: f_unc 0.195 f_allK 0.375 H/lnK 0.138 minP 0.199 (4.4s)
+[05:54:55]   Tr=15 hbar=0.02 phi=0.33: f_unc 1.000 f_allK 1.000 H/lnK 0.975 minP 0.834 (4.4s)
+[05:54:59]   Tr=15 hbar=0.01 phi=0.33: f_unc 1.000 f_allK 1.000 H/lnK 0.957 minP 0.760 (4.4s)
+[05:55:03]   Tr=15 hbar=0.005 phi=0.33: f_unc 1.000 f_allK 1.000 H/lnK 0.895 minP 0.552 (4.2s)
+[05:55:08]   Tr=15 hbar=0.0025 phi=0.33: f_unc 1.000 f_allK 0.854 H/lnK 0.779 minP 0.350 (4.2s)
+[05:55:12]   Tr=15 hbar=0.001 phi=0.33: f_unc 0.927 f_allK 0.368 H/lnK 0.580 minP 0.186 (4.4s)
+[05:55:16]   Tr=15 hbar=0.0005 phi=0.33: f_unc 0.537 f_allK 0.273 H/lnK 0.411 minP 0.171 (4.3s)
+[05:55:21]   Tr=15 hbar=0.00025 phi=0.33: f_unc 0.293 f_allK 0.333 H/lnK 0.262 minP 0.181 (4.8s)
+[05:55:25]   Tr=15 hbar=0.0001 phi=0.33: f_unc 0.195 f_allK 0.250 H/lnK 0.143 minP 0.203 (4.3s)
+[05:55:42]   Tr=15 hbar=0.02 phi=0.4: f_unc 1.000 f_allK 1.000 H/lnK 0.979 minP 0.833 (4.3s)
+[05:55:46]   Tr=15 hbar=0.01 phi=0.4: f_unc 1.000 f_allK 1.000 H/lnK 0.969 minP 0.762 (4.0s)
+[05:55:51]   Tr=15 hbar=0.005 phi=0.4: f_unc 1.000 f_allK 1.000 H/lnK 0.922 minP 0.581 (4.2s)
+[05:55:55]   Tr=15 hbar=0.0025 phi=0.4: f_unc 1.000 f_allK 0.902 H/lnK 0.825 minP 0.382 (4.2s)
+[05:55:59]   Tr=15 hbar=0.001 phi=0.4: f_unc 0.951 f_allK 0.487 H/lnK 0.650 minP 0.198 (4.4s)
+[05:56:03]   Tr=15 hbar=0.0005 phi=0.4: f_unc 0.732 f_allK 0.267 H/lnK 0.514 minP 0.159 (4.2s)
+[05:56:08]   Tr=15 hbar=0.00025 phi=0.4: f_unc 0.488 f_allK 0.500 H/lnK 0.385 minP 0.191 (4.4s)
+[05:56:12]   Tr=15 hbar=0.0001 phi=0.4: f_unc 0.317 f_allK 0.538 H/lnK 0.249 minP 0.244 (4.2s)
+[05:56:29]   Tr=15 hbar=0.02 phi=0.47: f_unc 1.000 f_allK 1.000 H/lnK 0.983 minP 0.845 (3.9s)
+[05:56:33]   Tr=15 hbar=0.01 phi=0.47: f_unc 1.000 f_allK 1.000 H/lnK 0.978 minP 0.768 (4.3s)
+[05:56:37]   Tr=15 hbar=0.005 phi=0.47: f_unc 1.000 f_allK 1.000 H/lnK 0.939 minP 0.613 (4.3s)
+[05:56:41]   Tr=15 hbar=0.0025 phi=0.47: f_unc 1.000 f_allK 0.976 H/lnK 0.855 minP 0.421 (4.1s)
+[05:56:46]   Tr=15 hbar=0.001 phi=0.47: f_unc 1.000 f_allK 0.585 H/lnK 0.695 minP 0.226 (4.4s)
+[05:56:50]   Tr=15 hbar=0.0005 phi=0.47: f_unc 0.829 f_allK 0.382 H/lnK 0.560 minP 0.170 (4.2s)
+[05:56:54]   Tr=15 hbar=0.00025 phi=0.47: f_unc 0.634 f_allK 0.500 H/lnK 0.432 minP 0.171 (4.3s)
+[05:56:58]   Tr=15 hbar=0.0001 phi=0.47: f_unc 0.341 f_allK 0.714 H/lnK 0.306 minP 0.273 (4.1s)
+[05:57:16]   Tr=20 hbar=0.02 phi=0.05: f_unc 1.000 f_allK 1.000 H/lnK 0.973 minP 0.826 (4.7s)
+[05:57:21]   Tr=20 hbar=0.01 phi=0.05: f_unc 1.000 f_allK 1.000 H/lnK 0.912 minP 0.675 (4.7s)
+[05:57:26]   Tr=20 hbar=0.005 phi=0.05: f_unc 1.000 f_allK 1.000 H/lnK 0.807 minP 0.569 (4.8s)
+[05:57:31]   Tr=20 hbar=0.0025 phi=0.05: f_unc 0.707 f_allK 0.931 H/lnK 0.682 minP 0.694 (5.0s)
+[05:57:36]   Tr=20 hbar=0.001 phi=0.05: f_unc 0.561 f_allK 1.000 H/lnK 0.547 minP 0.685 (4.9s)
+[05:57:41]   Tr=20 hbar=0.0005 phi=0.05: f_unc 0.512 f_allK 1.000 H/lnK 0.472 minP 0.558 (5.2s)
+[05:57:46]   Tr=20 hbar=0.00025 phi=0.05: f_unc 0.512 f_allK 0.905 H/lnK 0.388 minP 0.380 (5.2s)
+[05:57:52]   Tr=20 hbar=0.0001 phi=0.05: f_unc 0.341 f_allK 0.571 H/lnK 0.263 minP 0.308 (5.3s)
+[05:58:10]   Tr=20 hbar=0.02 phi=0.12: f_unc 1.000 f_allK 1.000 H/lnK 0.975 minP 0.825 (4.7s)
+[05:58:14]   Tr=20 hbar=0.01 phi=0.12: f_unc 1.000 f_allK 1.000 H/lnK 0.915 minP 0.669 (4.5s)
+[05:58:19]   Tr=20 hbar=0.005 phi=0.12: f_unc 1.000 f_allK 1.000 H/lnK 0.816 minP 0.569 (4.9s)
+[05:58:24]   Tr=20 hbar=0.0025 phi=0.12: f_unc 0.756 f_allK 0.903 H/lnK 0.703 minP 0.641 (5.0s)
+[05:58:29]   Tr=20 hbar=0.001 phi=0.12: f_unc 0.610 f_allK 0.920 H/lnK 0.569 minP 0.563 (5.0s)
+[05:58:34]   Tr=20 hbar=0.0005 phi=0.12: f_unc 0.537 f_allK 0.955 H/lnK 0.488 minP 0.449 (5.1s)
+[05:58:39]   Tr=20 hbar=0.00025 phi=0.12: f_unc 0.537 f_allK 0.545 H/lnK 0.406 minP 0.300 (5.1s)
+[05:58:44]   Tr=20 hbar=0.0001 phi=0.12: f_unc 0.463 f_allK 0.421 H/lnK 0.310 minP 0.211 (5.2s)
+[05:59:02]   Tr=20 hbar=0.02 phi=0.19: f_unc 1.000 f_allK 1.000 H/lnK 0.977 minP 0.822 (4.7s)
+[05:59:07]   Tr=20 hbar=0.01 phi=0.19: f_unc 1.000 f_allK 1.000 H/lnK 0.920 minP 0.672 (4.9s)
+[05:59:12]   Tr=20 hbar=0.005 phi=0.19: f_unc 1.000 f_allK 1.000 H/lnK 0.829 minP 0.579 (4.8s)
+[05:59:17]   Tr=20 hbar=0.0025 phi=0.19: f_unc 0.780 f_allK 0.906 H/lnK 0.722 minP 0.620 (5.0s)
+[05:59:22]   Tr=20 hbar=0.001 phi=0.19: f_unc 0.683 f_allK 0.893 H/lnK 0.597 minP 0.491 (4.9s)
+[05:59:27]   Tr=20 hbar=0.0005 phi=0.19: f_unc 0.634 f_allK 0.692 H/lnK 0.514 minP 0.365 (5.1s)
+[05:59:32]   Tr=20 hbar=0.00025 phi=0.19: f_unc 0.585 f_allK 0.542 H/lnK 0.438 minP 0.290 (5.0s)
+[05:59:37]   Tr=20 hbar=0.0001 phi=0.19: f_unc 0.512 f_allK 0.381 H/lnK 0.345 minP 0.216 (5.2s)
+[05:59:55]   Tr=20 hbar=0.02 phi=0.26: f_unc 1.000 f_allK 1.000 H/lnK 0.978 minP 0.818 (4.5s)
+[06:00:00]   Tr=20 hbar=0.01 phi=0.26: f_unc 1.000 f_allK 1.000 H/lnK 0.925 minP 0.673 (4.8s)
+[06:00:05]   Tr=20 hbar=0.005 phi=0.26: f_unc 1.000 f_allK 1.000 H/lnK 0.836 minP 0.579 (4.7s)
+[06:00:10]   Tr=20 hbar=0.0025 phi=0.26: f_unc 0.780 f_allK 0.969 H/lnK 0.730 minP 0.590 (4.9s)
+[06:00:14]   Tr=20 hbar=0.001 phi=0.26: f_unc 0.683 f_allK 0.929 H/lnK 0.598 minP 0.489 (4.8s)
+[06:00:19]   Tr=20 hbar=0.0005 phi=0.26: f_unc 0.634 f_allK 0.615 H/lnK 0.513 minP 0.379 (4.9s)
+[06:00:24]   Tr=20 hbar=0.00025 phi=0.26: f_unc 0.561 f_allK 0.565 H/lnK 0.430 minP 0.324 (5.1s)
+[06:00:29]   Tr=20 hbar=0.0001 phi=0.26: f_unc 0.463 f_allK 0.579 H/lnK 0.325 minP 0.274 (5.1s)
+[06:00:47]   Tr=20 hbar=0.02 phi=0.3: f_unc 1.000 f_allK 1.000 H/lnK 0.979 minP 0.818 (4.7s)
+[06:00:52]   Tr=20 hbar=0.01 phi=0.3: f_unc 1.000 f_allK 1.000 H/lnK 0.927 minP 0.678 (4.8s)
+[06:00:57]   Tr=20 hbar=0.005 phi=0.3: f_unc 1.000 f_allK 1.000 H/lnK 0.839 minP 0.579 (4.8s)
+[06:01:02]   Tr=20 hbar=0.0025 phi=0.3: f_unc 0.829 f_allK 0.912 H/lnK 0.726 minP 0.542 (4.9s)
+[06:01:07]   Tr=20 hbar=0.001 phi=0.3: f_unc 0.683 f_allK 0.786 H/lnK 0.581 minP 0.433 (5.2s)
+[06:01:12]   Tr=20 hbar=0.0005 phi=0.3: f_unc 0.659 f_allK 0.630 H/lnK 0.490 minP 0.326 (4.8s)
+[06:01:17]   Tr=20 hbar=0.00025 phi=0.3: f_unc 0.488 f_allK 0.650 H/lnK 0.410 minP 0.342 (4.9s)
+[06:01:22]   Tr=20 hbar=0.0001 phi=0.3: f_unc 0.415 f_allK 0.647 H/lnK 0.329 minP 0.341 (5.4s)
+[06:01:41]   Tr=20 hbar=0.02 phi=0.33: f_unc 1.000 f_allK 1.000 H/lnK 0.980 minP 0.819 (4.9s)
+[06:01:45]   Tr=20 hbar=0.01 phi=0.33: f_unc 1.000 f_allK 1.000 H/lnK 0.928 minP 0.679 (4.7s)
+[06:01:50]   Tr=20 hbar=0.005 phi=0.33: f_unc 1.000 f_allK 1.000 H/lnK 0.837 minP 0.576 (4.7s)
+[06:01:55]   Tr=20 hbar=0.0025 phi=0.33: f_unc 0.829 f_allK 0.941 H/lnK 0.716 minP 0.516 (5.2s)
+[06:02:00]   Tr=20 hbar=0.001 phi=0.33: f_unc 0.683 f_allK 0.750 H/lnK 0.558 minP 0.387 (4.8s)
+[06:02:05]   Tr=20 hbar=0.0005 phi=0.33: f_unc 0.585 f_allK 0.625 H/lnK 0.458 minP 0.318 (5.0s)
+[06:02:10]   Tr=20 hbar=0.00025 phi=0.33: f_unc 0.463 f_allK 0.632 H/lnK 0.377 minP 0.314 (5.0s)
+[06:02:15]   Tr=20 hbar=0.0001 phi=0.33: f_unc 0.390 f_allK 0.625 H/lnK 0.292 minP 0.304 (4.9s)
+[06:02:33]   Tr=20 hbar=0.02 phi=0.4: f_unc 1.000 f_allK 1.000 H/lnK 0.981 minP 0.818 (4.6s)
+[06:02:38]   Tr=20 hbar=0.01 phi=0.4: f_unc 1.000 f_allK 1.000 H/lnK 0.928 minP 0.678 (5.0s)
+[06:02:43]   Tr=20 hbar=0.005 phi=0.4: f_unc 1.000 f_allK 1.000 H/lnK 0.830 minP 0.559 (4.7s)
+[06:02:47]   Tr=20 hbar=0.0025 phi=0.4: f_unc 0.854 f_allK 0.914 H/lnK 0.687 minP 0.449 (4.9s)
+[06:02:52]   Tr=20 hbar=0.001 phi=0.4: f_unc 0.683 f_allK 0.679 H/lnK 0.481 minP 0.303 (4.7s)
+[06:02:57]   Tr=20 hbar=0.0005 phi=0.4: f_unc 0.415 f_allK 0.471 H/lnK 0.351 minP 0.303 (4.9s)
+[06:03:02]   Tr=20 hbar=0.00025 phi=0.4: f_unc 0.293 f_allK 0.417 H/lnK 0.255 minP 0.298 (5.0s)
+[06:03:08]   Tr=20 hbar=0.0001 phi=0.4: f_unc 0.220 f_allK 0.444 H/lnK 0.172 minP 0.281 (5.5s)
+[06:03:26]   Tr=20 hbar=0.02 phi=0.47: f_unc 1.000 f_allK 1.000 H/lnK 0.982 minP 0.829 (5.0s)
+[06:03:31]   Tr=20 hbar=0.01 phi=0.47: f_unc 1.000 f_allK 1.000 H/lnK 0.928 minP 0.682 (4.9s)
+[06:03:36]   Tr=20 hbar=0.005 phi=0.47: f_unc 1.000 f_allK 1.000 H/lnK 0.822 minP 0.551 (4.7s)
+[06:03:41]   Tr=20 hbar=0.0025 phi=0.47: f_unc 1.000 f_allK 0.902 H/lnK 0.661 minP 0.372 (4.8s)
+[06:03:46]   Tr=20 hbar=0.001 phi=0.47: f_unc 0.415 f_allK 0.588 H/lnK 0.418 minP 0.375 (4.7s)
+[06:03:50]   Tr=20 hbar=0.0005 phi=0.47: f_unc 0.317 f_allK 0.538 H/lnK 0.281 minP 0.348 (4.9s)
+[06:03:56]   Tr=20 hbar=0.00025 phi=0.47: f_unc 0.244 f_allK 0.500 H/lnK 0.204 minP 0.341 (5.0s)
+[06:04:01]   Tr=20 hbar=0.0001 phi=0.47: f_unc 0.195 f_allK 0.375 H/lnK 0.155 minP 0.311 (5.2s)
+[06:04:22]   Tr=30 hbar=0.02 phi=0.05: f_unc 1.000 f_allK 1.000 H/lnK 0.984 minP 0.872 (6.1s)
+[06:04:28]   Tr=30 hbar=0.01 phi=0.05: f_unc 1.000 f_allK 1.000 H/lnK 0.956 minP 0.801 (5.9s)
+[06:04:33]   Tr=30 hbar=0.005 phi=0.05: f_unc 1.000 f_allK 1.000 H/lnK 0.882 minP 0.680 (5.9s)
+[06:04:40]   Tr=30 hbar=0.0025 phi=0.05: f_unc 0.951 f_allK 1.000 H/lnK 0.757 minP 0.544 (6.1s)
+[06:04:46]   Tr=30 hbar=0.001 phi=0.05: f_unc 0.585 f_allK 0.958 H/lnK 0.525 minP 0.491 (6.3s)
+[06:04:52]   Tr=30 hbar=0.0005 phi=0.05: f_unc 0.415 f_allK 1.000 H/lnK 0.360 minP 0.409 (6.5s)
+[06:04:59]   Tr=30 hbar=0.00025 phi=0.05: f_unc 0.293 f_allK 0.667 H/lnK 0.255 minP 0.347 (6.4s)
+[06:05:05]   Tr=30 hbar=0.0001 phi=0.05: f_unc 0.195 f_allK 0.625 H/lnK 0.173 minP 0.321 (6.3s)
+[06:05:26]   Tr=30 hbar=0.02 phi=0.12: f_unc 1.000 f_allK 1.000 H/lnK 0.985 minP 0.863 (6.0s)
+[06:05:32]   Tr=30 hbar=0.01 phi=0.12: f_unc 1.000 f_allK 1.000 H/lnK 0.960 minP 0.805 (6.2s)
+[06:05:38]   Tr=30 hbar=0.005 phi=0.12: f_unc 1.000 f_allK 1.000 H/lnK 0.900 minP 0.695 (6.1s)
+[06:05:44]   Tr=30 hbar=0.0025 phi=0.12: f_unc 1.000 f_allK 0.951 H/lnK 0.791 minP 0.536 (6.1s)
+[06:05:51]   Tr=30 hbar=0.001 phi=0.12: f_unc 0.707 f_allK 0.828 H/lnK 0.588 minP 0.413 (6.8s)
+[06:05:57]   Tr=30 hbar=0.0005 phi=0.12: f_unc 0.439 f_allK 0.944 H/lnK 0.408 minP 0.378 (6.2s)
+[06:06:03]   Tr=30 hbar=0.00025 phi=0.12: f_unc 0.341 f_allK 0.571 H/lnK 0.277 minP 0.307 (6.2s)
+[06:06:09]   Tr=30 hbar=0.0001 phi=0.12: f_unc 0.220 f_allK 0.444 H/lnK 0.191 minP 0.280 (6.3s)
+[06:06:30]   Tr=30 hbar=0.02 phi=0.19: f_unc 1.000 f_allK 1.000 H/lnK 0.987 minP 0.861 (6.0s)
+[06:06:36]   Tr=30 hbar=0.01 phi=0.19: f_unc 1.000 f_allK 1.000 H/lnK 0.964 minP 0.797 (5.9s)
+[06:06:42]   Tr=30 hbar=0.005 phi=0.19: f_unc 1.000 f_allK 1.000 H/lnK 0.920 minP 0.712 (6.1s)
+[06:06:48]   Tr=30 hbar=0.0025 phi=0.19: f_unc 1.000 f_allK 1.000 H/lnK 0.843 minP 0.570 (6.1s)
+[06:06:54]   Tr=30 hbar=0.001 phi=0.19: f_unc 0.878 f_allK 0.917 H/lnK 0.675 minP 0.390 (6.2s)
+[06:07:00]   Tr=30 hbar=0.0005 phi=0.19: f_unc 0.683 f_allK 0.786 H/lnK 0.513 minP 0.293 (6.3s)
+[06:07:07]   Tr=30 hbar=0.00025 phi=0.19: f_unc 0.415 f_allK 0.529 H/lnK 0.357 minP 0.274 (6.2s)
+[06:07:13]   Tr=30 hbar=0.0001 phi=0.19: f_unc 0.244 f_allK 0.400 H/lnK 0.209 minP 0.255 (6.2s)
+[06:07:33]   Tr=30 hbar=0.02 phi=0.26: f_unc 1.000 f_allK 1.000 H/lnK 0.987 minP 0.854 (6.0s)
+[06:07:40]   Tr=30 hbar=0.01 phi=0.26: f_unc 1.000 f_allK 1.000 H/lnK 0.969 minP 0.792 (6.3s)
+[06:07:46]   Tr=30 hbar=0.005 phi=0.26: f_unc 1.000 f_allK 1.000 H/lnK 0.938 minP 0.726 (6.2s)
+[06:07:52]   Tr=30 hbar=0.0025 phi=0.26: f_unc 1.000 f_allK 1.000 H/lnK 0.883 minP 0.596 (6.2s)
+[06:07:58]   Tr=30 hbar=0.001 phi=0.26: f_unc 0.927 f_allK 0.974 H/lnK 0.761 minP 0.433 (6.2s)
+[06:08:04]   Tr=30 hbar=0.0005 phi=0.26: f_unc 0.829 f_allK 0.765 H/lnK 0.632 minP 0.341 (6.3s)
+[06:08:11]   Tr=30 hbar=0.00025 phi=0.26: f_unc 0.634 f_allK 0.692 H/lnK 0.501 minP 0.315 (6.3s)
+[06:08:17]   Tr=30 hbar=0.0001 phi=0.26: f_unc 0.463 f_allK 0.632 H/lnK 0.358 minP 0.317 (6.2s)
+[06:08:37]   Tr=30 hbar=0.02 phi=0.3: f_unc 1.000 f_allK 1.000 H/lnK 0.988 minP 0.858 (5.9s)
+[06:08:43]   Tr=30 hbar=0.01 phi=0.3: f_unc 1.000 f_allK 1.000 H/lnK 0.974 minP 0.795 (5.9s)
+[06:08:49]   Tr=30 hbar=0.005 phi=0.3: f_unc 1.000 f_allK 1.000 H/lnK 0.948 minP 0.741 (6.1s)
+[06:08:56]   Tr=30 hbar=0.0025 phi=0.3: f_unc 1.000 f_allK 1.000 H/lnK 0.903 minP 0.618 (6.2s)
+[06:09:02]   Tr=30 hbar=0.001 phi=0.3: f_unc 0.951 f_allK 1.000 H/lnK 0.795 minP 0.465 (6.3s)
+[06:09:08]   Tr=30 hbar=0.0005 phi=0.3: f_unc 0.854 f_allK 0.800 H/lnK 0.679 minP 0.394 (6.3s)
+[06:09:14]   Tr=30 hbar=0.00025 phi=0.3: f_unc 0.707 f_allK 0.690 H/lnK 0.551 minP 0.357 (6.1s)
+[06:09:21]   Tr=30 hbar=0.0001 phi=0.3: f_unc 0.463 f_allK 0.632 H/lnK 0.396 minP 0.369 (6.2s)
+[06:09:41]   Tr=30 hbar=0.02 phi=0.33: f_unc 1.000 f_allK 1.000 H/lnK 0.989 minP 0.856 (5.8s)
+[06:09:47]   Tr=30 hbar=0.01 phi=0.33: f_unc 1.000 f_allK 1.000 H/lnK 0.977 minP 0.803 (6.1s)
+[06:09:53]   Tr=30 hbar=0.005 phi=0.33: f_unc 1.000 f_allK 1.000 H/lnK 0.955 minP 0.758 (6.3s)
+[06:09:59]   Tr=30 hbar=0.0025 phi=0.33: f_unc 1.000 f_allK 1.000 H/lnK 0.912 minP 0.630 (6.2s)
+[06:10:06]   Tr=30 hbar=0.001 phi=0.33: f_unc 0.951 f_allK 1.000 H/lnK 0.809 minP 0.481 (6.2s)
+[06:10:12]   Tr=30 hbar=0.0005 phi=0.33: f_unc 0.878 f_allK 0.833 H/lnK 0.693 minP 0.383 (6.2s)
+[06:10:18]   Tr=30 hbar=0.00025 phi=0.33: f_unc 0.756 f_allK 0.677 H/lnK 0.566 minP 0.323 (6.3s)
+[06:10:24]   Tr=30 hbar=0.0001 phi=0.33: f_unc 0.463 f_allK 0.632 H/lnK 0.405 minP 0.324 (6.3s)
+[06:10:45]   Tr=30 hbar=0.02 phi=0.4: f_unc 1.000 f_allK 1.000 H/lnK 0.990 minP 0.852 (6.0s)
+[06:10:51]   Tr=30 hbar=0.01 phi=0.4: f_unc 1.000 f_allK 1.000 H/lnK 0.980 minP 0.803 (6.5s)
+[06:10:58]   Tr=30 hbar=0.005 phi=0.4: f_unc 1.000 f_allK 1.000 H/lnK 0.962 minP 0.775 (6.1s)
+[06:11:04]   Tr=30 hbar=0.0025 phi=0.4: f_unc 1.000 f_allK 1.000 H/lnK 0.922 minP 0.661 (6.2s)
+[06:11:10]   Tr=30 hbar=0.001 phi=0.4: f_unc 0.951 f_allK 1.000 H/lnK 0.807 minP 0.474 (6.3s)
+[06:11:16]   Tr=30 hbar=0.0005 phi=0.4: f_unc 0.878 f_allK 0.889 H/lnK 0.685 minP 0.358 (6.1s)
+[06:11:22]   Tr=30 hbar=0.00025 phi=0.4: f_unc 0.732 f_allK 0.733 H/lnK 0.554 minP 0.300 (6.2s)
+[06:11:29]   Tr=30 hbar=0.0001 phi=0.4: f_unc 0.512 f_allK 0.667 H/lnK 0.394 minP 0.270 (6.3s)
+[06:11:49]   Tr=30 hbar=0.02 phi=0.47: f_unc 1.000 f_allK 1.000 H/lnK 0.990 minP 0.847 (5.8s)
+[06:11:55]   Tr=30 hbar=0.01 phi=0.47: f_unc 1.000 f_allK 1.000 H/lnK 0.983 minP 0.810 (6.1s)
+[06:12:01]   Tr=30 hbar=0.005 phi=0.47: f_unc 1.000 f_allK 1.000 H/lnK 0.966 minP 0.784 (5.9s)
+[06:12:07]   Tr=30 hbar=0.0025 phi=0.47: f_unc 1.000 f_allK 1.000 H/lnK 0.920 minP 0.680 (6.5s)
+[06:12:14]   Tr=30 hbar=0.001 phi=0.47: f_unc 0.902 f_allK 0.973 H/lnK 0.790 minP 0.483 (6.2s)
+[06:12:20]   Tr=30 hbar=0.0005 phi=0.47: f_unc 0.829 f_allK 0.941 H/lnK 0.664 minP 0.361 (6.1s)
+[06:12:26]   Tr=30 hbar=0.00025 phi=0.47: f_unc 0.707 f_allK 0.828 H/lnK 0.540 minP 0.296 (6.2s)
+[06:12:32]   Tr=30 hbar=0.0001 phi=0.47: f_unc 0.561 f_allK 0.739 H/lnK 0.400 minP 0.279 (6.3s)
+[06:12:57]   Tr=50 hbar=0.02 phi=0.05: f_unc 1.000 f_allK 1.000 H/lnK 0.991 minP 0.895 (8.0s)
+[06:13:06]   Tr=50 hbar=0.01 phi=0.05: f_unc 1.000 f_allK 1.000 H/lnK 0.971 minP 0.831 (8.5s)
+[06:13:14]   Tr=50 hbar=0.005 phi=0.05: f_unc 1.000 f_allK 1.000 H/lnK 0.928 minP 0.740 (8.4s)
+[06:13:23]   Tr=50 hbar=0.0025 phi=0.05: f_unc 1.000 f_allK 1.000 H/lnK 0.847 minP 0.612 (8.5s)
+[06:13:31]   Tr=50 hbar=0.001 phi=0.05: f_unc 0.878 f_allK 1.000 H/lnK 0.665 minP 0.487 (8.7s)
+[06:13:40]   Tr=50 hbar=0.0005 phi=0.05: f_unc 0.585 f_allK 0.917 H/lnK 0.505 minP 0.469 (8.8s)
+[06:13:49]   Tr=50 hbar=0.00025 phi=0.05: f_unc 0.439 f_allK 0.889 H/lnK 0.363 minP 0.419 (8.9s)
+[06:13:58]   Tr=50 hbar=0.0001 phi=0.05: f_unc 0.268 f_allK 0.727 H/lnK 0.230 minP 0.354 (8.9s)
+[06:14:23]   Tr=50 hbar=0.02 phi=0.12: f_unc 1.000 f_allK 1.000 H/lnK 0.991 minP 0.896 (8.2s)
+[06:14:31]   Tr=50 hbar=0.01 phi=0.12: f_unc 1.000 f_allK 1.000 H/lnK 0.972 minP 0.821 (8.3s)
+[06:14:40]   Tr=50 hbar=0.005 phi=0.12: f_unc 1.000 f_allK 1.000 H/lnK 0.937 minP 0.737 (8.5s)
+[06:14:48]   Tr=50 hbar=0.0025 phi=0.12: f_unc 1.000 f_allK 1.000 H/lnK 0.874 minP 0.627 (8.5s)
+[06:14:57]   Tr=50 hbar=0.001 phi=0.12: f_unc 0.927 f_allK 0.974 H/lnK 0.731 minP 0.489 (8.7s)
+[06:15:06]   Tr=50 hbar=0.0005 phi=0.12: f_unc 0.780 f_allK 0.969 H/lnK 0.596 minP 0.419 (8.8s)
+[06:15:14]   Tr=50 hbar=0.00025 phi=0.12: f_unc 0.512 f_allK 1.000 H/lnK 0.462 minP 0.435 (8.8s)
+[06:15:23]   Tr=50 hbar=0.0001 phi=0.12: f_unc 0.390 f_allK 0.750 H/lnK 0.330 minP 0.372 (8.9s)
+[06:15:48]   Tr=50 hbar=0.02 phi=0.19: f_unc 1.000 f_allK 1.000 H/lnK 0.991 minP 0.899 (8.0s)
+[06:15:56]   Tr=50 hbar=0.01 phi=0.19: f_unc 1.000 f_allK 1.000 H/lnK 0.977 minP 0.833 (8.4s)
+[06:16:05]   Tr=50 hbar=0.005 phi=0.19: f_unc 1.000 f_allK 1.000 H/lnK 0.951 minP 0.752 (8.3s)
+[06:16:13]   Tr=50 hbar=0.0025 phi=0.19: f_unc 1.000 f_allK 1.000 H/lnK 0.906 minP 0.658 (8.5s)
+[06:16:22]   Tr=50 hbar=0.001 phi=0.19: f_unc 1.000 f_allK 1.000 H/lnK 0.804 minP 0.509 (8.8s)
+[06:16:31]   Tr=50 hbar=0.0005 phi=0.19: f_unc 0.854 f_allK 1.000 H/lnK 0.695 minP 0.449 (8.7s)
+[06:16:39]   Tr=50 hbar=0.00025 phi=0.19: f_unc 0.683 f_allK 0.964 H/lnK 0.572 minP 0.441 (8.8s)
+[06:16:48]   Tr=50 hbar=0.0001 phi=0.19: f_unc 0.585 f_allK 0.667 H/lnK 0.424 minP 0.321 (8.9s)
+[06:17:13]   Tr=50 hbar=0.02 phi=0.26: f_unc 1.000 f_allK 1.000 H/lnK 0.993 minP 0.899 (8.1s)
+[06:17:21]   Tr=50 hbar=0.01 phi=0.26: f_unc 1.000 f_allK 1.000 H/lnK 0.983 minP 0.842 (8.2s)
+[06:17:30]   Tr=50 hbar=0.005 phi=0.26: f_unc 1.000 f_allK 1.000 H/lnK 0.965 minP 0.774 (8.4s)
+[06:17:38]   Tr=50 hbar=0.0025 phi=0.26: f_unc 1.000 f_allK 1.000 H/lnK 0.935 minP 0.692 (8.6s)
+[06:17:47]   Tr=50 hbar=0.001 phi=0.26: f_unc 1.000 f_allK 1.000 H/lnK 0.861 minP 0.551 (8.8s)
+[06:17:56]   Tr=50 hbar=0.0005 phi=0.26: f_unc 0.976 f_allK 0.950 H/lnK 0.780 minP 0.453 (8.7s)
+[06:18:05]   Tr=50 hbar=0.00025 phi=0.26: f_unc 0.805 f_allK 0.879 H/lnK 0.684 minP 0.434 (9.4s)
+[06:18:14]   Tr=50 hbar=0.0001 phi=0.26: f_unc 0.732 f_allK 0.733 H/lnK 0.567 minP 0.381 (9.0s)
+[06:18:39]   Tr=50 hbar=0.02 phi=0.3: f_unc 1.000 f_allK 1.000 H/lnK 0.994 minP 0.893 (8.1s)
+[06:18:47]   Tr=50 hbar=0.01 phi=0.3: f_unc 1.000 f_allK 1.000 H/lnK 0.986 minP 0.847 (8.2s)
+[06:18:56]   Tr=50 hbar=0.005 phi=0.3: f_unc 1.000 f_allK 1.000 H/lnK 0.972 minP 0.791 (8.4s)
+[06:19:04]   Tr=50 hbar=0.0025 phi=0.3: f_unc 1.000 f_allK 1.000 H/lnK 0.950 minP 0.713 (8.5s)
+[06:19:13]   Tr=50 hbar=0.001 phi=0.3: f_unc 1.000 f_allK 1.000 H/lnK 0.887 minP 0.579 (8.7s)
+[06:19:22]   Tr=50 hbar=0.0005 phi=0.3: f_unc 1.000 f_allK 0.951 H/lnK 0.813 minP 0.476 (8.6s)
+[06:19:30]   Tr=50 hbar=0.00025 phi=0.3: f_unc 0.854 f_allK 0.886 H/lnK 0.719 minP 0.450 (8.8s)
+[06:19:39]   Tr=50 hbar=0.0001 phi=0.3: f_unc 0.732 f_allK 0.800 H/lnK 0.592 minP 0.385 (8.9s)
+[06:20:04]   Tr=50 hbar=0.02 phi=0.33: f_unc 1.000 f_allK 1.000 H/lnK 0.995 minP 0.890 (8.0s)
+[06:20:12]   Tr=50 hbar=0.01 phi=0.33: f_unc 1.000 f_allK 1.000 H/lnK 0.989 minP 0.854 (8.4s)
+[06:20:21]   Tr=50 hbar=0.005 phi=0.33: f_unc 1.000 f_allK 1.000 H/lnK 0.977 minP 0.804 (8.4s)
+[06:20:30]   Tr=50 hbar=0.0025 phi=0.33: f_unc 1.000 f_allK 1.000 H/lnK 0.958 minP 0.730 (8.6s)
+[06:20:38]   Tr=50 hbar=0.001 phi=0.33: f_unc 1.000 f_allK 1.000 H/lnK 0.903 minP 0.603 (8.8s)
+[06:20:47]   Tr=50 hbar=0.0005 phi=0.33: f_unc 1.000 f_allK 0.951 H/lnK 0.833 minP 0.508 (8.7s)
+[06:20:56]   Tr=50 hbar=0.00025 phi=0.33: f_unc 0.878 f_allK 0.889 H/lnK 0.742 minP 0.466 (8.9s)
+[06:21:05]   Tr=50 hbar=0.0001 phi=0.33: f_unc 0.805 f_allK 0.788 H/lnK 0.618 minP 0.362 (8.9s)
+[06:21:30]   Tr=50 hbar=0.02 phi=0.4: f_unc 1.000 f_allK 1.000 H/lnK 0.996 minP 0.892 (8.2s)
+[06:21:38]   Tr=50 hbar=0.01 phi=0.4: f_unc 1.000 f_allK 1.000 H/lnK 0.992 minP 0.859 (8.5s)
+[06:21:47]   Tr=50 hbar=0.005 phi=0.4: f_unc 1.000 f_allK 1.000 H/lnK 0.985 minP 0.826 (8.5s)
+[06:21:55]   Tr=50 hbar=0.0025 phi=0.4: f_unc 1.000 f_allK 1.000 H/lnK 0.972 minP 0.769 (8.5s)
+[06:22:04]   Tr=50 hbar=0.001 phi=0.4: f_unc 1.000 f_allK 1.000 H/lnK 0.926 minP 0.652 (8.8s)
+[06:22:13]   Tr=50 hbar=0.0005 phi=0.4: f_unc 1.000 f_allK 1.000 H/lnK 0.855 minP 0.536 (9.0s)
+[06:22:22]   Tr=50 hbar=0.00025 phi=0.4: f_unc 0.902 f_allK 0.838 H/lnK 0.758 minP 0.450 (8.7s)
+[06:22:31]   Tr=50 hbar=0.0001 phi=0.4: f_unc 0.805 f_allK 0.818 H/lnK 0.623 minP 0.360 (8.9s)
+[06:22:56]   Tr=50 hbar=0.02 phi=0.47: f_unc 1.000 f_allK 1.000 H/lnK 0.996 minP 0.898 (8.2s)
+[06:23:05]   Tr=50 hbar=0.01 phi=0.47: f_unc 1.000 f_allK 1.000 H/lnK 0.994 minP 0.873 (8.8s)
+[06:23:14]   Tr=50 hbar=0.005 phi=0.47: f_unc 1.000 f_allK 1.000 H/lnK 0.989 minP 0.839 (9.1s)
+[06:23:23]   Tr=50 hbar=0.0025 phi=0.47: f_unc 1.000 f_allK 1.000 H/lnK 0.980 minP 0.801 (9.1s)
+[06:23:32]   Tr=50 hbar=0.001 phi=0.47: f_unc 1.000 f_allK 1.000 H/lnK 0.933 minP 0.665 (9.2s)
+[06:23:41]   Tr=50 hbar=0.0005 phi=0.47: f_unc 1.000 f_allK 1.000 H/lnK 0.859 minP 0.536 (8.9s)
+[06:23:50]   Tr=50 hbar=0.00025 phi=0.47: f_unc 0.951 f_allK 0.846 H/lnK 0.749 minP 0.421 (8.8s)
+[06:23:58]   Tr=50 hbar=0.0001 phi=0.47: f_unc 0.683 f_allK 0.786 H/lnK 0.580 minP 0.405 (8.8s)
+qsb_twa_map.py 0.1.0 (2026-10-31)
+args: {'T_ramp': [5.0, 10.0, 15.0, 20.0, 30.0, 50.0], 'hbar': [0.02, 0.01, 0.005, 0.0025, 0.001, 0.0005, 0.00025, 0.0001], 'phi': [0.05, 0.12, 0.19, 0.26, 0.3, 0.33, 0.4, 0.47], 'n_twa': 2000, 'n_line': 41, 'L': 0.3, 'K': 3, 'gamma': 0.5, 'kappa': 1.0, 'P': 4.0, 'mu0': -1.0, 'mu1': 0.5, 'ramp_shape': 'linear', 'T_hold': 100.0, 'hole_frac': 0.3, 'hx': 0.0, 'dt_cl': 0.004, 'chunk': 1000000, 'thr_dec': 0.9, 'thr_present': [0.02, 0.05, 0.1], 'boot': 500, 'seed': 12345, 'device': 'cuda:1', 'out': 'overnight/twa_map', 'static': False, 'family': 'origin_p', 'center': [0.0, 0.0], 'dE': 0.3}
+
+POOLED over directions (errors: bootstrap over lines)
+  T_ramp  hbar     sigma   lines n_unc | f_unc        | f_allK@0.05   | K*minP|unc  | H/lnK
+  5       0.0001   0.0071    8   92 | 0.280±0.045 | 0.554±0.084 | 0.342±0.054 | 0.225±0.027
+  5       0.00025  0.0112    8  121 | 0.369±0.038 | 0.554±0.055 | 0.350±0.037 | 0.296±0.024
+  5       0.0005   0.0158    8  153 | 0.466±0.041 | 0.556±0.051 | 0.345±0.032 | 0.361±0.021
+  5       0.001    0.0224    8  182 | 0.555±0.031 | 0.593±0.035 | 0.367±0.022 | 0.435±0.018
+  5       0.0025   0.0354    8  221 | 0.674±0.014 | 0.674±0.036 | 0.421±0.020 | 0.551±0.011
+  5       0.005    0.0500    8  250 | 0.762±0.008 | 0.780±0.045 | 0.482±0.026 | 0.650±0.007
+  5       0.01     0.0707    8  283 | 0.863±0.015 | 0.873±0.033 | 0.545±0.028 | 0.755±0.003
+  5       0.02     0.1000    8  319 | 0.973±0.011 | 0.940±0.011 | 0.609±0.021 | 0.852±0.001
+  10      0.0001   0.0071    8   78 | 0.238±0.029 | 0.115±0.005 | 0.113±0.013 | 0.154±0.018
+  10      0.00025  0.0112    8  108 | 0.329±0.031 | 0.231±0.018 | 0.116±0.008 | 0.225±0.015
+  10      0.0005   0.0158    8  148 | 0.451±0.022 | 0.203±0.017 | 0.125±0.006 | 0.298±0.010
+  10      0.001    0.0224    8  183 | 0.558±0.008 | 0.339±0.018 | 0.165±0.009 | 0.391±0.004
+  10      0.0025   0.0354    8  233 | 0.710±0.036 | 0.494±0.030 | 0.253±0.015 | 0.546±0.014
+  10      0.005    0.0500    8  287 | 0.875±0.048 | 0.672±0.039 | 0.346±0.018 | 0.689±0.015
+  10      0.01     0.0707    8  328 | 1.000±0.000 | 0.988±0.007 | 0.490±0.003 | 0.825±0.010
+  10      0.02     0.1000    8  328 | 1.000±0.000 | 1.000±0.000 | 0.673±0.002 | 0.920±0.005
+  15      0.0001   0.0071    8   82 | 0.250±0.021 | 0.390±0.071 | 0.211±0.015 | 0.186±0.021
+  15      0.00025  0.0112    8  121 | 0.369±0.043 | 0.438±0.028 | 0.189±0.009 | 0.280±0.027
+  15      0.0005   0.0158    8  169 | 0.515±0.057 | 0.373±0.032 | 0.202±0.016 | 0.393±0.032
+  15      0.001    0.0224    8  241 | 0.735±0.073 | 0.531±0.042 | 0.239±0.020 | 0.538±0.033
+  15      0.0025   0.0354    8  305 | 0.930±0.031 | 0.879±0.031 | 0.392±0.017 | 0.744±0.024
+  15      0.005    0.0500    8  320 | 0.976±0.016 | 0.966±0.020 | 0.571±0.013 | 0.869±0.017
+  15      0.01     0.0707    8  328 | 1.000±0.000 | 1.000±0.000 | 0.752±0.004 | 0.943±0.009
+  15      0.02     0.1000    8  328 | 1.000±0.000 | 1.000±0.000 | 0.840±0.002 | 0.971±0.003
+  20      0.0001   0.0071    8  123 | 0.375±0.036 | 0.512±0.039 | 0.275±0.018 | 0.274±0.023
+  20      0.00025  0.0112    8  151 | 0.460±0.042 | 0.609±0.049 | 0.323±0.011 | 0.364±0.029
+  20      0.0005   0.0158    8  176 | 0.537±0.042 | 0.699±0.059 | 0.381±0.027 | 0.446±0.030
+  20      0.001    0.0224    8  205 | 0.625±0.032 | 0.824±0.040 | 0.464±0.037 | 0.544±0.020
+  20      0.0025   0.0354    8  268 | 0.817±0.029 | 0.922±0.008 | 0.543±0.036 | 0.703±0.008
+  20      0.005    0.0500    8  328 | 1.000±0.000 | 1.000±0.000 | 0.570±0.003 | 0.827±0.004
+  20      0.01     0.0707    8  328 | 1.000±0.000 | 1.000±0.000 | 0.676±0.001 | 0.923±0.002
+  20      0.02     0.1000    8  328 | 1.000±0.000 | 1.000±0.000 | 0.822±0.001 | 0.978±0.001
+  30      0.0001   0.0071    8  128 | 0.390±0.049 | 0.625±0.033 | 0.304±0.013 | 0.316±0.034
+  30      0.00025  0.0112    8  188 | 0.573±0.061 | 0.691±0.030 | 0.315±0.009 | 0.450±0.042
+  30      0.0005   0.0158    8  238 | 0.726±0.066 | 0.857±0.026 | 0.362±0.011 | 0.579±0.045
+  30      0.001    0.0224    8  281 | 0.857±0.045 | 0.961±0.019 | 0.454±0.013 | 0.719±0.038
+  30      0.0025   0.0354    8  326 | 0.994±0.006 | 0.994±0.006 | 0.605±0.017 | 0.866±0.020
+  30      0.005    0.0500    8  328 | 1.000±0.000 | 1.000±0.000 | 0.734±0.013 | 0.934±0.010
+  30      0.01     0.0707    8  328 | 1.000±0.000 | 1.000±0.000 | 0.801±0.002 | 0.970±0.003
+  30      0.02     0.1000    8  328 | 1.000±0.000 | 1.000±0.000 | 0.858±0.002 | 0.988±0.001
+  50      0.0001   0.0071    8  205 | 0.625±0.064 | 0.766±0.017 | 0.369±0.008 | 0.496±0.048
+  50      0.00025  0.0112    8  247 | 0.753±0.066 | 0.891±0.018 | 0.441±0.005 | 0.631±0.052
+  50      0.0005   0.0158    8  295 | 0.899±0.049 | 0.969±0.009 | 0.484±0.014 | 0.742±0.043
+  50      0.001    0.0224    8  320 | 0.976±0.016 | 0.997±0.003 | 0.569±0.022 | 0.839±0.032
+  50      0.0025   0.0354    8  328 | 1.000±0.000 | 1.000±0.000 | 0.700±0.021 | 0.928±0.015
+  50      0.005    0.0500    8  328 | 1.000±0.000 | 1.000±0.000 | 0.783±0.013 | 0.963±0.007
+  50      0.01     0.0707    8  328 | 1.000±0.000 | 1.000±0.000 | 0.845±0.006 | 0.983±0.003
+  50      0.02     0.1000    8  328 | 1.000±0.000 | 1.000±0.000 | 0.895±0.001 | 0.993±0.001
+
+f_allK at matched entropy: for each T_ramp, f_allK@0.05 interpolated (in ln hbar) at H/lnK = 0.5, 0.6, 0.7
+  Tr=5    : 0.639 (hbar 1.67e-03) | 0.726 (hbar 3.52e-03) | 0.824 (hbar 6.94e-03)
+  Tr=10   : 0.447 (hbar 1.90e-03) | 0.561 (hbar 3.24e-03) | 0.698 (hbar 5.28e-03)
+  Tr=15   : 0.489 (hbar 8.33e-04) | 0.635 (hbar 1.32e-03) | 0.804 (hbar 2.05e-03)
+  Tr=20   : 0.768 (hbar 7.34e-04) | 0.859 (hbar 1.38e-03) | 0.920 (hbar 2.45e-03)
+  Tr=30   : 0.755 (hbar 3.27e-04) | 0.873 (hbar 5.54e-04) | 0.947 (hbar 9.11e-04)
+  Tr=50   : 0.770 (hbar 1.03e-04) | 0.862 (hbar 2.03e-04) | 0.940 (hbar 3.85e-04)
+
+classical W_verified (runs_v3, hole_frac 0.3): Tr10 0.28, Tr30 0.686, Tr50 0.961, Tr100 0.987; Tr5/15/20 from runs_v3b (wada_sb v3_m2 runs) if available.
+total 2626s
+[06:24:02] qsb_wave.py 0.1.0 (2026-10-30)  backend torch:cuda:1  out=overnight/qsb_line_h0.0005_Tr10_phi0.12
+[06:24:10] [line_origin_p_h0.0005_Tr10_phi0.12] E_bound=0.088 r_access=2.43 p_need=1.54 -> Lbox=3.03 pmax=3; N=12288 dx=0.0004938 pmax_grid=3.18 dt=0.004 T=110 points=41/41 backend=torch:cuda:1
+[06:28:27]     line_origin_p_h0.0005_Tr10_phi0.12 batch 1 step 2750/27500  t=11  mu=+0.500  elapsed 228.0s
+[06:31:19]     line_origin_p_h0.0005_Tr10_phi0.12 batch 1 t=19.34: all norms < 0.0001, stop
+[06:35:31]     line_origin_p_h0.0005_Tr10_phi0.12 batch 2 step 2750/27500  t=11  mu=+0.500  elapsed 225.1s
+[06:38:28]     line_origin_p_h0.0005_Tr10_phi0.12 batch 2 t=19.59: all norms < 0.0001, stop
+[06:42:40]     line_origin_p_h0.0005_Tr10_phi0.12 batch 3 step 2750/27500  t=11  mu=+0.500  elapsed 225.2s
+[06:45:27]     line_origin_p_h0.0005_Tr10_phi0.12 batch 3 t=19.1: all norms < 0.0001, stop
+[06:49:39]     line_origin_p_h0.0005_Tr10_phi0.12 batch 4 step 2750/27500  t=11  mu=+0.500  elapsed 225.1s
+[06:52:36]     line_origin_p_h0.0005_Tr10_phi0.12 batch 4 t=19.59: all norms < 0.0001, stop
+[06:56:49]     line_origin_p_h0.0005_Tr10_phi0.12 batch 5 step 2750/27500  t=11  mu=+0.500  elapsed 225.1s
+[07:00:31]     line_origin_p_h0.0005_Tr10_phi0.12 batch 5 t=21.82: all norms < 0.0001, stop
+[07:04:42]     line_origin_p_h0.0005_Tr10_phi0.12 batch 6 step 2750/27500  t=11  mu=+0.500  elapsed 225.2s
+[07:08:28]     line_origin_p_h0.0005_Tr10_phi0.12 batch 6 step 5500/27500  t=22  mu=+0.500  elapsed 451.0s
+[07:08:30]     line_origin_p_h0.0005_Tr10_phi0.12 batch 6 t=22.07: all norms < 0.0001, stop
+[07:12:42]     line_origin_p_h0.0005_Tr10_phi0.12 batch 7 step 2750/27500  t=11  mu=+0.500  elapsed 225.2s
+[07:14:49]     line_origin_p_h0.0005_Tr10_phi0.12 batch 7 t=17.11: all norms < 0.0001, stop
+[07:18:55]     line_origin_p_h0.0005_Tr10_phi0.12 batch 8 t=10.66: all norms < 0.0001, stop
+[07:22:30]     line_origin_p_h0.0005_Tr10_phi0.12 batch 9 t=9.176: all norms < 0.0001, stop
+[07:25:51]     line_origin_p_h0.0005_Tr10_phi0.12 batch 10 t=8.432: all norms < 0.0001, stop
+[07:26:58]     line_origin_p_h0.0005_Tr10_phi0.12 batch 11 t=8.184: all norms < 0.0001, stop
+[07:27:16] [line_origin_p_h0.0005_Tr10_phi0.12] f_unc q/TWA = 0.512/0.512  f_allK q/TWA = 0.238/0.238  L1 = 0.008  (3768s quantum, 17s classical)
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "line", "family": "origin_p", "hbar": [0.0005], "T_ramp": [10.0], "hx": [0.0], "static": false, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 0.3, "n_line": 41, "phi": 0.12, "center": [0.0, 0.0], "dE": 0.3, "Lbox": 3.0, "N": 12288, "pmax": 3.0, "dt": 0.004, "W0": 0.5, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 4, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 2000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:1", "seed": 12345, "tag": "_phi0.12", "out": "overnight/qsb_line_h0.0005_Tr10_phi0.12"}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  origin_p Tr=10 _phi0.12      | 0.0005  | 0.512 / 0.512 | 0.238 / 0.238 | 0.359 / 0.363 | 0.008 | 1.000 4.33e-05 | 12288
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "line", "family": "origin_p", "hbar": [0.0005], "T_ramp": [10.0], "hx": [0.0], "static": false, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 0.3, "n_line": 41, "phi": 0.12, "center": [0.0, 0.0], "dE": 0.3, "Lbox": 3.0, "N": 12288, "pmax": 3.0, "dt": 0.004, "W0": 0.5, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 4, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 2000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:1", "seed": 12345, "tag": "_phi0.12", "out": "overnight/qsb_line_h0.0005_Tr10_phi0.12"}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  origin_p Tr=10 _phi0.12      | 0.0005  | 0.512 / 0.512 | 0.238 / 0.238 | 0.359 / 0.363 | 0.008 | 1.000 4.33e-05 | 12288
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+[07:27:16] done
+[07:27:18] qsb_wave.py 0.1.0 (2026-10-30)  backend torch:cuda:1  out=overnight/qsb_line_h0.0005_Tr10_phi0.40
+[07:27:25] [line_origin_p_h0.0005_Tr10_phi0.40] E_bound=0.088 r_access=2.43 p_need=1.54 -> Lbox=3.03 pmax=3; N=12288 dx=0.0004938 pmax_grid=3.18 dt=0.004 T=110 points=41/41 backend=torch:cuda:1
+[07:31:42]     line_origin_p_h0.0005_Tr10_phi0.40 batch 1 step 2750/27500  t=11  mu=+0.500  elapsed 228.3s
+[07:34:24]     line_origin_p_h0.0005_Tr10_phi0.40 batch 1 t=18.85: all norms < 0.0001, stop
+[07:38:37]     line_origin_p_h0.0005_Tr10_phi0.40 batch 2 step 2750/27500  t=11  mu=+0.500  elapsed 225.4s
+[07:41:14]     line_origin_p_h0.0005_Tr10_phi0.40 batch 2 t=18.6: all norms < 0.0001, stop
+[07:45:26]     line_origin_p_h0.0005_Tr10_phi0.40 batch 3 step 2750/27500  t=11  mu=+0.500  elapsed 225.2s
+[07:47:42]     line_origin_p_h0.0005_Tr10_phi0.40 batch 3 t=17.61: all norms < 0.0001, stop
+[07:51:55]     line_origin_p_h0.0005_Tr10_phi0.40 batch 4 step 2750/27500  t=11  mu=+0.500  elapsed 225.3s
+[07:54:26]     line_origin_p_h0.0005_Tr10_phi0.40 batch 4 t=18.35: all norms < 0.0001, stop
+[07:58:39]     line_origin_p_h0.0005_Tr10_phi0.40 batch 5 step 2750/27500  t=11  mu=+0.500  elapsed 225.3s
+[08:02:16]     line_origin_p_h0.0005_Tr10_phi0.40 batch 5 t=21.58: all norms < 0.0001, stop
+[08:06:27]     line_origin_p_h0.0005_Tr10_phi0.40 batch 6 step 2750/27500  t=11  mu=+0.500  elapsed 225.3s
+[08:10:13]     line_origin_p_h0.0005_Tr10_phi0.40 batch 6 step 5500/27500  t=22  mu=+0.500  elapsed 451.3s
+[08:10:15]     line_origin_p_h0.0005_Tr10_phi0.40 batch 6 t=22.07: all norms < 0.0001, stop
+[08:14:28]     line_origin_p_h0.0005_Tr10_phi0.40 batch 7 step 2750/27500  t=11  mu=+0.500  elapsed 225.2s
+[08:16:54]     line_origin_p_h0.0005_Tr10_phi0.40 batch 7 t=18.1: all norms < 0.0001, stop
+[08:21:07]     line_origin_p_h0.0005_Tr10_phi0.40 batch 8 step 2750/27500  t=11  mu=+0.500  elapsed 225.5s
+[08:21:51]     line_origin_p_h0.0005_Tr10_phi0.40 batch 8 t=13.14: all norms < 0.0001, stop
+[08:26:04]     line_origin_p_h0.0005_Tr10_phi0.40 batch 9 step 2750/27500  t=11  mu=+0.500  elapsed 225.2s
+[08:27:55]     line_origin_p_h0.0005_Tr10_phi0.40 batch 9 t=16.37: all norms < 0.0001, stop
+[08:32:07]     line_origin_p_h0.0005_Tr10_phi0.40 batch 10 step 2750/27500  t=11  mu=+0.500  elapsed 225.3s
+[08:34:49]     line_origin_p_h0.0005_Tr10_phi0.40 batch 10 t=18.85: all norms < 0.0001, stop
+[08:36:16]     line_origin_p_h0.0005_Tr10_phi0.40 batch 11 step 2750/27500  t=11  mu=+0.500  elapsed 76.5s
+[08:37:13]     line_origin_p_h0.0005_Tr10_phi0.40 batch 11 t=19.1: all norms < 0.0001, stop
+[08:37:31] [line_origin_p_h0.0005_Tr10_phi0.40] f_unc q/TWA = 0.366/0.390  f_allK q/TWA = 0.200/0.188  L1 = 0.010  (4187s quantum, 17s classical)
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "line", "family": "origin_p", "hbar": [0.0005], "T_ramp": [10.0], "hx": [0.0], "static": false, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 0.3, "n_line": 41, "phi": 0.4, "center": [0.0, 0.0], "dE": 0.3, "Lbox": 3.0, "N": 12288, "pmax": 3.0, "dt": 0.004, "W0": 0.5, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 4, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 2000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:1", "seed": 12345, "tag": "_phi0.40", "out": "overnight/qsb_line_h0.0005_Tr10_phi0.40"}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  origin_p Tr=10 _phi0.40      | 0.0005  | 0.366 / 0.390 | 0.200 / 0.188 | 0.299 / 0.305 | 0.010 | 1.000 4.86e-05 | 12288
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "line", "family": "origin_p", "hbar": [0.0005], "T_ramp": [10.0], "hx": [0.0], "static": false, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 0.3, "n_line": 41, "phi": 0.4, "center": [0.0, 0.0], "dE": 0.3, "Lbox": 3.0, "N": 12288, "pmax": 3.0, "dt": 0.004, "W0": 0.5, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 4, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 2000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:1", "seed": 12345, "tag": "_phi0.40", "out": "overnight/qsb_line_h0.0005_Tr10_phi0.40"}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  origin_p Tr=10 _phi0.40      | 0.0005  | 0.366 / 0.390 | 0.200 / 0.188 | 0.299 / 0.305 | 0.010 | 1.000 4.86e-05 | 12288
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+[08:37:31] done

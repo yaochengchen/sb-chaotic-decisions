@@ -1,0 +1,38 @@
+{
+  "id": "c_97868ecded6da399_006",
+  "kind": "classical",
+  "tier": 0,
+  "config": {
+    "hbar": 0.0025,
+    "Tr": 300.0,
+    "hold": 100.0,
+    "dt_cl": 0.001,
+    "gamma": 0.5,
+    "kappa": 1.0,
+    "mu0": -1.0,
+    "mu1": 0.5,
+    "W0": 0.5,
+    "hole_frac": 0.3,
+    "Lbox": 3.0,
+    "Wedge": 0.5,
+    "edge_frac": 0.85,
+    "eta": 0.0,
+    "angular_a": 0.25,
+    "readout": "holes",
+    "radii": [
+      0.15,
+      0.25,
+      0.4,
+      0.6
+    ],
+    "rec_dt": 0.04
+  },
+  "twa_group": "97868ecded6da399",
+  "shard": 6,
+  "n": 4096,
+  "seed": 20861049,
+  "quantum_ids": [
+    "q_18b150f4576b9826"
+  ],
+  "cost": 1.0
+}

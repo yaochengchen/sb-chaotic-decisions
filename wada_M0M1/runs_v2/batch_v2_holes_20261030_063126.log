@@ -1,0 +1,2 @@
+
+### /home/cyc/miniconda3_aarch64/envs/matching-cd/bin/python /home/cyc/software/garbage_papers/geodesic/wada_M0M1/wada_sb.py --model m1 --K 3 --kappa 1 --mu 0.5 --dE 0.3 --family qplane --res 600 --hole-frac 0.1 --T 1000 --tag v2_m1_dE0.3_hf0.1_r600 --backend torch --device cuda:0 --out runs_v2

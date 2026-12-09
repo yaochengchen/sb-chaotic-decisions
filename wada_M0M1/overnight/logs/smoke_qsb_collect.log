@@ -1,0 +1,22 @@
+# 2026-10-30 14:07:11  /home/cyc/miniconda3_aarch64/envs/matching-cd/bin/python -u qsb_collect.py /home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/smoke/qsb_* --out /home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/smoke/qsb_all
+read /home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/smoke/qsb_line
+read /home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/smoke/qsb_static
+read /home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/smoke/qsb_vac
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"collect_from": ["/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/smoke/qsb_line", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/smoke/qsb_static", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/smoke/qsb_vac"], "static": false}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  origin_p Tr=10               | 0.02    | 1.000 / 1.000 | 1.000 / 1.000 | 1.008 / 1.043 | 0.105 | 1.000 4.06e-05 | 320.0
+  qline static Tr=10 dE=3.0    | 0.02    | 0.667 / 0.333 | 0.000 / 0.000 | 0.411 / 0.187 | 0.207 | 0.998 2.25e-03 | 512.0
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+VACUUM  hbar T_ramp hx | P_q | P_TWA | p_lowest q / TWA | mu_dec q / TWA | resolved left | N
+  0.02    10     0       | 0.3333;0.3333;0.3333 | 0.3500;0.3350;0.3150 | 0.333 / 0.350 | +0.494 / +0.371 | 1.000 8.67e-05 | 320.0
+  0.02    10     -0.01   | 0.2528;0.4942;0.2528 | 0.2900;0.4500;0.2600 | 0.494 / 0.450 | +0.489 / +0.391 | 1.000 9.80e-05 | 320.0
+checks: hx = 0 -> P_k = 1/K (quantum exactly by symmetry up to grid; TWA within sampling);
+        resolved_q + left_norm close to 1 (otherwise probability reached the edge absorber).
+classical mu_exit reference (jacobi_n1e4, momentum square L=0.3, not the vacuum): Tr10: +0.345, Tr30: -0.159, Tr100: -0.306, Tr300: -0.388

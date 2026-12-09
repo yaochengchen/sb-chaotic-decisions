@@ -1,0 +1,1226 @@
+Chaotic decisions in simulated bifurcation
+
+Chaotic decisions in a multistate simulated-bifurcation unit: exponential
+sensitivity from geodesic deviation, Wada basins and quantum wave packets
+         Yaocheng Chena)
+         Instituto de Astronomia, Geofı́sica e Ciências Atmosféricas, Universidade de São Paulo, São Paulo, SP,
+         Brazil
+         (Dated: 31 October 2026)
+         Simulated bifurcation (SB) solves combinatorial problems by pumping nonlinear oscillators through a bifur-
+         cation; its decisions are said to rest on adiabatic and chaotic evolution. We make this quantitative for the
+         elementary multistate SB unit, a particle in the plane with potential U = γ Re z K + κ|z|P /P − µ(t)|z|2 /2.
+         For K = 3 the rising pump turns the decision into a Hénon–Heiles escape whose scaled energy is swept
+         through threshold. The exit basins are Wada (Wv = 0.96–0.99 for ramp times Tr ≥ 50), and the perturbation
+         that changes the outcome shrinks exponentially, ln ε∗ = −4.66 − 0.0354 Tr , over eleven e-folds. Through the
+         Eisenhart–Duval lift the trajectories are null geodesics of a pp-wave whose tidal tensor splits into Ricci (pump)
+         and Weyl (coupling) parts. The Jacobi field predicts ε∗ to about a factor of two with one fitted length, and
+         stretching rates of frozen landscapes integrated up to the decision point give its growth rate without fitted
+         parameters and explain why the growth slows when the decision point moves with the ramp. Deciding before
+         the pump crosses zero requires a first-order (Landau) transition, K < P . Under a bias, slow pumping makes
+         the choice statistical but favourable to the deepest well. Split-operator simulations of the unit quantised on
+                                          −4
+         the same spacetimep (ℏ = 5×10 –0.02) show that the mean outcome entropy of minimum-uncertainty packets
+         depends only on ℏ/2/ε∗ ; that the wave reproduces the truncated-Wigner ensemble up to O(ℏ) corrections,
+         all towards√a later and more ordered decision; that the vacuum decides later than its Wigner ensemble by
+         δµ = 0.61 ℏ, with sign and size accounted for by the transverse zero-point energy at the saddle (the sign
+         reverses in a one-dimensional control); and that, at fixed packet width, the fraction of undecided packets that
+         split into all K exits follows the classical Wada measure for Tr ≥ 20.
+
+
+Lead paragraph. A machine that solves an op-                     rises, and the final signs of the positions encode the so-
+timisation problem by letting oscillators fall into              lution. The original paper attributes the performance to
+one of several wells has to “decide” which well.                 “adiabatic and chaotic (ergodic) evolution”1 , but it is not
+In the simulated-bifurcation algorithm the deci-                 known which part of the dynamics is adiabatic, which is
+sion is driven by a slowly rising pump. We show                  chaotic, when the decision is taken and how sensitive it is.
+that this decision is a chaotic scattering event in              Multistate generalisations, in which each variable chooses
+a curved, time-dependent spacetime: the pump                     among K ≥ 3 states (Potts and clock variables6,7 ), make
+curves it isotropically (Ricci curvature), the cou-              the question sharper, because a choice among three or
+pling between states shears it (Weyl curvature),                 more exits can have Wada basin boundaries8–10 , where
+and slower pumping makes the outcome expo-                       every boundary point touches all basins.
+nentially more sensitive to the initial condition,                  The elementary multistate unit is a particle in the
+with a rate that the curvature predicts. The same                plane,
+spacetime also carries the quantum version of the
+                                                                                             κ P µ(t) 2
+unit, which turns the classical sensitivity into a                   U (z, t) = γ Re z K +     |z| −   |z| − h · x,        (1)
+statement about when the outcome is set by vac-                                              P       2
+uum fluctuations.                                                with Hamiltonian H = 12 |p|2 + U , z = x + iy, a confining
+                                                                 term κ|z|P , a pump µ(t) that rises from negative to pos-
+                                                                 itive values, and an optional bias h. For µ = κ = h = 0
+                                                                 this is exactly the potential whose geodesic interpretation
+I.   INTRODUCTION                                                was studied by Rossetto and coworkers: by the Eisenhart
+                                                                 lift11–14 a particle in a harmonic polynomial potential
+   Simulated bifurcation (SB)1,2 is a classical, quantum-        moves along null geodesics of a vacuum pp-wave, and
+inspired heuristic for Ising and related problems. It            the escape basins are Wada for every degree15,16 . SB
+descends from networks of Kerr parametric oscillators            adds two ingredients to that picture: a time-dependent
+driven through a bifurcation3–5 : each spin becomes a par-       isotropic term (the pump) and readout of the decision in
+ticle in a double well whose barrier grows as a pump µ(t)        finite wells.
+                                                                    In geometric language, the pump is Ricci curvature and
+                                                                 the K-fold coupling is Weyl curvature [Sec. II, Fig. 1]. Al-
+                                                                 gebraically this is the split of Hess U into its trace and its
+                                                                 traceless part, and every potential flow is geodesic after
+a) Electronic mail: yaochengchen@usp.br
+                                                                 the lift; the geometry earns its place only through the
+Chaotic decisions in simulated bifurcation                                                                                 2
+
+Jacobi equation, which turns the curvature met along            II.   MODEL AND GEOMETRY
+the decision into a quantitative prediction of its sen-
+sitivity. Geometric descriptions of Hamiltonian chaos           A.    The multistate SB unit
+through the Jacobi (geodesic-deviation) equation are well
+developed17–20 ; chaos under parameter drift has been             We integrate Hamilton’s equations for Eq. (1) with
+characterised by Jánosi and Tél21,22 and others23 ; chaotic   K = 3, γ = 0.5, κ = 1, P = 4 unless stated otherwise,
+scattering has been studied with time-dependent Hamil-          and the linear ramp
+tonians24 and with weak dissipation, which moves the en-
+ergy of the Hénon–Heiles system down through its escape        µ(t) = µ0 +(µ1 −µ0 ) min(t/Tr , 1),      µ0 = −1, µ1 = 0.5,
+threshold25,26 ; and the selectivity of reactions with bifur-                                                             (2)
+cating paths has been analysed with phase-space trans-          followed by a hold of length Thold = 200. At µ1 the land-
+port tools27 . We use these tools; our contribution is to       scape has K wells at |z| ≈ 1.78 and depth ≈ −1.1 (for
+apply them to the decision of an SB unit and to obtain          K = 3). The readout is a set of absorbing disks (“holes”)
+quantitative laws with a geometric reading:                     of radius fh dk around the final minima, with dk the dis-
+                                                                tance from minimum k to the nearest other critical point;
+   1. With the pump frozen, the exit basins of the con-         a trajectory is assigned to the first hole it enters. We call
+      fined unit are Wada inside an energy window, and          fh the readout or commitment depth; fh = 0.3 unless
+      the readout depth is a physical control parameter:        stated. Three families of initial conditions are used: the
+      shallower readout gives more fractal but less Wada        SB start z = 0 with momenta in a square [−L, L]2 or
+      boundaries [Sec. III].                                    disk (origin), and, for frozen pumps, position slices at
+                                                                fixed energy E = Us + ∆E (Us − Umin ) with tangential
+   2. With the pump rising, the decision of the K = 3           momenta (q-plane), where Us is the lowest saddle. The
+      unit is a Hénon–Heiles escape whose scaled energy        K-fold symmetry of Eq. (1) at h = 0 implies that every
+      is swept through threshold [Sec. II E]. The basins        exit has probability 1/K; all runs pass this check.
+      stay Wada and the outcome becomes exponentially
+      sensitive in the ramp time, ln ε∗ ≃ a − λeff Tr
+      [Sec. IV].                                                B.    Eisenhart–Duval lift
+
+
+   3. The sensitivity is geodesic deviation: the quantile         On the (d + 2)-dimensional Lorentzian manifold with
+      of the Jacobi stretching predicts ε∗ with one fit-        coordinates (t, s, x),
+      ted length, a curvature integral along the trajecto-
+      ries accounts for the median stretching, and frozen                  ds2 = dx · dx + 2 dt ds − 2U (x, t) dt2 ,     (3)
+      landscapes give its growth rate once the decision
+                                                                ∂s is a null Killing vector, t is an affine parameter along
+      point is known [Sec. V].
+                                                                null geodesics, and their projection to x obeys ẍ = −∇U ;
+                                                                the null condition gives ṡ = −L, so s is minus the ac-
+   4. Decisions before the pump crosses zero require a          tion11–13 . Equation (3) is a pp-wave (a plane-fronted
+      first-order (Landau) transition, K < P [Sec. VI].         wave with parallel rays) with profile 2U . Every SB tra-
+                                                                jectory is therefore a light ray in this spacetime, and the
+   5. Under a bias, slow pumping makes the selection            decision of the unit is the scattering of light rays into K
+      statistical but favourable: the probability of the        exit channels.
+      deepest well rises and collapses on one variable
+      [Sec. VII].
+                                                                C.    Curvature: pump = Ricci, coupling = Weyl
+   6. The quantised unit lives on the same spacetime as
+      a wave. We derive the crossover to vacuum-noise             The only non-vanishing components of the Riemann
+      decisions, the semiclassical behaviour of wave pack-      tensor of Eq. (3) are Rtitj = ∂i ∂j U . Hence
+      ets on Wada basins and curvature-quantised selec-
+      tion, and test them with split-operator simulations                      Rtt = ∇2 U = P κ|z|P −2 − 2µ(t),          (4)
+      against the truncated Wigner approximation; the                        Ctitj = ∂i ∂j U − 21 δij ∇2 U.              (5)
+      sign and size of the quantum delay of the decision
+      are accounted for by the zero-point energy of the         Because Re z K is harmonic, the K-fold coupling does not
+      transverse mode at the saddle [Sec. VIII].                contribute to Rtt : the coupling is pure Weyl curvature
+                                                                (by itself it is a vacuum gravitational wave, the case of
+Section IX discusses what this means for SB, and Ap-            Refs. 15 and 16), while the pump is pure Ricci curva-
+pendix C reports that the exponential sensitivity was not       ture (a null-dust term); the confinement contributes to
+observed in small Sherrington–Kirkpatrick instances of          both, and the bias contributes to neither. Near the origin
+Ising SB.                                                       Rtt ≃ −2µ, so the null energy condition Rtt ≥ 0 holds
+Chaotic decisions in simulated bifurcation                                                                                    3
+
+before the pump crosses zero and fails after it: by the             The Hénon–Heiles escape basins are Wada above thresh-
+Raychaudhuri equation, a bundle of rays is focused on               old9,29 . During a ramp, E changes slowly while |µ|3 falls,
+average for µ < 0 and defocused for µ > 0. Any defocus-             so EHH is swept upward through the escape threshold. If
+ing before µ = 0 must come from Weyl shear.                         the motion in the central well is ergodic    on the energy
+  Writing Hess U = hR ⊮ + S with hR = 12 ∇2 U and s =
+                                                                                                           R
+                                                                    shell, the phase volume Ω(E, µ) = 2π U <E (E − U ) dA is
+∥S∥ (eigenvalues hR ± s), a deviation vector ξ between              an adiabatic invariant30 ; in the harmonic
+                                                                                                       p       limit this is the
+neighbouring rays obeys the Jacobi equation                         conservation of E/ω with ω = |µ|. Escape becomes
+                                                                    possible at the first µ with Ω(Us (µ), µ) ≤ Ω0 . In the
+                      ξ̈ = − Hess U ξ,                (6)           Hénon–Heiles limit with harmonic adiabaticity,
+                                   p
+and grows locally at rate σ = max(0, s − hR ). Our                                                      p      2/5
+perturbations are perturbations of the initial momentum,                           |µcross | ≃ 54γ 2 E0 / |µ0 |      .     (10)
+ξ(0) = 0, ξ̇(0) = ê, so we measure the phase-space tan-
+gent vector δ = (ξ, ξ̇) with the Euclidean norm in model            This picture explains three observations made below: (i)
+units (m = ω0 = 1) and define along each trajectory                 slow ramps decide before µ = 0, at the barrier crossing;
+                                       Z texit                      (ii) the origin family, which is smooth for a frozen pump
+                ∥δ(texit )∥                                         at µ1 (no central well), becomes Wada under a ramp; (iii)
+        Λ = ln              ,   Itot =         σ dt.  (7)
+                 ∥δ(0)∥                 0                           the time spent in the chaotic band just below and above
+                                                                    threshold is proportional to Tr , which gives the linear
+Once the growth is exponential, position and momentum               law of Sec. IV. The numbers support this picture. The
+components grow at the same rate, so another choice                 scaled energy of the saddle tends to the Hénon–Heiles
+of norm changes Λ by O(1), which the fitted length ℓ                threshold, EHH = 0.1707, 0.1689, 0.1678 at µ = −0.035,
+of Eq. (12) largely absorbs. We also R precord the Weyl             −0.020, −0.010 (1/6 = 0.1667). For the SB start (mo-
+share 1 − IRicci /Itot with IRicci =     max(0, −hR ) dt.           menta uniform in [−0.3, 0.3]2 ) the adiabatic crossing oc-
+For Eq. (1), sγ = γK(K − 1)|z|K−2 from the coupling                 curs at µcross = −0.53 (median; 10–90% range −0.56 to
+and hR = P2 κ|z|P −2 − µ.                                           −0.32; phase volume conserved to better than 1% along
+                                                                    the adiabatic energy), and the exit-independent decision
+                                                                    time of Sec. IV lies at µ ≈ −0.45 for every ramp, shortly
+D.   Order of the transition                                        after the crossing. Equation (10) overestimates |µcross |
+                                                                    at these energies (0.68) because the quartic term raises
+  On the ray cos Kθ = −1 the potential is U (r) =                   the barrier at finite |µ|; it becomes exact as E0 → 0
+−µr2 /2 − γrK + κrP /P , a Landau free energy. If K < P             (Sec. VIII). The stretching rate of the frozen dynamics
+the anisotropic term dominates at small r and outer wells           at the adiabatic energy is ≈ 0.01 while the central well
+appear at negative µ, separated from the central well by            is regular and rises to 0.2–0.3 when E(µ) approaches the
+barriers: the transition is first order. For K = 3, P = 4           saddle energy: this is the chaotic band (Sec. V).
+the outer wells appear at µ = −9γ 2 /4κ = −0.5625 and
+the barrier vanishes at µ = 0. If K > P , or K = P with
+γ < κ/P , the wells appear continuously at µ = 0: the               III.   FROZEN PUMP: STATIC GEODESIC SCATTERING
+transition is second order. The Ising case K = 2 is a
+pitchfork with two exits, which cannot be Wada.                     A.     Diagnostics
+
+
+E. The K = 3 unit is a Hénon–Heiles system with a                     Basins are computed on grids of 6002 –20002 initial con-
+moving energy                                                       ditions. The Wada measure W is obtained with the grid
+                                                                    method of Daza et al.31 , refining boundary boxes up to
+                                                    p
+  For µ < 0 and small |z|, rescaling z = aρ, t = τ / |µ|            q = 11 levels; because a refined point can be wrong when
+with a = |µ|/3γ gives                                               it lies within integration error of a boundary, we also
+                                                                    report Wv , which counts only grid colours and refined
+     U    ρ2   ρ3          κ|µ| 4                    |µ|3           colours confirmed by a run at ∆t/2 (a lower bound). Re-
+        =    +    cos 3θ +       ρ ,          ϵµ =        ,   (8)   fined points are additionally checked with an adaptive
+     ϵµ   2    3           36γ 2                     9γ 2
+                                                                    DOP853 integrator. A complementary, resolution-based
+i.e. the Hénon–Heiles potential28 (rotated) plus a quartic         test (merging test) records the distance in pixels over
+correction that vanishes as µ → 0− . The scaled energy is           which all K colours appear around a boundary point;
+                                                                    for Wada boundaries its 99th percentile (p99 ) does not
+                                9γ 2 E(t)                           grow with resolution. The uncertainty exponent α32 is
+                    EHH (t) =             ,                   (9)   measured from boundary-box counting (αb ) and from the
+                                 |µ(t)|3
+                                                                    fraction f (ε) ∝ εαε of initial conditions whose outcome
+and escape becomes possible at EHH = 1/6 (barrier                   changes under a perturbation of size ε; ε∗ (f ) denotes the
+∆U ≃ |µ|3 /54γ 2 , raised by the quartic term at finite |µ|).       perturbation for which this fraction equals f .
+Chaotic decisions in simulated bifurcation                                                                                                                     4
+
+
+  (a)         U(x; y) at ¹ = ¡0:45       (b)              radial cut: Landau (K < P)              (c)                  tidal tensor: s > hR shaded
+      1.5                                                                                                       3
+                                                                                                                           Ricci hR , ¹ = ¡1
+                                             0.25
+      1.0                                                                                                                  Ricci hR , ¹ = ¡0:45
+                                             0.00                                                               2
+                                                                                                                           Ricci hR , ¹ = 0:5
+      0.5
+
+
+
+
+                                                                                                    curvature
+                                                                                                                           Weyl s (any ¹)
+                                            −0.25
+      0.0
+
+
+
+
+                                        U
+                                            −0.50
+ y
+
+
+
+
+                                                                                                                1
+     −0.5                                   −0.75           ¹ = ¡1             ¹ = ¡0:2
+     −1.0                                   −1.00
+                                                            ¹ = ¡0:5625        ¹=0
+                                                                                                                0
+                                                            ¹ = ¡0:45          ¹ = 0:5
+     −1.5                                   −1.25                                                                                   saddle
+
+             −1        0        1                   0.0      0.5      1.0         1.5     2.0                   0.00       0.25    0.50         0.75   1.00
+                       x                                     r (along cos 3µ = ¡1)                                          r (along cos 3µ = ¡1)
+
+
+FIG. 1. The multistate SB unit (K = 3, γ = 0.5, κ = 1, P = 4). (a) Potential in the decision window, µ = −0.45:
+central well, three saddles (×) and three outer wells (◦). (b) Cut along an escape ray, cos 3θ = −1: outer wells appear at
+µ = −9γ 2 /4κ = −0.5625 and are separated from the central well by barriers until µ = 0 (first-order transition, K < P ). (c)
+Tidal tensor along the same cut: the isotropic (Ricci) part hR = 12 ∇2 U is shifted by the pump, the norm s of the traceless
+(Weyl) part does not depend on it; neighbouring rays separate where s > hR (shaded, µ = −0.45), which includes the saddle
+region before the pump crosses zero.
+
+
+
+TABLE I. Frozen pump. W : Wada measure (grid method);                     TABLE II. Readout depth at ∆E = 0.3 on a common region
+Wv : verified lower bound; agreement of refined points with               (mask 0.45 dk ).
+∆t/2 and DOP853; p99 of the merging test. M1: K = 3,
+µ = 0.5, fh = 0.3, q-plane slices at 6002 .                               fh               Wv                        αb                αε               ε∗ (0.1)
+                                                                          0.10            0.758                     0.63              0.47               0.011
+run                   W      Wv      ∆t/2 DOP853 p99 (px)
+                                                                          0.15             0.81                     0.71              0.49               0.032
+M0 K = 3 (10002 )   0.996   0.995    0.998 1.00     4.0
+                                                                          0.20            0.896                     0.98              0.70               0.069
+M0 K = 5 (10002 )   0.996    0.95    0.977 0.97     6.4
+                                                                          0.30              1.0                     0.98              0.78               0.070
+M1 ∆E = 0.01        0.921   0.913    0.988 0.99    18.8
+                                                                          0.45              1.0                     0.98              0.78               0.070
+M1 ∆E = 0.3         0.999   0.995    0.992 0.99     3.1
+M1 ∆E = 1           0.929   0.927    0.995 0.99    13.8
+M1 ∆E = 3            0.59   0.578    0.959 0.97    76.5
+
+
+
+                                                                          C.     Readout depth
+
+B.   Reproduction and energy window
+                                                                             Shrinking the holes changes the basins even on an iden-
+                                                                          tical region of initial conditions (a common mask of ra-
+   Table I and Fig. 2 summarise the frozen-pump runs.                     dius 0.45 dk removed for all runs, Table II). Smaller holes
+The unconfined case (M0, κ = µ = 0) reproduces the                        give more fractal boundaries (αb = 0.63 at fh = 0.1 vs
+Wada scattering of Refs. 15 and 16 (Wv = 0.995 for                        0.98 at 0.3; boundary-box fraction and basin entropy 2–4
+K = 3). In the confined unit (M1, µ = 0.5), the                           times larger) but a smaller Wada measure (Wv = 0.76 vs
+boundaries are Wada only inside an energy window,                         1.0): the extra fractal boundary is mostly two-coloured.
+∆E ≈ 0.02–0.5 of the barrier: at ∆E = 0.3, p99 = 3.1,                     Runs with fh = 0.3 and 0.45 give identical labels (only
+3.0, 3.1 px at 6002 , 8002 , 16002 (Wada), while at ∆E = 3                the exit times differ): a trajectory that reaches 0.45 dk of
+it grows as 77, 100, 190 px (not Wada). Above the win-                    a well always reaches 0.3 dk of the same well before any
+dow the central |z|4 term dominates, the coupling is a                    other hole, while fh = 0.2 changes labels, so in this opera-
+weak perturbation and the boundaries become partly reg-                   tional sense the commitment radius lies between 0.2 and
+ular two-colour boundaries; below it, trajectories hardly                 0.3 dk . With very small holes a sticky, non-hyperbolic
+reach the Weyl-dominated saddle region and the basins                     component appears (survival closer to a power law than
+are three smooth lobes. Fractality and the Wada prop-                     to an exponential), as in the small-exit limit of open
+erty are anticorrelated across the window (αb ≈ 1 inside,                 Hamiltonian systems33 . In SB terms, the readout depth
+0.82 above).                                                              decides how late a decision counts as taken.
+Chaotic decisions in simulated bifurcation                                                                                   5
+
+                                                                 the same time the boundaries become more fractal: αε
+TABLE III. Rising pump, origin family, K = 3. ε∗ (f ): per-
+                                                                 falls from 0.96 to 0.31.
+turbation of the initial momentum that changes the outcome
+of a fraction f of initial conditions. Last column: agreement
+with ∆t/2. The Tr = 300 row uses ∆t = 10−3 .
+                                                                 C.   When and where the decision is taken
+Tr         Wv       ln ε∗ (0.1)   ln ε∗ (0.01)    αε     ∆t/2
+10         0.28       −3.98          −6.45       0.96    1.00       With slow ramps the trajectory leaves the central re-
+30        0.686       −5.03          −7.95       0.81    1.00    gion at µ ≈ −0.4, before the pump crosses zero (median
+50        0.961       −6.19          −9.61       0.69    1.00    exit times 0.90, 0.56, 0.46, 0.41 Tr for Tr = 10, 30, 100,
+100       0.987       −8.29         −12.62       0.57    0.997   300); at that point the outer wells exist, the origin is still
+150       0.986      −10.09         −15.12       0.47    0.989   a minimum, and the barriers are only ∼ 0.003–0.012.
+200       0.988      −11.92         −17.68       0.41    0.962   Opening the readout holes only after the ramp gives the
+300       0.993      −15.03          −22.8       0.31     0.94   same labels at Tr = 100. A nonabsorbing audit, however,
+                                                                 distinguishes first readout from permanent capture: for
+                                                                 2000 initial momenta shared across Tr = 10, 30, 50, 100,
+                                                                 150, 200, 300, followed for Thold = 2000, all sampled tra-
+D.     The SB start with a frozen pump is regular                jectories at Tr ≥ 50 have E(Tr ) < Us,final = −0.00708753
+                                                                 and keep their angular sector throughout the hold. At
+   Starting at the origin with the pump already at µ1 (ori-      ∆t = 0.002 their smallest margin below the saddle is
+gin at a maximum) gives three smooth sectors for small           0.1266, against a largest sampled hold-energy error be-
+momenta (|p| ≲ 0.2): the outcome is fixed by the direc-          low 4.9 × 10−6 . In this symmetric final landscape the
+tion of the initial momentum. Wada-compatible bound-             minimum potential on each sector boundary is Us,final , so
+aries appear only for 0.2 ≲ |p| ≲ 2.4. The chaotic deci-         energy conservation prevents subsequent interwell trans-
+sion of SB is therefore not a property of the final land-        fer for a state satisfying this inequality. This is a suffi-
+scape; it is created by the ramp (Sec. II E).                    cient condition for an individual state, not a proof for all
+                                                                 initial conditions. Fast ramps do not capture every sam-
+                                                                 ple: 188/2000 and 2/2000 at Tr = 10 and 30 respectively
+IV. RISING PUMP: EXPONENTIAL DECISION                            have E(Tr ) ≥ Us,final , and some switch sectors during
+SENSITIVITY                                                      the hold. Even at slow ramps a few trajectories change
+                                                                 wells after the first hole entry but before the ramp ends;
+A.     The ramped basins are Wada                                counterexamples at Tr = 200 and 300 are confirmed by
+                                                                 adaptive DOP853 integration. First entry is therefore the
+   For the origin family (L = 0.3, 6002 ) the basins become      operational absorbing readout used for the basin and sen-
+Wada as the ramp slows (Table III, Fig. 3): Wv = 0.28 at         sitivity laws, rather than an unconditional certificate of
+Tr = 10, 0.69 at 30, and 0.96–0.99 for Tr ≥ 50, with p99 =       capture. This readout is an escape over shrinking barri-
+1.4–2 px. At Tr = 300 the label of an individual pixel still     ers (a Hénon–Heiles escape, Sec. II E), not the bifurcation
+changes for about 6% of the trajectories between ∆t =            at µ = 0 itself.
+2 × 10−3 and 10−3 , because ε∗ ∼ 3 × 10−7 approaches the            Because µexit marks the entry into a hole, we also
+integration error; the statistics converge (Wv = 0.972,          record two geometrically defined pre-readout times along
+0.985, 0.993 for ∆t = 4, 2, 1 × 10−3 ; ε∗ changes by less        each trajectory (n = 104 ): the last change of the angular
+than 5%).                                                        sector (the direction of the nearest final well) and the last
+                                                                 exit from the central cell |z| < rs (µ) bounded by the sad-
+                                                                 dles of the frozen landscape. For K = 3 the last sector
+B.     Exponential law                                           change occurs at µ = −0.44, −0.44, −0.42, −0.45, −0.46
+                                                                 for Tr = 10, 30, 100, 300, 1000 (medians), almost inde-
+     For Tr ≥ 50,                                                pendent of the ramp, and the sector at readout always
+                                                                 equals the absorbing label. These event histories stop at
+      ln ε∗ (0.1) = −4.66 − 0.0354 Tr    (R2 = 0.997),    (11)   first entry; they do not test later recrossings in the non-
+                                                                 absorbing dynamics. At Tr = 10 the decision precedes
+and ln ε∗ (0.01) has slope −0.052 (R2 = 0.999); an in-           the hole entry (µ = +0.35) by most of the ramp. The
+dependent ensemble of 104 trajectories gives the same            sensitivity is acquired before the decision: for Tr ≥ 100
+values (−3.90, −4.97, −8.25, −15.06 at Tr = 10, 30, 100,         the 90th percentile of Λ at the last sector change grows
+300). Slower pumping thus makes the decision exponen-            with slope 0.0359, the same as at the exit (0.0358) and as
+tially more sensitive, against the intuition that an adi-        − ln ε∗ (0.034), whereas at Tr = 10 most of the stretching
+abatic protocol is deterministic. For comparison, adia-          (Λ90 = 5.1 at the exit against 1.4 at the decision) is accu-
+batic separatrix crossing in one degree of freedom gives         mulated afterwards inside a well and does not affect the
+only power-law (logarithmic-phase) sensitivity34 ; the ex-       outcome. Λ90 at the exit is linear in Tr over a decade (8.8,
+ponential law requires the chaotic band of Sec. II E. At         16.0, 41.1 at Tr = 100, 300, 1000), so Eq. (11) extends to
+Chaotic decisions in simulated bifurcation                                                                                                          6
+
+
+                                                                                                   (d)
+  (a)       M0 (∙ = ¹ = 0)      (b)        M1, ¢E = 0:3         (c)            M1, ¢E = 3
+                                                                                                        1.0
+        1                             2                               2
+                                                                                                                             p99 (px) vs grid
+                                                                                                        0.8
+
+
+
+
+                                                                                                   Wv
+        0                             0                               0
+ py
+
+
+
+                                                                                                                      10 2
+
+
+
+
+                               y
+
+
+
+
+                                                            y
+                                                                                                                                 ¢E = 3
+                                                                                                                      10 1      ¢E = 0:3
+      −1                           −2                            −2                                     0.6                  600        1600
+
+
+            −1     0      1               −2     0      2                  −2        0       2
+                                                                                                              10 −2           10 −1        10 0
+                   px                           x                                    x
+                                                                                                           ¢E (units of the barrier)
+
+FIG. 2. Frozen pump (colours: the three exits; grey: masked or unresolved). (a) M0 (K = 3, κ = µ = 0), reproduction of the
+Wada scattering of Ref. 16. (b), (c) M1 q-plane slices at ∆E = 0.3 (Wada) and ∆E = 3 (partly regular two-colour boundaries).
+(d) Verified Wada measure across the energy window; inset: 99th percentile of the merging distance against grid resolution,
+flat for Wada boundaries.
+
+
+ln ε∗ (0.1) ≈ −40 at Tr = 1000.                                   recalibration the maximum absolute error in ln ε∗ (0.1)
+                                                                  is 0.84 (factor 2.31) for γ = 0.35, 0.7, and 0.40 (factor
+                                                                  1.49) for K = 4, P = 6, Tr = 100, 300, 1000. Inde-
+V. GEODESIC DEVIATION PREDICTS THE                                pendently, training the K = 3, γ = 0.5 model only on
+SENSITIVITY                                                       Tr = 10, 30, 50, 100 gives ln ℓ = 0.95; errors at the held-
+                                                                  out Tr = 150, 200, 300 are 0.54, 0.49, −0.29, respectively
+   We integrate Eq. (6) with the exact linearisation of           (maximum factor 1.72). These are numerical configura-
+the velocity-Verlet map, using the analytic Hessian, for          tion holdouts, distinct from the preceding f = 0.1-only
+n = 2000 and n = 104 trajectories per configuration               calibration. No direct outcome-flip test is attempted at
+(Table IV). Three results follow.                                 K = 3, Tr = 1000, where the predicted perturbation is
+   (i) Collapse. The probability that a perturbation of           below floating-point resolution.
+size ε flips the outcome depends only on x = Λ + ln ε                (iii) Curvature without fit parameters. The local inte-
+[Fig. 4(a)]: the spread of the median x across configu-           gral Itot of Eq. (7) agrees with the median Λ50 within 15%
+rations is 0.13–0.14 of the spread of ln ε∗ , and the flip        (Spearman correlation per trajectory 0.75–0.82). Chang-
+probability saturates at 1 − 1/K (complete randomisa-             ing γ (Weyl only) and changing Tr (the speed at which
+tion).                                                            the Ricci term sweeps) place the configurations on the
+   (ii) One-parameter prediction. Consequently                    same relation. The Weyl share rises from 0.89 (Tr = 10,
+                                                                  exit at µ = +0.34) to 1.00 (Tr = 300, exit at µ = −0.39);
+                  ln ε∗ (f ) ≃ ln ℓ − Λ1−f ,            (12)      the integrals run to the exit, and for Tr ≥ 100 the stretch-
+with Λ1−f the (1 − f ) quantile of Λ and a single length          ing acquired after the decision is negligible (Sec. IV C).
+ln ℓ = 0.80–0.85. Over eleven e-folds of ε∗ the largest er-       Since µ < 0 focuses on average, the instability before
+ror is 0.61 (n = 2000) and 0.70 (n = 104 ) [Fig. 4(b)], i.e.      µ = 0 is Weyl-driven by construction; the non-trivial
+a factor of two in ε∗ . Because ℓ is fitted to all configura-     facts are that the decision occurs there and that Itot pre-
+tions, we also test it out of sample at f = 0.1: calibrated       dicts Λ quantitatively.
+on the four γ = 0.5 ramps alone (ln ℓ = 0.97), Eq. (12)              Origin of the linear law. Writing dt = Tr dµ/∆µ dur-
+predicts ln ε∗ for γ = 0.35 and 0.7 with errors 0.33–0.83         ing the ramp,
+(a factor up to 2.3), and for K = 4, P = 6 at Tr = 300                         Z                 Z µdec
+and 1000 within 0.33. The errors for the other couplings                                    Tr
+                                                                          Λ≃       σ dt =                 σ̄(µ) dµ,                ∆µ = µ1 − µ0 ,
+have a systematic sign (ln ε∗ + Λ90 = 0.29, 0.97, 1.40 on                                   ∆µ    µ0
+average for γ = 0.35, 0.5, 0.7): ℓ is not universal but de-                                                              (13)
+pends weakly on the coupling. The relevant quantile for           where σ̄(µ) is the instability rate averaged over the (adi-
+f = 0.1 is Λ90 , whose slope (16.18 − 8.85)/200 = 0.037           abatically evolving) trajectory at pump value µ. As long
+matches the slope 0.035 of Eq. (11).                              as µdec converges with Tr (Sec. II E), Λ and hence ln ε∗
+   We additionally repeat the full f (ε)-curve calibra-           are linear in Tr , and the slope is a pump-integral of the
+tion with configuration holdouts (n = 2000 per config-            instability rate: frozen landscapes give λeff once the de-
+uration), saving the per-trajectory tangent growth and            cision point µdec is known.
+paired outcomes for refitting. Training only on K = 3,               We evaluate Eq. (13) with frozen landscapes only.
+γ = 0.5, Tr = 10, 30, 100, 300 gives ln ℓ = 1.05. Without         Each decile of the initial energy is carried to E(µ) by the
+Chaotic decisions in simulated bifurcation                                                                                                                                             7
+
+
+      (a)          Tr = 10         (b)       Tr = 100         (c)       Tr = 300                                     (d)                 ln " ¤
+                                                                                                                                                                    K = 3, f = 0:1
+       0.2
+                                                                                                                                                                    K = 3, f = 0:01
+                                                                                                                     −10                                            K = 3, n = 10 4
+ py
+
+
+       0.0
+                                                                                                                                                                    K = 4, P = 6
+                                                                                                                                                                    K = 4, P = 4
+      −0.2                                                                                                           −20
+
+
+
+             −
+             0.2    0.0      0.2         −
+                                         0.2   0.0      0.2         −
+                                                                    0.2       0.0               0.2                        10
+                                                                                                                                1
+                                                                                                                                         10
+                                                                                                                                              2
+                                                                                                                                                      10
+                                                                                                                                                           3
+
+
+
+                     px                        px                               px                                                        Tr
+
+FIG. 3. Rising pump. (a)–(c) Basins of the SB start in the plane of initial momenta (z = 0, L = 0.3) for Tr = 10, 100, 300. (d)
+Outcome-changing perturbation ε∗ (f ) against ramp time: K = 3 for f = 0.1 (filled) and f = 0.01 (open) with the fit Eq. (11),
+the independent n = 104 ensemble (+), and the two K = 4 cases of Sec. VI (f = 0.1).
+
+
+adiabatic law dE/dµ = −⟨|z|2 ⟩/2 (microcanonical aver-                  (a)
+age over the central cell; equivalent to conservation of                                 0.8
+the phase volume, which holds to < 1%), the stretching
+rate λ(µ) of the frozen dynamics is measured on a micro-
+                                                                                         0.6
+
+
+
+                                                                          flip probability
+canonical ensemble at E(µ) (a finite-time rate obtained
+by integrating the tangent dynamics, not a curvature for-
+mula), and the integral is taken up to the decision point                                0.4
+measured in the slow ramps (µ = −0.457, the last exit                                                                                                               K=3
+                                                                                                                                                                    K = 4, P = 6
+from the central cell). λ(µ) stays near 0.01 while the                                   0.2
+well is regular, rises to 0.2–0.3 as E(µ) approaches the                                                                                                            K = 4, P = 4
+saddle (the chaotic Hénon–Heiles band) and falls after                                                                                                             1 ¡ 1=K
+                                                                                         0.0
+the crossing; higher initial energies enter the band ear-
+lier. Without fitted parameters, but with this measured                                         −6                    −4            −2            0        2            4          6
+upper limit, the predicted slopes of the ten deciles span                                                                                x = ¤ + ln "
+0.002–0.048; their median, 0.019, and 90th percentile,                                                  (b)
+0.043, compare with the measured slopes of Λ50 (0.017)                                                    −2.5                      K=3
+and Λ90 (0.036). Given the decision point, the linear
+                                                                                                             −5.0                   K = 4, P = 6
+                                                                                             measured ln " ¤ (0:1)
+
+
+
+
+law and its rate are therefore properties of the frozen
+                                                                                                                                    K = 4, P = 4
+landscape swept adiabatically. Taking instead, for each                                                      −7.5
+decile, the crossing point predicted by the adiabatic in-
+variant (no trajectory information) as the upper limit                                                      −10.0
+gives a median of 0.013 and a 90th percentile of 0.026,                                                     −12.5
+25–30% below the measurements: an a-priori estimate
+within 30%, not a parameter-free prediction of the whole                                                    −15.0
+process. (Matching deciles of energy to quantiles of Λ as-                                                                                            band: §0:7
+                                                                                                            −17.5
+sumes that Λ grows with the initial energy, which is true                                                                   −15              −10               −5
+on average but not trajectory by trajectory.) The same
+strategy, to describe the drifting system by the frozen
+                                                                                                                                predicted ln ` ¡ ¤90
+one at its current energy, describes the survival probabil-
+ity of weakly dissipative Hénon–Heiles scattering26 ; here         FIG. 4. Geodesic deviation predicts the sensitivity (n = 104
+it gives the sensitivity of the decision.                           per configuration). (a) Probability that a perturbation of size
+                                                                    ε flips the outcome, against x = Λ + ln ε, for all configura-
+                                                                    tions of Tables IV and V; it saturates at 1 − 1/K (dotted).
+                                                                    (b) Measured ln ε∗ (0.1) against the one-parameter prediction
+VI.   FIRST- VERSUS SECOND-ORDER DECISIONS
+                                                                    Eq. (12); open triangles: K = 4, P = 6 at Tr = 1000 (∆t and
+                                                                    ∆t/2); band: ±0.7.
+   Section II predicts that a decision before µ = 0 needs
+barriers at negative µ, i.e. K < P . We test this with
+K = 4, for which P = 6 (γ = 0.375, outer wells from
+µ = −0.5625) is first order and P = 4 (γ = 0.15 < κ/4)              +0.25), while the first-order K = 4 case decides at µ < 0
+is second order (Table V). The prediction holds: in the             for slow ramps, like K = 3; larger γ moves the decision
+second-order case all ramps decide at µ > 0 (µexit →                earlier. Exponential sensitivity, however, appears in all
+Chaotic decisions in simulated bifurcation                                                                                       8
+
+
+TABLE IV. Jacobi fields, n = 104 , K = 3. Λ50 , Λ90 : quantiles of the stretching; Itot : median parameter-free curvature integral;
+µexit : median pump value at exit; prediction from Eq. (12) with one fitted ℓ.
+
+ γ             Tr           µexit          Λ50            Λ90           Itot         Weyl share            ln ε∗            pred.
+0.5            10          +0.345          3.19           5.12          3.49           0.894              −3.90            −4.32
+0.5            30          −0.159          3.20           5.91          3.62           0.976              −4.97            −5.10
+0.5           100          −0.306          4.95           8.85          4.99           0.997              −8.25            −8.05
+0.5           300          −0.388          8.91          16.18          8.52           0.999              −15.06           −15.38
+0.35           30          +0.074          2.58           5.03          3.01           0.956              −4.59            −4.22
+0.35          100          −0.099          3.68           6.99          3.56           0.992              −6.85            −6.19
+0.7            30          −0.311          4.35           7.26          5.02           0.989              −5.76            −6.46
+0.7           100          −0.538          6.00          10.27          6.86           0.998              −8.97            −9.47
+
+
+
+three cases, so it does not require a first-order transi-          VII. BIAS: STATISTICAL BUT FAVOURABLE
+tion. The slopes are −0.034 (K = 3), −0.016 (K = 4,                SELECTION
+P = 6) and −0.017 (K = 4, P = 4): they do not depend
+on the order but on K and on γ relative to the barrier.               A bias hx < 0 makes the well at θ = π the deep-
+The frozen-landscape evaluation of Eq. (13) traces the             est. One might expect slow pumping either to follow
+factor 2 to the length of the chaotic band before the de-          the lowest state adiabatically (plowest → 1) or to wash
+cision: the peak stretching rates are similar (up to 0.3           out the bias by chaos (→ 1/3). Neither happens (Ta-
+for K = 3, up to 0.27 for K = 4, P = 6), but for K = 3             ble VI; n = 4000 trajectories per point, momentum disk
+the band opens when the outer wells appear and lasts               |p| < 0.3, ∆t/2 changes plowest by ≤ 0.005). The proba-
+until µ ≈ −0.45, whereas for K = 4, P = 6 it is con-               bility of the deepest well rises with Tr even for fields three
+fined to −0.45 ≲ µ ≲ −0.19. The prediction is quanti-              orders of magnitude smaller than the well depth, while
+tative for K = 3 (Sec. V), for the pre-bifurcation part            the single-trajectory sensitivity keeps growing (median Λ
+of K = 4, P = 4 (median 0.0085 against 0.0099; the                 from 3 to 17.5). Chaos turns a deterministic choice into a
+post-bifurcation, Ricci-driven part is not included) and           statistical one, and the statistics favour the deepest well
+for K = 4, P = 6 once the integral is taken to the actual          more as the ramp slows.
+decision point, which for this case moves earlier as the              The mechanism is local to the decision window. There
+ramp slows (µ = −0.13 at Tr = 300, −0.18 at Tr = 1000;             the barriers around the central well are only ∼ 0.003–
+for K = 3 it stays at −0.45) and cuts off the end of               0.012, so the bias competes with the excess energy
+the chaotic band. The sensitivity follows the Jacobi field         Eexcess above the lowest saddle when the saddle region
+through this slowing: between Tr = 300 and 1000, ln ε∗             is crossed, not with the well depth. All points collapse
+falls with slope 0.009 against 0.010 for Λ90 and 0.011 for         on |h|/Eexcess : plowest ≈ 0.45, 0.58, 0.76, 0.92, ≈ 1 for
+the frozen integral (all three 0.016–0.017 over Tr = 100–          |h|/Eexcess ≈ 0.5, 1, 1.6, 2.5, > 4. Slow ramps lower
+300), so ln(1/ε∗ ) ≃ Λ90 − 1 holds throughout; a single            Eexcess (0.0117 → 0.0061 at hx = −0.01) and move the
+Tr -independent rate exists only when the decision point           crossing earlier (µ ≈ −0.31 → −0.45), where the sad-
+does not move (Appendix B). The exit-independent de-               dles are farther out and the splitting h rs is larger. A
+cision time confirms the classification: for Tr = 1000 the         transition-state estimate with no free parameter,
+last sector change occurs at µ = −0.46 (K = 3), −0.19
+(K = 4, P = 6) and +0.11 (K = 4, P = 4). The ge-                                               max(0, E − Us,k )
+ometric collapse and the one-parameter prediction pass                            pk ∝ wk =                      ,            (14)
+                                                                                                      νk
+in all three cases (ratio 0.10–0.14, largest error ≤ 0.70 at
+n = 104 ). The Weyl share is lowest in the second-order            with Us,k and νk the energy and transverse frequency
+case (0.67–0.87): there the origin destabilises through            of the saddle towards well k (the stable curvature eigen-
+Hess U (0) = −µ⊮, a pure Ricci effect, so the pump takes           value, νk2 = Rt⊥t⊥ ), reproduces the trend and magnitude
+part in the amplification. This is the quantitative content        with a systematic overestimate of ≈ 0.03 (range −0.04
+of the statement “Weyl curvature selects, Ricci curvature          to +0.075). Recrossing is not the reason: the first saddle
+times”. Increasing n to 104 and halving ∆t at Tr = 300             crossed leads to the final well in 97–99% of the trajecto-
+change the numbers by at most 0.14 and 0.02.                       ries for Tr ≥ 100 (90–94% at Tr = 10). Nor is a split into
+                                                                   regular and chaotic trajectories. The less chaotic half
+                                                                   of the crossed trajectories (Λ below its median) selects
+                                                                   the deepest well much more often than the chaotic half
+                                                                   (0.79 against 0.50 at hx = −0.01, Tr = 300; 0.93 against
+                                                                   0.58 at Tr = 1000), but it also crosses with less energy
+                                                                   (E = 0.008 against 0.020 at Tr = 1000), and Eq. (14)
+Chaotic decisions in simulated bifurcation                                                                                               9
+
+
+                    TABLE V. Landau test. Median µ at exit and ln ε∗ (0.1) for Tr = 10/30/100/300 (n = 104 ).
+
+case                                              µexit                                     ln ε∗                               Weyl share
+K = 3, P = 4 (1st)                    +0.35/ − 0.16/ − 0.31/ − 0.39              −3.9/ − 5.0/ − 8.3/ − 15.1                     0.89–1.00
+K = 4, P = 6 (1st)                    +0.34/ + 0.17/ − 0.05/ − 0.13              −3.1/ − 4.7/ − 6.7/ − 10.0                     0.82–0.99
+K = 4, P = 4 (2nd)                    +0.50/ + 0.36/ + 0.28/ + 0.25              −3.2/ − 4.3/ − 5.6/ − 9.0                      0.67–0.87
+
+
+
+                                                                      B.   Which quantum system
+TABLE VI. Probability of the deepest well, K = 3, µ : −1 →
+0.5. At hx = 0, plowest = 0.324–0.340.
+                                                                         Equation (15) is the Weyl quantisation of the sepa-
+hx                          Tr = 10                    Tr = 1000      rable SB Hamiltonian. For Ising SB this quantisation
+−0.002                        0.35                       0.465        shares the canonical commutator of the Kerr-parametric-
+−0.005                        0.39                        0.61        oscillator (KPO) quadratures from which SB was de-
+−0.01                         0.45                        0.77        rived1,3 ; the separable form replaces the Kerr term and
+−0.02                         0.62                        0.93        is an approximation. The multistate unit has two de-
+−0.05                         0.87                        1.00        grees of freedom (x, y and their momenta). It is not
+                                                                      the classical limit of a single K-photon-driven KPO35 ,
+                                                                      whose K-fold quasi-potential lives in a one-degree-of-
+                                                                      freedom phase space and is integrable. Physical reali-
+evaluated with each trajectory’s own crossing energy re-              sations of Eq. (15) are a particle in a two-dimensional,
+produces the difference (0.85 against 0.57; 0.95 against              K-fold anisotropic trap with a time-dependent quadratic
+0.67). Over the nine combinations of hx = −0.005,                     term, or two coupled bosonic     modes. In the units of
+−0.01, −0.02 and Tr = 100, 300, 1000 the predicted gap
+                                                                                                 p
+                                                                      Eq. (1) (m = 1, ω0 = |µ0 | = 1, length unit set by
+between the two halves lies within 0.07 of the measured               κ = 1, so that the wells sit at |z| ≈ 1.78) the dimen-
+gap (0.09–0.35), and the estimate exceeds the measure-                sionless Planck constant is ℏeff = ℏ/(mω0 ℓ2 ) with ℓ the
+ment by 0–0.08 in both halves (mean 0.04 and 0.05). The               physical length of one model unit. For 87 Rb atoms in
+low-Λ trajectories are the slow, low-energy crossings for             a painted or DMD-projected optical potential36,37 , with
+which the bias outweighs the excess energy: Λ and the                 ω0 = 2π × (50–200) Hz and ℓ = 10–30 µm, ℏeff = 10−3 –
+selection are correlated through the crossing energy, and             2 × 10−2 , the range simulated below, with a model time
+the residual overestimate is common to both halves, a                 unit of 1–3 ms and ramps of 0.1–1 s; the pump is the
+property of the flux estimate rather than of chaotic mix-             harmonic part of the potential turned from confining to
+ing. Both parts of the decision, its sensitivity and its              anti-confining, and the readout is the imaged popula-
+probabilities, are therefore set by the curvature and the             tion of the K wells. Cold-atom scattering off painted
+energy in the decision window.                                        potentials has been proposed precisely as a test of fractal
+                                                                      basins at finite wave-packet resolution38,39 . A trapped
+                                                                      ion in a shaped two-dimensional potential (m = 40 u,
+VIII.     QUANTUM WAVES ON THE SAME SPACETIME                         ω0 = 2π × 1 MHz, ℓ = 0.1–1 µm) gives ℏeff = 2 × 10−4 –
+                                                                      2 × 10−2 . Two coupled Kerr parametric oscillators40–43
+A.      Schrödinger equation as null reduction                       realise two degrees of freedom with ℏeff ≃ 1/n̄, the in-
+                                                                      verse photon number of the bifurcated state, which is
+    The Bargmann structure behind Eq. (3) quantises in                of order 0.1–1 in present superconducting devices44 : the
+the                                 12–14                             deep vacuum-noise regime of Sec. VIII H, with a Hamil-
+p same geometric way as it lifts ts. The metric      has
+    |g| = 1 and inverse components g = 1, g ss = 2U ,                 tonian that only approximates Eq. (1).
+g ij = δ ij , so the massless wave equation reads ∇2 Φ +
+2∂t ∂s Φ + 2U ∂s2 Φ = 0. With Φ = eis/ℏ ψ(x, t),
+
+                               ℏ2 2                                   C. Jacobi fields are semiclassical out-of-time-order
+                 iℏ ∂t ψ = −     ∇ ψ + U (x, t) ψ.          (15)      commutators
+                               2
+The eikonal limit of the wave equation, g µν ∂µ S∂ν S = 0               The deviation ∂xi (t)/∂pj (0) is the Poisson bracket
+with S = s + W , is the Hamilton–Jacobi equation                      −{xi (t), xj (0)}. Its quantum counterpart is the commu-
+∂t W + 12 |∇W |2 +U = 0, whose rays are the null geodesics.           tator, and the out-of-time-order correlator45,46
+Classical SB is the geometric-optics limit of a wave on the
+pp-wave, and ℏ is the wavelength conjugate to the null                                                          *             2 +
+coordinate s. Curvature acts on the wave through the                                   ⟨[xi (t), xj (0)]2 ⟩          ∂xi (t)
+                                                                           Cij (t) = −                      ≃                         (16)
+same tidal tensor ∂i ∂j U that acts on the rays.                                               ℏ2                    ∂pj (0)
+Chaotic decisions in simulated bifurcation                                                                             10
+
+until the Ehrenfest time. The derivative ∂x(t)/∂pj (0)         α the classical uncertaintypexponent (αε = 0.96 → 0.31
+is exactly the position part ξj (t) of the tangentP vec-       for Tr = 10 → 300), once ℏ/2 is small compared with
+tor started as in Eq. (7) with ê = êj . Thus i Cij ≃         the basin blocks; (ii)
+                                                                                   p fallK reflects the classical Wada
+⟨∥ξj ∥2 ⟩ ≤ ⟨e2Λj ⟩ within the semiclassical approximation.    measure Wv once ℏ/2 ≪ ε∗ . The truncated Wigner
+They share the exponential growth scale when the grow-         approximation (TWA)47 , classical trajectories sampled
+ing tangent has a nonvanishing position projection; a par-     from the Wigner function of the packet, satisfies both by
+ticular component need not do so. The Ricci/Weyl split         construction and is the correct classical reference at the
+organises the tidal tensor in the variational equation, but    resolution of the packet; deviations of the full quantum
+does not give an additive decomposition of OTOC growth         dynamics from TWA measure interference and tunnelling
+rates. We use Eq. (16) only to fix the Ehrenfest condition     across the fractal boundary. Three effects limit fallK as
+of the next subsection and do not evaluate the correlator.     a Wadap diagnostic and must be separated from it: at
+                                                               large ℏ/2/ε∗ a packet covers many boundary layers and
+                                                               shows all K exits whatever the boundary (covering); at
+D.   Crossover to vacuum-noise decisions                       small width the weight of the minority basin inside the
+                                                               packet falls below the fixed threshold (threshold); and for
+   The SB start of the quantum unit is the vacuum of the       fast ramps the three sector basins of the p0 -plane meet at
+µ0 well, a minimum-uncertainty packet with variance ℏ/2        p0 = 0, where any packet sees all three exits (junction).
+in each phase-space coordinate. Geometric optics fails         Smearing of Wada basins by classical noise is known48 ;
+for the decision when the stretched bundle resolves the        to our knowledge the quantum counterpart has not been
+basin structure, Λ ≃ 12 ln(ℓ2 /ℏ), the Ehrenfest condition     reported (a title search of the Wada-basin literature from
+written with the curvature
+                    p         integral of Eq. (13). Using      Ref. 8 to Ref. 49 finds no wave or quantum study); the
+Eq. (11) with ε∗ = ℏ/2, the outcome is set by vacuum           closest work treats wave-packet dynamics in the Hénon–
+fluctuations for                                               Heiles potential50,51 , the finite-resolution basin entropy
+                            1                                  of cold-atom scattering38,39 , and the resonances of open
+                                ln(2/ℏ) − 4.66
+             Tr ≳ Tc (ℏ) = 2                   .       (17)    chaotic systems52,53 .
+                                   0.0354
+Equation (17) falls below the range Tr ≥ 50 in which
+Eq. (11) was measured for ℏ ≳ 5 × 10−6 , and is nega-          F.   Curvature-quantised selection
+tive for ℏ ≳ 2 × 10−4 : for any effective ℏ in this range,
+slow ramps amplify vacuum noise into the decision, as             Quantising the transition-state estimate (14) uses both
+assumed in the quantum-annealing picture of oscillator         curvature eigenvalues at saddle k: the stable one quan-
+networks3,5 . Classical SB with randomp    initial momenta                                                          2
+                                                               tises the transverse motion and the unstable one, ωu,k  =
+of size L mimics this noise with L ↔ ℏ/2. The sim-                                                    54
+                                                               −Rt∥t∥ , controls barrier transmission :
+ulations of Sec. VIII H support this quantitatively (Ta-
+ble VII): the outcome entropy H of a packet, averaged                                                         −1
+                                                                    X          2π (E − Us,k − ℏνk (n + 12 ))
+                                                                             
+over lines of initial momenta,  is to a good approximation     pk ∝   1 + exp −                                    .
+                                                                                          ℏ ωu,k
+                      p
+a function of x =       ℏ/2/ε∗ (Tr ) alone [Fig. 6(c)]. For          n≥0
+Tr = 10, H/ ln 3 = 0.29, 0.38, 0.53, 0.65, 0.77, 0.87 at                                                            (18)
+x = 0.83, 1.2, 1.9, 2.6, 3.7, 5.3; for Tr = 30, 0.66, 0.78,    For ℏ → 0 the sum becomes max(0, E − Us,k )/ℏνk and
+0.89, 0.94, 0.95, 0.97 at x = 2.4, 3.4, 5.4, 7.7, 11, 15;      Eq. (14) is recovered. Two quantum effects compete:
+for Tr ≥ 100 (x > 102 ) it saturates at 0.97–0.99. Inter-      the zero-point term ℏνk /2 raises every effective barrier,
+polating the Tr = 10 curve to the x values of Tr = 30          and tunnelling lets the wave leave before the classical
+gives 0.62, 0.74, 0.87 against 0.66, 0.78, 0.89: the col-      threshold. Both enter through the curvature of the pp-
+lapse holds to within 0.04. The classical sensitivity scale,   wave at the saddles. The vacuum simulations (Table X)
+which the curvature predicts, therefore sets the quantum       show that the quantum probability of the deepest well is
+randomness of the decision.                                    never below the TWA value and exceeds it by up to 0.13
+                                                               (0.91 against 0.78 at ℏ = 0.01, Tr = 300, hx = −0.01);
+                                                               the excess grows with Tr , i.e. as the excess energy at
+E.   Wave packets on Wada basins                               the crossing decreases and the discreteness of the trans-
+                     p                                         verse channels matters more. A zero-parameter test eval-
+  A packet of width ℏ/2 placed on a two-colour bound-          uates Eq. (18) and its classical limit at the first sad-
+ary splits into two outcomes; on a Wada boundary it            dle crossing of every trajectory of the Wigner ensem-
+must split into all K. The natural quantum observ-             ble, with the saddle energies and both curvature eigen-
+ables for a line of coherent states |z = 0, p0 ⟩ crossing      values of the frozen landscape at that pump value; the
+the basins are the fraction of undecided packets, func         predicted excess is the crossed fraction times the mean
+(maxk Pk < 0.9), and, among them, the fraction with all        difference of the two estimates (the Wigner ensembles
+K outcomes present, fallK (Pk > 0.05 for every k). Two         used here reproduce the truncated-Wigner probabilities
+semiclassical expectations follow: (i) func ∝ ℏα/2 with        of Table X to within 0.011). Over the 16 entries of the
+Chaotic decisions in simulated bifurcation                                                                                11
+                                                                                                       √
+table the predicted excess has the sign of the measured          the Hénon–Heiles saddle, eQ = 1 − ( 3 − 1)/2 = 0.63.
+one in 14 cases (the other two are predictions of zero,          Hence
+|∆| ≤ 0.002) and the same ordering (rank correlation                                              
+                                                                                         2/5   2/5
+0.59), but it accounts for only part of its size: 30–90%           δµdec ≃ (54γ 2 ℏ)2/5 ecl − eQ     = 0.099 (54γ 2 ℏ)2/5 ,
+at ℏ = 0.01 (e.g. 0.062 against 0.127 and 0.066 against                                                                  (21)
+0.077 at Tr = 300 for hx = −0.01 and −0.005) and al-             which is 0.018, 0.026, 0.035, 0.046, 0.061 for the five ℏ
+most nothing at ℏ = 2.5 × 10−3 (≤ 0.02 against 0.02–             above, against the measured 0.020, 0.031, 0.043, 0.060,
+0.12). Discrete transverse channels at the classical cross-      0.084: the sign, the magnitude and the independence
+ing thus explain the excess only where ℏνk is comparable         of Tr are reproduced without a free parameter at the
+with the excess energy. The remainder is consistent with         level of a channel estimate. To test the exponent dis-
+the later quantum decision derived below, Eq. (20): the          crepancy, we continue the same energy-budget prescrip-
+wave crosses only once its available energy, reduced by          tion using the complete quartic   p landscape. Its sad-
+the transverse zero-point energy, clears the barrier, i.e.       dle radius is rs = 2|µ|/(3γ + 9γ 2 − 4κ|µ|), the bar-
+with little excess energy, which is the regime in which          rier is Us = γrs3 /2 − κrs4 /4, and νs2 = 9γrs . Solving
+the bias dominates the selection in the classical ramps          Us = ℏωe with e = ecl or e = 3/2 − νs /(2ω) gives
+(Sec. VII). Testing this quantitatively requires the cross-      shifts 0.0188, 0.0277, 0.0373, 0.0502, 0.0666 at the five ℏ
+ing energy of the wave itself, which the truncated Wigner        above, an effective exponent 0.423. Replacing harmonic
+ensemble does not provide.                                       energy transport by the full central phase volume, solv-
+                                                                 ing Ω(Us , µ) = (2πℏe)2 /2, gives 0.0184, 0.0271, 0.0364,
+                                                                 0.0489, 0.0649 and exponent 0.422. The full landscape
+G.   Quantum decision point                                      improves the magnitude, but does not reproduce the ob-
+                                                                 served exponent 0.478; the discrepancy cannot presently
+  In the semiclassical count the vacuum occupies the             be attributed to the quartic term alone. These con-
+phase volume (2πℏ)2 /2 (half a state of a two-dimensional        tinuations retain the phenomenological channel energy
+oscillator). The adiabatic argument of Sec. II E then            budget and are not a solution of the quantum escape
+gives the quantum crossing point, andpin the Hénon–             problem. The same argument predicts the opposite sign
+Heiles limit, from Eq. (10) with E0 = ℏ |µ0 |,                   in one dimension, where there is no transverse chan-
+                                                                 nel and the Wigner median ecl = 0.35 lies below the
+                   |µQ             2 2/5                         ground state eQ = 1/2: the wave should leave earlier. A
+                     cross | ≃ (54γ ℏ)   ,               (19)
+                                                                 one-dimensional control (the radial cut of the unit along
+i.e. 0.45, 0.34, 0.26, 0.18, 0.071 for ℏ = 10−2 , 5 × 10−3 ,     the escape direction, same ramp, packet and readout;
+2.5×10−3 , 10−3 , 10−4 at γ = 0.5. The exponent 2/5 com-         qsb 1d.py) indeed gives δµ < 0: at Tr = 300, where
+bines the Hénon–Heiles scaling of the barrier, |µ|3 , with      the whole packet is absorbed, δµ = −0.062, −0.051,
+the adiabatic scaling of the energy, |µ|1/2 . The full land-     −0.037, −0.026, −0.015, −0.0095 for ℏ = 0.02, 0.01,
+scape, with the quartic term, gives |µQ  cross | = 0.38, 0.30,
+                                                                 5 × 10−3 , 2.5 × 10−3 , 10−3 , 5 × 10−4 , against the one-
+0.23, 0.17, 0.068 for the same ℏ, approaching Eq. (19) as        dimensional channel estimate −0.061, −0.046, −0.035,
+ℏ → 0. In the wave simulations the median absorption             −0.027, −0.018, −0.014, with the same exponent 0.5 as in
+occurs later, at µ = −0.19, −0.13, −0.08 for ℏ = 10−2 ,          two dimensions (faster ramps are not used in one dimen-
+5 × 10−3 , 2.5 × 10−3 (Tr = 300, hx = 0), following the          sion, where part of the packet is left in the shallow well
+same trend. It is also later than in TWA, by an amount           that the cut produces on the ridge side). The transverse
+that depends on ℏ but not on the ramp: δµ = 0.020,               zero-point energy at the saddle, i.e. the stable curvature
+0.031, 0.043, 0.060, 0.084 for ℏ = 10−3 , 2.5 × 10−3 ,           eigenvalue of Eq. (18), is consistent with the sign reversal
+5 × 10−3 , 10−2 , 2 × 10−2 [Fig. 6(d)] (for ℏ ≤ 10−2 each        and approximate size of the shift. The remaining scaling
+value is the same for Tr = 30, 100, 300 to ±0.005; at            discrepancy prevents a complete causal attribution of the
+ℏ = 0.02 the three ramps give 0.091, 0.084, 0.072), i.e.         delay to this estimate alone.
+                               √
+     δµdec = µQ      TWA
+                                        p
+              dec − µdec ≃ 0.61 ℏ = 0.86 ℏ/2             (20)
+                                                                 H.   Numerical protocol and results
+over a factor 20 in ℏ. Being independent of Tr , the shift
+is a shift in the pump value at which the packet leaves,            We solve Eq. (15) with a second-order split-operator
+not a fixed time delay. A channel argument gives its size        Fourier method55 on an N × N grid, N ≈ 2Lbox pmax /πℏ
+and sign. In the Hénon–Heiles scaling of Sec. II E the          (N = 320 at ℏ = 0.02 to 12288 at ℏ = 5 × 10−4 ), with
+crossing occurs when the available energy e ℏω equals the        the box and momentum range set from an energy bound
+barrier, i.e. |µ| = (54γ 2 ℏ e)2/5 . For the Wigner ensemble     of the packets (during the ramp U (x, t) ≥ U (x, µ1 ), so
+the energies are distributed as ℏω χ24 /4, so the median         the accessible region lies inside {U (x, µ1 ) < Ebound };
+trajectory has ecl = 0.84; for the wave the ground-state         Lbox ≥ 3, pmax ≥ 3) and ∆t = 4 × 10−3 as in the clas-
+energy ℏω must also pay for the rise of the√transverse           sical runs. The readout holes are replaced by a com-
+zero-point energy from ℏω/2 in the well to 3 ℏω/2 at             plex absorbing potential −iW0 (1 − d2 /Rk2 )2 inside hole k
+Chaotic decisions in simulated bifurcation                                                                                 12
+
+(W0 = 0.5); the probability absorbed in hole k is the out-      from 1 to 0.43 as ℏ decreases from 0.02 to 5 × 10−4 ,
+come probability Pk , and a weak absorber near the box          with an overall logarithmic slope 0.28 (TWA 0.30) that
+edge catches anything that would reach it. The same             steepens to 0.36 between the two smallest ℏ, towards the
+model, holes and ramp as in the classical runs are used         semiclassical α/2 = 0.48; the shallow slope at larger ℏ
+(Thold = 100), and each quantum run is accompanied              is a finite-width effect (the width is comparable with the
+by a TWA ensemble (2000 trajectories per packet; 8000           0.1–0.2 blocks of the basins), present in TWA as well.
+for the vacuum runs of Table X at ℏ ≤ 0.01) and by              fallK at a fixed threshold falls monotonically, 1 → 0.74 →
+the classical trajectory of the packet centre. Packets are      0.59 → 0.48 → 0.32 → 0.21, through the classical Wv =
+placed on lines of 41 initial momenta, p0 = s(cos φ, sin φ),    0.28 without settling, and depends on the threshold (0.36,
+|s| ≤ 0.3, at z = 0 (ramped unit), or on lines of 41 po-        0.21, 0.17 for thresholds 0.02, 0.05, 0.1 at ℏ = 5 × 10−4 );
+sitions with tangential momenta at fixed energy (static         by itself it is not an estimate of Wv .
+unit). Because adjacent
+                    p       packets on a line overlap (spac-       Wada ladder (Table VIII, Fig. 5). The threshold and
+ing 0.015, width ℏ/2 = 0.016–0.1) and a line crosses            junction effects are removed by (i) comparing different
+the basin boundary only a few times, a single line carries      ramps at the same packet width and (ii) excluding the
+a statistical error of order 0.1 in fallK ; we therefore pool   packets with |s| < 0.1, which sit on the p0 = 0 junction.
+8 lines with directions φ ∈ [0, π/6) (the fundamental do-       The TWA map then shows, at ℏ = 10−4 (width 7 × 10−3 ,
+main of the C3v symmetry) at Tr = 10 for ℏ ≥ 2.5×10−3 ,         x = 0.2–0.6 for Tr ≤ 20), fallK = 0.00, 0.02, 0.55, 0.54,
+3 lines elsewhere, and quote bootstrap errors over lines.       0.70, 0.89 for Tr = 5, 10, 15, 20, 30, 50, against the classi-
+For the static unit 5 lines through the origin are pooled.      cal Wv = 0.22, 0.28, 0.22, 0.51, 0.69, 0.96 measured with
+Since the quantum results agree with TWA to O(ℏ) (be-           the refinement test of Sec. IV (Tr = 5, 15, 20 added for
+low), the (Tr , ℏ) plane of the ramped unit was mapped          this purpose). For Tr ≥ 20 the two agree within 0.07.
+with TWA alone (Tr = 5–50, ℏ = 10−4 –0.02, 8 lines each)        For Tr ≤ 10 the basins of the p0 -plane are smooth sec-
+and the full wave equation was solved at selected points.       tors meeting at the origin (six sectors at Tr = 5); away
+   Checks. At hx = 0 the three outcome probabilities of         from the junction the packets split into two exits only,
+the vacuum are 1/3 to four digits; the probability left         and the classical Wv of 0.2–0.3 comes from the boxes at
+in the box at the end is below 10−4 and the edge ab-            the sector vertices that the exclusion removes. With the
+sorber collects less than 10−3 . Halving ∆t at Tr = 10,         junction included the fast ramps show instead a plateau
+where the outcome probabilities are sensitive, leaves func ,    fallK ≃ 0.55 independent of ℏ (both the junction packets
+fallK and H unchanged to three digits at ℏ = 2.5 × 10−3         and the undecided packets scale with the width), which is
+and 10−3 ; raising pmax to 4.5 (N = 1184 → 1760) at             the junction, not Wada. Tr = 15 is the one irregular case,
+ℏ = 5 × 10−3 leaves them unchanged as well. For the             with fallK = 0.55, 0.36, 0.24, 0.29 for ℏ = 10−4 to 10−3
+static unit at ∆E = 3, where the packets cross the holes        against Wv = 0.22; its basins are sectors with thin Wada
+at speed ∼ 2, the absorber strength matters: the mean           stripes along the sector edges, which dominate the unde-
+L1 distance between quantum and TWA outcome dis-                cided set only at the smallest widths. The full wave equa-
+tributions is 0.19, 0.14, 0.11 for W0 = 0.25, 0.5, 1, so        tion, solved at seven points of the ladder, reproduces the
+the quantum–TWA comparison there carries a system-              TWA values of the junction-excluded fallK to within the
+atic uncertainty of ∼ 0.1 (at ∆E = 0.3 it is 0.005 for all      errors (Table VIII, last column). The operational state-
+W0 ).                                                           ment is therefore: the outcome distribution of a wave
+   Quantum versus TWA. For the ramped unit the quan-            packet p is the classical basin structure seen at the reso-
+tum outcome probabilities agree with TWA to a mean L1           lution ℏ/2, and at resolutions below ε∗ the fraction of
+distance of 0.01–0.03 for ℏ ≤ 2.5 × 10−3 , growing to 0.1       undecided packets that split into all K exits tracks the
+at ℏ = 0.02. The deviation is systematic: the wave is al-       Wada measure of the ramp; the quantum corrections are
+ways less mixed than its Wigner ensemble, H Q < H TWA ,         O(ℏ) and reduce the mixing.
+with (H TWA − H Q )/ ln 3 = 0.036, 0.018, 0.009, 0.004 for         Static unit (Table IX). With the pump frozen at µ1
+ℏ = 5 × 10−3 , 2.5 × 10−3 , 10−3 , 5 × 10−4 at Tr = 10, i.e.    most packets are decided (func = 0.20–0.23). Inside the
+proportional to ℏ (it saturates at 0.05–0.06 for ℏ ≥ 0.01,      Wada window (∆E = 0.3, Wv = 0.995) the undecided
+where H itself saturates). Together with the excess prob-       packets split into all three exits in 0.72 ± 0.05 of the cases
+ability of the deepest well and the later decision of the       at the 0.05 threshold (0.95 at 0.02); outside it (∆E = 3,
+vacuum (Eq. (20)), the quantum corrections all act in the       Wv = 0.58) in 0.43 ± 0.12 (0.62 at 0.02); with shallow
+direction of a more ordered, later decision.                    readout (fh = 0.1, Wv = 0.76) in 0.75 (one line). The
+   Ramped unit (Table VII). The classical scale ε∗ (0.1)        ordering follows Wv at every threshold. Quantum and
+is 0.019 at Tr = 10 and 6.5 × 10−3 , 2.5 × 10−4 , 3 ×           TWA coincide at ∆E = 0.3 (L1 = 0.005); at ∆E = 3 the
+10−7 at Tr = 30, 100, 300, so all accessible ℏ have x =         quantum fraction of undecided packets is higher (0.23
+                                                                against 0.18), within the absorber uncertainty quoted
+p
+   ℏ/2/ε∗ > 1 except ℏ = 5 × 10−4 at Tr = 10 (x =
+0.83). For Tr ≥ 30 and ℏ ≥ 2.5 × 10−3 every packet is           above.
+undecided and sees all three exits (x ≥ 5): this is the            Vacuum and bias (Table X). The probability of the
+vacuum-noise regime of Eq. (17) and the covering effect,        deepest well grows with Tr and with decreasing ℏ in
+not a test of the Wada property. At Tr = 10, func falls         both descriptions, and the quantum value exceeds TWA
+Chaotic decisions in simulated bifurcation                                                                                                                 13
+
+                                                                                                  sion is taken while the barriers are being lowered (be-
+                                     junction incl.          Tr = 10     Tr = 20        Tr = 50
+ (a)                                 Tr = 5                  Tr = 15     Tr = 30                  fore µ = 0 in the slow first-order cases studied), which is
+                    1.0                                                                           where schedule tuning should act; after the pump, energy
+                                                                                                  below the final interwell saddle gives a sufficient capture
+                    0.8                                                                           criterion, whereas first hole entry alone does not; and
+                                                                                                  slow ramps amplify small biases statistically. We make
+      fallK (TWA)
+
+
+
+                    0.6                                                                           no claim on solution quality of full SB. In the small multi-
+                                                                                                  spin Ising instances we tested, the exponential sensitivity
+                    0.4                                                                           was not observed (Appendix C).
+                    0.2                                                                              Relation to earlier work. Our static results extend
+                                                                                                  the Wada geodesic scattering of Refs. 15 and 16 to con-
+                    0.0                                                                           fined units with readout. The rising pump is a param-
+                          10−4                           10−3                       10−2          eter drift21,22 ; here the drift ends in a decision, and
+                                                                ħ                                 we quantify its sensitivity law and its selection prob-
+                                                                                                  abilities. The Riemannian estimate of instability fol-
+                             (b)                                                                  lows Refs. 17, 19, and 20; the selection problem is
+                               1.0
+                                                      wave equation                               the bifurcating-reaction problem of Ref. 27. The post-
+                                                      TWA, ħ = 10¡4                50
+                                       0.8                                                        bifurcation decision of the second-order case (K = 4,
+                                                                         30
+                            fallK , jsj ¸ 0:1
+
+
+
+
+                                                                                                  P = 4) is a slow passage through a pitchfork bifurca-
+                                       0.6                                                        tion; in dissipative systems the passage is delayed by
+                                                        15          20
+                                                                                                  the memory of the stable phase56–59 , in Hamiltonian sys-
+                                       0.4                                                        tems it changes the action60,61 , and here it is followed
+                                       0.2                                                        by the chaotic exit selection that produces the exponen-
+                                                                                                  tial sensitivity even without a first-order transition. The
+                                       0.0              5 10                                      dependence of the Wada measure on the readout depth
+                                                0.0            0.5             1.0                parallels the “uncertain basins” of open Hamiltonian sys-
+                                                classical Wada measure Wv                         tems with small exits33 . On the SB side, the Goto group
+                                                                                                  has since added thermal fluctuations62 , higher-order cost
+                                                                                                  functions63 and a study of chaos in coupled Kerr para-
+FIG. 5. Wada ladder. (a) Fraction of undecided packets that                                       metric oscillators40 ; coherent Ising machines64,65 decide
+split into all three exits (threshold 0.05, TWA, 8 lines, boot-                                   through the same kind of pumped bifurcation, with two
+strap errors) against ℏ for six ramps, packets on the p0 = 0                                      exits per spin.
+junction excluded; dashed: junction included (Tr = 5, 10).
+(b) The same fraction at ℏ = 10−4 against the classical Wada
+                                                                                                     Limitations. One unit with one complex variable; the
+measure of each ramp (labels: Tr ); open diamonds: full wave                                      frozen-landscape rate needs the decision point as input,
+equation at the ℏ of Table VIII; line: equality.                                                  while truncation at the a-priori adiabatic crossing un-
+                                                                                                  derestimates the rate by 25–30%; the full-curve held-out
+                                                                                                  sensitivity prediction reaches errors of a factor 2.31; the
+(Sec. VIII, curvature-quantised selection); at ℏ = 10−3 ,                                         curvature decomposition is the trace/traceless split of the
+Tr = 100 it is 0.98 against 0.92 for hx = −0.005.                                                 Hessian and adds predictive power only through the Ja-
+                                                                                                  cobi field; the quantum simulations reach ℏ = 5 × 10−4
+                                                                                                  (packet width 0.016), below the classical sensitivity scale
+                                                                                                  only for the fastest ramps, and the channel estimate of
+IX.      DISCUSSION                                                                               the quantum decision shift is semi-quantitative (exponent
+                                                                                                  0.40 in the HH limit and 0.42 with the full landscape,
+   What the geometry adds. Any potential system is a                                              against the measured 0.48), and the quantised flux es-
+geodesic flow after the Eisenhart lift, so the lift by it-                                        timate accounts for only part of the quantum excess of
+self is not a result. It becomes useful here because (i)                                          the deepest well; the exit time is used as a proxy for the
+the two ingredients of SB map onto the two irreducible                                            decision time in the classical ramps, with sector-based
+parts of the curvature, (ii) the Jacobi field turns the cur-                                      pre-readout times as a geometric check; the absorbing
+vature into a quantitative prediction of the decision sen-                                        readout need not coincide with the eventual well of the
+sitivity, including its linear growth with the ramp time,                                         conservative dynamics. The nonabsorbing audit estab-
+and (iii) the same spacetime carries the quantum unit,                                            lishes the capture condition for sampled slow-ramp end
+which makes the classical sensitivity a statement about                                           states, not for the entire continuum of initial conditions.
+when vacuum fluctuations decide, a statement
+                                        p          the wave                                          Outlook. Fractal Weyl laws52 for the resonances of
+simulations confirm (H a function of ℏ/2/ε∗ alone).                                               the frozen unit; networks of Potts or clock units with
+   Implications for SB (interpretive). In a multistate unit                                       planted near-degeneracy, the setting in which the single-
+with (near-)degenerate exits: run-to-run diversity of re-                                         unit laws should carry over (Appendix C); the time-
+sults grows exponentially with the ramp time; the deci-                                           dependent transition-state theory of chemical reactions66
+Chaotic decisions in simulated bifurcation                                                                                            14
+
+
+TABLE VII. Quantised
+                p      ramped unit, lines of 41 packets at z = 0, pooled over line directions (nℓ lines; errors from a bootstrap
+over lines). x = ℏ/2/ε∗ (0.1); func : fraction of undecided packets (maxk Pk < 0.9); fallK : fraction of undecided packets with
+all Pk > 0.05; H: mean outcome entropy; L1 : mean distance between quantum and TWA outcome distributions. Quantum /
+TWA.
+ Tr              ℏ                     x          nℓ                 func                fallK              H/ ln 3 (q / TWA), L1
+10            0.0005                 0.83         3             0.43(4) / 0.45      0.21(2) / 0.20            0.290 / 0.294, 0.010
+10             0.001                  1.2         3             0.55(1) / 0.55      0.32(2) / 0.32            0.382 / 0.391, 0.014
+10            0.0025                  1.9         8             0.70(3) / 0.71      0.48(3) / 0.49            0.528 / 0.546, 0.025
+10             0.005                  2.6         8             0.83(5) / 0.88      0.59(4) / 0.67            0.653 / 0.689, 0.044
+10              0.01                  3.7         8             0.98(2) / 1.00      0.74(2) / 0.99            0.766 / 0.825, 0.080
+10              0.02                  5.3         8               1.00 / 1.00         1.00 / 1.00             0.866 / 0.920, 0.109
+30            0.0005                  2.4         1               0.85 / 0.85         0.71 / 0.80             0.663 / 0.679, 0.030
+30             0.001                  3.4         1               0.95 / 0.95         0.97 / 1.00             0.781 / 0.795, 0.040
+30            0.0025                  5.4         1               1.00 / 1.00         1.00 / 1.00             0.891 / 0.903, 0.048
+30         0.005–0.02               7.7–15        1               1.00 / 1.00         1.00 / 1.00       0.94–0.97 / 0.95–0.99, 0.06–0.10
+100        0.0025–0.02             141–398        1               1.00 / 1.00         1.00 / 1.00       0.97–0.98 / 0.98–1.00, 0.09–0.18
+300        0.0025–0.01              ∼ 105         1               1.00 / 1.00         1.00 / 1.00       0.98–0.99 / 0.99–1.00, 0.09–0.12
+
+
+
+TABLE VIII. Wada ladder: fraction of undecided packets that split into all three exits, packets with |s| < 0.1 (the p0 = 0
+junction) excluded. TWA map at ℏ = 10−4 and 10−3 (8 lines each, bootstrap errors); classical Wv from the refinement test on
+a 6002 grid of initial momenta; last column: full wave equation at the indicated ℏ (3 lines; 1 line at Tr = 30; quantum / TWA).
+
+Tr             ε∗ (0.1)                 Wv                fallK , ℏ = 10−4              ℏ = 10−3                  wave (q / TWA)
+ 5              0.030                   0.22                     0.00                    0.15(6)             ℏ = 2.5 × 10−3 : 0.34 / 0.34
+10              0.019                   0.28                   0.02(2)                   0.20(2)                ℏ = 10−3 : 0.18 / 0.18
+15              0.014                   0.22                   0.55(8)                   0.29(5)                ℏ = 10−3 : 0.25 / 0.26
+20              0.011                   0.51                  0.54(11)                   0.77(5)              ℏ = 5 × 10−4 : 0.62 / 0.62
+30             0.0065                   0.69                   0.70(2)                   0.94(3)              ℏ = 5 × 10−4 : 0.79 / 0.79
+50             0.0020                   0.96                   0.89(4)                     1.00                            –
+
+
+
+                                                                             as a route to the selection probabilities beyond the frozen
+TABLE IX. Quantised static unit (µ = 0.5), ℏ = 0.005, five
+                                                                             saddle; an experiment in which ℏ can be tuned.
+lines of 41 packets at fixed energy pooled (fh = 0.1: one line).
+nunc : undecided packets; fallK among them at the thresholds
+0.05 and 0.02 (quantum; TWA at 0.05 in parentheses); clas-
+sical Wv from Table I and Table II.                                          Appendix A: Numerics and verification
+
+slice                     nunc       fallK (0.05)      (0.02)      Wv
+                                                                                Velocity Verlet with ∆t = 4 × 10−3 unless stated
+∆E = 0.3                   39      0.72(5) (0.67)       0.95      0.995
+                                                                             (2 × 10−3 and 10−3 at Tr = 300). Refined boundary
+∆E = 3                     47      0.43(12) (0.41)      0.62       0.58      points are confirmed with ∆t/2 and DOP853; the agree-
+∆E = 0.3, fh = 0.1         24        0.75 (0.81)        0.96      0.76       ment rates are listed in Tables I and III. In M0 with
+                                                                             K = 5 the reported energy drift (0.44) is recorded at
+                                                                             the exit step (|z| ≥ 5, |U | ∼ 103 ) and does not affect
+                                                                             labels (∆t/2 and DOP853 agreement 1.0). The Jacobi
+TABLE X. Vacuum of the µ0 well under a bias: probability                     fields use the exact linearisation of the Verlet map with
+of the deepest well, quantum / TWA (8000 trajectories), for                  the analytic Hessian (checked against finite differences to
+Tr = 10/30/100/300.
+                                                                             ∼ 10−10 ). GPU code (PyTorch) and CPU code give iden-
+ℏ              hx                plowest at Tr = 10/30/100/300               tical labels. Basin grids and wave-packet simulations ran
+0.0025        −0.005             .56/.54, .65/.60, .85/.75, .95/.83          on two NVIDIA GH200 superchips: a ramped 6002 grid
+                                                                             with refinement takes 3–4 minutes for Tr ≤ 20, a vacuum
+0.0025        −0.01              .77/.74, .89/.83, .99/.93, 1.00/.97
+                                                                             packet on a 6082 grid (ℏ = 0.01, Tr = 300) 40 seconds,
+0.01          −0.005             .44/.43, .49/.45, .58/.51, .67/.59          and the finest grids (122882 , ℏ = 5 × 10−4 ) proportion-
+0.01          −0.01              .56/.53, .65/.58, .81/.69, .91/.78          ally longer. Jacobi fields, transition-state estimates and
+                                                                             the one-dimensional control ran on CPUs (minutes per
+Chaotic decisions in simulated bifurcation                                                                                                      15
+
+
+       (a)      ¹ = ¡0:80                ¹ = ¡0:50                           ¹ = ¡0:35                ¹ = ¡0:20                   ¹ = +0:00
+
+
+
+
+  (b)         Tr = 10, ħ = 2:5 £ 10 ¡3         (c)    vacuum-noise crossover                          (d) decision shift, wave ¡ TWA
+     1.0        wave                              1.0                                                  10−1     2-D: ±¹ > 0
+                TWA                                                                                             1-D: ±¹ < 0
+       0.8
+                                                            0.8
+                                            H=ln 3 (wave)                                                                     pħ
+       0.6                                                                                                                 0:61
+
+
+
+
+                                                                                                        j±¹dec j
+                                                            0.6
+  Pk
+
+
+
+
+       0.4
+
+       0.2                                                  0.4
+                                                                                            Tr = 10
+
+       0.0
+                                                                                            Tr = 30     10−2          lines: channel estimate
+                                                            0.2
+              −0.2      0.0      0.2                              100                         101                   10−3               10−2
+        s (initial momentum on the line)                                     q                                                    ħ
+                                                                        x=       ħ=2 = " ¤ (Tr )
+
+
+FIG. 6. Quantised unit. (a) Amplitude |ψ| of the vacuum of the µ0 well (ℏ = 0.01, Tr = 300, no bias) at successive pump
+values, with the readout holes; the packet leaves the central well over the three saddles before the pump crosses zero. (b)
+Outcome probabilities along a pline of 41 packets (Tr = 10, ℏ = 2.5 × 10−3 ): wave (lines) and truncated Wigner (circles). (c)
+Outcome entropy against x = ℏ/2/ε∗ (Tr ) for two ramps. (d) Decision shift of the wave relative to its Wigner ensemble in
+two dimensions (later) and in the one-dimensional control (earlier), with the channel estimates Eq. (21) (lines).
+
+
+configuration).                                                                    quadrature agrees within 0.05% at µ = −0.3. These
+   The additional review-validation runs use n = 2000                              checks establish numerical consistency of the continua-
+per configuration. The full-curve holdout procedure                                tion, not completeness of its phenomenological energy-
+fixes the calibration subset before minimising the orig-                           budget assumptions.
+inal log-probability loss; caches contain the individual
+Λ, perturbation sizes, and paired flip indicators, allow-
+ing refits without new integrations (jacobi quick.py,
+--fit-configs, --load-results). The nonabsorbing                                   Appendix B: A moving decision point: K = 4, P = 6
+K = 3 audit uses a shared square momentum sample,
+counts hole visits without removing trajectories, records                             For K = 4, P = 6 the frozen-landscape integral of
+the state at the end of the ramp, and follows the sub-                             Eq. (13), taken to the Tr = 300 exit, overestimates the
+sequent hold for 2000 time units (review capture.py).                              slope measured over Tr = 300–1000 by a factor 2–3, and
+Runs at ∆t = 0.004, 0.002, and, for Tr = 200, 300, 0.001                           Λ90 is not linear in Tr (10.8 → 17.5 between Tr = 300
+show that post-ramp capture is robust while rare first-                            and 1000, slope 0.010, against 0.017 over 100–300). Two
+entry recrossing counts are sensitive to integration error.                        explanations were tested and excluded. (i) An ensem-
+Adaptive DOP853 at relative tolerances 10−10 and 10−12                             ble effect: a frozen ensemble restricted to zero angular
+confirms three counterexamples selected from the Verlet                            momentum, like the ramped ensemble started at z = 0,
+runs, so we do not interpret the Verlet counts as a con-                           lowers the predicted slope by only 13% (0.0138 against
+verged recrossing probability. The full-landscape channel                          0.0159 for the median class). (ii) A failure of the adia-
+continuation (review channel.py) uses the exact radial                             batic energy law: the phase volume below the saddle is
+primitive of Ω(Us , µ) with periodic angular quadrature;                           conserved to 0.2% along the ramp, and the median en-
+doubling 1024 angular points changes the calculated de-                            ergy of the trajectories still in the central cell falls below
+lays by less than 1.2 × 10−12 . Independent Cartesian                              the law only because the energetic ones leave first, for
+Chaotic decisions in simulated bifurcation                                                                                     16
+
+K = 3 as much as for K = 4. The measured sensitiv-            and will be deposited in a public repository with a DOI
+ity confirms that the slowing is real: ln ε∗ (0.1) = −9.9     upon publication.
+at Tr = 300 and −16.2 at Tr = 1000 (−16.1 with ∆t/2),
+slope 0.009. The cause is the decision point, which moves      1 H. Goto, K. Tatsumura, and A. R. Dixon, “Combinatorial opti-
+
+from µ = −0.13 to −0.18 (median exit; last sector change         mization by simulating adiabatic bifurcations in nonlinear Hamil-
+−0.19 at Tr = 1000) and truncates the chaotic band               tonian systems,” Sci. Adv. 5, eaav2372 (2019).
+                                                               2 H. Goto, K. Endo, M. Suzuki, Y. Sakai, T. Kanao, Y. Hamakawa,
+−0.45 ≲ µ ≲ −0.19. Taking the frozen integral to the             R. Hidaka, M. Yamasaki, and K. Tatsumura, “High-performance
+actual decision point gives 0.011, against the measured          combinatorial optimization based on classical mechanics,” Sci.
+0.009–0.010; taking it to the Tr = 300 exit gives 0.016,         Adv. 7, eabe7953 (2021).
+                                                               3 H. Goto, “Bifurcation-based adiabatic quantum computation
+against 0.016–0.017 measured over Tr = 100–300.
+                                                                 with a nonlinear oscillator network,” Sci. Rep. 6, 21686 (2016).
+                                                               4 H. Goto, “Quantum computation based on quantum adiabatic
+
+                                                                 bifurcations of Kerr-nonlinear parametric oscillators,” J. Phys.
+Appendix C: Multi-spin Ising SB: scope                           Soc. Jpn. 88, 061015 (2019).
+                                                               5 S. Puri, C. K. Andersen, A. L. Grimsmo, and A. Blais, “Quantum
+
+                                                                 annealing with all-to-all connected nonlinear oscillators,” Nat.
+   We repeated the sensitivity analysis for adiabatic SB         Commun. 8, 15785 (2017).
+                                                               6 Y. Chen et al., “Potts discrete simulated bifurcation for Max-k-
+on Sherrington–Kirkpatrick instances (N = 4, 8, 16;
+three instances each; h = 0, labels modulo global flip;          Cut,” (2026), submitted; TBD: final title, authors and venue.
+                                                               7 Y. Chen et al., “Clock discrete simulated bifurcation,” (2026),
+Tr = 10–1000) to delimit the scope of the single-unit            submitted; TBD: final title, authors and venue.
+results. We did not observe them: in 7 of 9 instances          8 J. Kennedy and J. A. Yorke, “Basins of Wada,” Physica D 51,
+ε∗ increases with Tr and the ground-state probability            213–225 (1991).
+                                                               9 J. Aguirre, J. C. Vallejo, and M. A. F. Sanjuán, “Wada basins
+rises to 1; the decision takes place after the bifurcation
+(plast − pc ≈ 0.1–0.3); the collapse fails (ratio 0.43). In      and chaotic invariant sets in the Hénon-Heiles system,” Phys.
+                                                                 Rev. E 64, 066208 (2001).
+these instances the ground state is non-degenerate and a      10 J. Aguirre, R. L. Viana, and M. A. F. Sanjuán, “Fractal struc-
+slow ramp follows it adiabatically. Fast ramps (Tr = 10)         tures in nonlinear dynamics,” Rev. Mod. Phys. 81, 333–386
+produce apparent sensitivity only because the conserva-          (2009).
+                                                              11 L. P. Eisenhart, “Dynamical trajectories and geodesics,” Ann.
+tive dynamics keeps flipping signs during the hold. Gen-
+uine sensitivity appears in two instances at secondary           Math. 30, 591–606 (1928).
+                                                              12 C. Duval, G. Burdet, H. P. Künzle, and M. Perrin, “Bargmann
+bifurcations (power-law f (ε) with α ≈ 0.2–0.25), which          structures and Newton-Cartan theory,” Phys. Rev. D 31, 1841
+are the instances where adiabatic SB follows a wrong             (1985).
+                                                              13 C. Duval, G. W. Gibbons, and P. Horváthy, “Celestial mechanics,
+branch. Nine small instances do not establish a neces-
+sary condition. They differ from the unit in having a non-       conformal structures, and gravitational waves,” Phys. Rev. D 43,
+                                                                 3907–3922 (1991).
+degenerate ground state, which may be why the exponen-        14 M. Cariglia, “Hidden symmetries of dynamics in classical and
+tial law is absent; three exits are needed for Wada basins       quantum physics,” Rev. Mod. Phys. 86, 1283–1336 (2014).
+but not, as far as we know, for exponential sensitivity,      15 P. H. B. Rossetto and A. B. Schelin, “Wada boundaries in pp-
+
+and a network of two-valued variables can have many fi-          wave spacetimes,” Indian Acad. Sci. Conf. Ser. 3, 1 (2020).
+                                                              16 P. H. B. Rossetto, V. C. Andrade, and D. Müller, “Robust Wada
+nal states. Networks with planted near-degeneracy, of
+                                                                 boundaries and entropy scaling in pp-wave spacetimes,” Chaos
+Ising, Potts or clock variables, are the natural place to        36, 063136 (2026).
+look for it; a systematic study, with a decision criterion    17 M. Pettini, “Geometrical hints for a nonperturbative approach
+suited to the conservative dynamics, is left for future          to Hamiltonian dynamics,” Phys. Rev. E 47, 828–850 (1993).
+                                                              18 M. Cerruti-Sola and M. Pettini, “Geometric description of chaos
+work.
+                                                                 in two-degrees-of-freedom Hamiltonian systems,” Phys. Rev. E
+                                                                 53, 179–188 (1996).
+                                                              19 L. Casetti, C. Clementi, and M. Pettini, “Riemannian theory of
+
+ACKNOWLEDGMENTS                                                  Hamiltonian chaos and Lyapunov exponents,” Phys. Rev. E 54,
+                                                                 5969–5984 (1996).
+                                                              20 L. Casetti, M. Pettini, and E. G. D. Cohen, “Geometric approach
+  This study was financed, in part, by the São Paulo Re-        to Hamiltonian dynamics and statistical mechanics,” Phys. Rep.
+search Foundation (FAPESP), Brasil. Process Numbers              337, 237–341 (2000).
+                                                              21 D. Jánosi and T. Tél, “Chaos in Hamiltonian systems subjected
+#2025/25586-5 and #2021/02120-0. The author thanks
+                                                                 to parameter drift,” Chaos 29, 121105 (2019).
+Elisabete M. de Gouveia Dal Pino for her support.             22 D. Jánosi and T. Tél, “Overview of the advances in understand-
+
+                                                                 ing chaos in low-dimensional dynamical systems subjected to pa-
+                                                                 rameter drift,” Phys. Rep. 1092, 1–64 (2024).
+                                                              23 H. Su, D. Li, J. Duan, X. Zhang, Y. Yue, and C. Grebogi,
+DATA AVAILABILITY
+                                                                 “Chaotic ghosts in systems with parameter drift: Delay and con-
+                                                                 trol critical transitions,” Phys. Rev. E 113, 044207 (2026).
+                                                              24 Y.-C. Lai and C. Grebogi, “Chaotic scattering in time-dependent
+   The simulation codes (classical basins and Wada tests,
+Jacobi fields, transition-state estimates, split-operator        Hamiltonian systems,” Int. J. Bifurcation Chaos 1, 667–679
+                                                                 (1991).
+and truncated-Wigner solvers, one-dimensional control,        25 J. M. Seoane, M. A. F. Sanjuán, and Y.-C. Lai, “Fractal dimen-
+figure scripts) and the data underlying all tables and fig-      sion in dissipative chaotic scattering,” Phys. Rev. E 76, 016208
+ures are available from the author on reasonable request         (2007).
+Chaotic decisions in simulated bifurcation                                                                                                 17
+
+26 L. G. Burton, H. R. Dullin, and E. G. Altmann, “Probabilistic             “Stabilization and operation of a Kerr-cat qubit,” Nature 584,
+   description of dissipative chaotic scattering,” Phys. Rev. E 108,         205–209 (2020).
+   054223 (2023).                                                         45 A. I. Larkin and Y. N. Ovchinnikov, “Quasiclassical method in
+27 P. Collins, B. K. Carpenter, G. S. Ezra, and S. Wiggins, “Non-            the theory of superconductivity,” Sov. Phys. JETP 28, 1200
+   statistical dynamics on potentials exhibiting reaction path bifur-        (1969).
+   cations and valley-ridge inflection points,” J. Chem. Phys. 139,       46 J. Maldacena, S. H. Shenker, and D. Stanford, “A bound on
+
+   154108 (2013).                                                            chaos,” J. High Energy Phys. 2016, 106 (2016).
+28 M. Hénon and C. Heiles, “The applicability of the third integral of   47 A. Polkovnikov, “Phase space representation of quantum dynam-
+
+   motion: some numerical experiments,” Astron. J. 69, 73 (1964).            ics,” Ann. Phys. 325, 1790–1852 (2010).
+29 R. Barrio, F. Blesa, and S. Serrano, “Fractal structures in the        48 J. M. Seoane and M. A. F. Sanjuán, “Escaping dynamics in the
+   Hénon-Heiles Hamiltonian,” EPL 82, 10003 (2008).                         presence of dissipation and noise in scattering systems,” Int. J.
+30 E. Ott, “Goodness of ergodic adiabatic invariants,” Phys. Rev.
+                                                                             Bifurcation Chaos 20, 2783–2793 (2010).
+   Lett. 42, 1628 (1979).                                                 49 A. Wagemakers, A. Daza, and M. A. F. Sanjuán, “How to detect
+31 A. Daza, A. Wagemakers, M. A. F. Sanjuán, and J. A. Yorke,
+                                                                             Wada basins,” Discrete Contin. Dyn. Syst. Ser. B 26, 717–739
+   “Testing for basins of Wada,” Sci. Rep. 5, 16579 (2015).                  (2021).
+32 C. Grebogi, S. W. McDonald, E. Ott, and J. A. Yorke, “Final            50 M. D. Feit and J. Fleck, J. A., “Wave packet dynamics and
+   state sensitivity: an obstruction to predictability,” Phys. Lett. A       chaos in the Hénon-Heiles system,” J. Chem. Phys. 80, 2578–
+   99, 415–418 (1983).                                                       2584 (1984).
+33 J. Aguirre and M. A. F. Sanjuán, “Limit of small exits in open        51 S. K. Joseph and M. A. F. Sanjuán, “Exploring chaos and en-
+   Hamiltonian systems,” Phys. Rev. E 67, 056201 (2003).                     tanglement in the Hénon–Heiles system using squeezed coherent
+34 J. R. Cary, D. F. Escande, and J. L. Tennyson, “Adiabatic-
+                                                                             states,” Int. J. Bifurcation Chaos 26, 1650052 (2016).
+   invariant change due to separatrix crossing,” Phys. Rev. A 34,         52 W. T. Lu, S. Sridhar, and M. Zworski, “Fractal Weyl laws for
+   4256–4275 (1986).                                                         chaotic open systems,” Phys. Rev. Lett. 91, 154101 (2003).
+35 C. W. S. Chang, C. Sabı́n, P. Forn-Dı́az, F. Quijandrı́a, A. M.        53 S. Nonnenmacher, “Spectral problems in open quantum chaos,”
+   Vadiraj, I. Nsanzineza, G. Johansson, and C. M. Wilson, “Obser-           Nonlinearity 24, R123–R167 (2011).
+   vation of three-photon spontaneous parametric down-conversion          54 E. C. Kemble, “A contribution to the theory of the B.W.K.
+   in a superconducting parametric cavity,” Phys. Rev. X 10,                 method,” Phys. Rev. 48, 549–561 (1935).
+   011011 (2020).                                                         55 M. D. Feit, J. Fleck, J. A., and A. Steiger, “Solution of the
+36 K. Henderson, C. Ryu, C. MacCormick, and M. G. Boshier, “Ex-
+                                                                             Schrödinger equation by a spectral method,” J. Comput. Phys.
+   perimental demonstration of painting arbitrary and dynamic po-            47, 412–433 (1982).
+   tentials for Bose–Einstein condensates,” New J. Phys. 11, 043030       56 P. Mandel and T. Erneux, “The slow passage through a steady
+   (2009).                                                                   bifurcation: Delay and memory effects,” J. Stat. Phys. 48, 1059–
+37 G. Gauthier, I. Lenton, N. McKay Parry, M. Baker, M. J. Davis,
+                                                                             1070 (1987).
+   H. Rubinsztein-Dunlop, and T. W. Neely, “Direct imaging of             57 S. M. Baer, T. Erneux, and J. Rinzel, “The slow passage through
+   a digital-micromirror device for configurable microscopic optical         a Hopf bifurcation: delay, memory effects, and resonance,” SIAM
+   potentials,” Optica 3, 1136 (2016).                                       J. Appl. Math. 49, 55–71 (1989).
+38 A. Daza, B. Georgeot, D. Guéry-Odelin, A. Wagemakers, and             58 A. Neishtadt, “On stability loss delay for dynamical bifurca-
+   M. A. F. Sanjuán, “Chaotic dynamics and fractal structures in            tions,” Discrete Contin. Dyn. Syst. Ser. S 2, 897–909 (2009).
+   experiments with cold atoms,” Phys. Rev. A 95, 013629 (2017).          59 G. J. M. Marée, “Slow passage through a pitchfork bifurcation,”
+39 A. Daza, A. Wagemakers, B. Georgeot, D. Guéry-Odelin, and
+                                                                             SIAM J. Appl. Math. 56, 889–918 (1996).
+   M. A. F. Sanjuán, “Basin entropy, a measure of final state un-        60 R. Haberman, “Slow passage through a transcritical bifurcation
+   predictability and its application to the chaotic scattering of           for Hamiltonian systems and the change in action due to a non-
+   cold atoms,” in Chaotic, Fractional, and Complex Dynamics:                hyperbolic homoclinic orbit,” Chaos 10, 641–648 (2000).
+   New Insights and Perspectives, Understanding Complex Systems           61 D. C. Diminnie and R. Haberman, “Slow passage through the
+   (Springer, 2018) pp. 9–34.                                                nonhyperbolic homoclinic orbit of the saddle-center Hamiltonian
+40 H. Goto and T. Kanao, “Chaos in coupled Kerr-nonlinear para-
+                                                                             bifurcation,” Stud. Appl. Math. 108, 65–75 (2002).
+   metric oscillators,” Phys. Rev. Research 3, 043196 (2021).             62 T. Kanao and H. Goto, “Simulated bifurcation assisted by ther-
+41 G. Margiani, J. del Pino, T. L. Heugel, N. E. Bousse, S. Guerrero,
+                                                                             mal fluctuation,” Commun. Phys. 5 (2022), 10.1038/s42005-022-
+   T. W. Kenny, O. Zilberberg, D. Sabonis, and A. Eichler, “Deter-           00929-9.
+   ministic and stochastic sampling of two coupled Kerr parametric        63 T. Kanao and H. Goto, “Simulated bifurcation for higher-order
+   oscillators,” Phys. Rev. Research 5, L012029 (2023).                      cost functions,” Appl. Phys. Express 16, 014501 (2023).
+42 T. L. Heugel, R. Chitra, A. Eichler, and O. Zilberberg, “Pro-          64 P. L. McMahon et al., “A fully programmable 100-spin coherent
+   liferation of unstable states and their impact on stochastic out-         Ising machine with all-to-all connections,” Science 354, 614–617
+   of-equilibrium dynamics in two coupled Kerr parametric oscilla-           (2016).
+   tors,” Phys. Rev. E 109, 064308 (2024).                                65 T. Inagaki et al., “A coherent Ising machine for 2000-node opti-
+43 O. Ameye, A. Eichler, and O. Zilberberg, “Parametric instability
+                                                                             mization problems,” Science 354, 603–606 (2016).
+   landscape of coupled Kerr parametric oscillators,” Phys. Rev.          66 T. Bartsch, J. M. Moix, R. Hernandez, S. Kawai, and T. Uzer,
+   Research 7 (2025), 10.1103/c91r-8t3h.                                     “Time-dependent transition state theory,” in Advances in Chem-
+44 A. Grimm, N. E. Frattini, S. Puri, S. O. Mundhada, S. Touzard,
+                                                                             ical Physics, Vol. 140, edited by S. A. Rice (Wiley, Hoboken, NJ,
+   M. Mirrahimi, S. M. Girvin, S. Shankar, and M. H. Devoret,                2008) pp. 191–238.
+

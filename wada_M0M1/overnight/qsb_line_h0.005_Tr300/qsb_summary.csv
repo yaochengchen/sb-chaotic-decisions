@@ -1,0 +1,2 @@
+mode,family,static,hbar,T_ramp,hx,dE,hole_frac,tag,N,Lbox,pmax_grid,dt,n_pts,f_unc_q,f_unc_twa,f_allK_q,f_allK_twa,n_unc_q,H_q,H_twa,L1_q_twa,resolved_q,left_norm_q,sec_quantum,sec_classical
+line,origin_p,0,0.005,300.0,0.0,,0.3,,1184,3.0576,3.0413,0.004,41,1.0,1.0,1.0,1.0,41,1.0893703495297637,1.0948652974324071,0.08608614907573583,0.9999546741487668,4.5325843218467385e-05,530.5,96.7

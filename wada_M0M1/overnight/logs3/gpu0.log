@@ -1,0 +1,461 @@
+[05:28:12] qsb_wave.py 0.1.0 (2026-10-30)  backend torch:cuda:0  out=overnight/qsb_lad_Tr5_h0.0025_phi0.3
+[05:28:12] [line_origin_p_h0.0025_Tr5_phi0.3] E_bound=0.127 r_access=2.44 p_need=1.57 -> Lbox=3.05 pmax=3; N=2336 dx=0.002609 pmax_grid=3.01 dt=0.004 T=105 points=41/41 backend=torch:cuda:0
+[05:28:38]     line_origin_p_h0.0025_Tr5_phi0.3 batch 1 step 2625/26250  t=10.5  mu=+0.500  elapsed 23.3s
+[05:28:42]     line_origin_p_h0.0025_Tr5_phi0.3 batch 1 t=12.4: all norms < 0.0001, stop
+[05:29:07]     line_origin_p_h0.0025_Tr5_phi0.3 batch 2 step 2625/26250  t=10.5  mu=+0.500  elapsed 22.8s
+[05:29:20]     line_origin_p_h0.0025_Tr5_phi0.3 batch 2 t=16.62: all norms < 0.0001, stop
+[05:29:45]     line_origin_p_h0.0025_Tr5_phi0.3 batch 3 step 2625/26250  t=10.5  mu=+0.500  elapsed 22.8s
+[05:30:00]     line_origin_p_h0.0025_Tr5_phi0.3 batch 3 t=17.36: all norms < 0.0001, stop
+[05:30:25]     line_origin_p_h0.0025_Tr5_phi0.3 batch 4 step 2625/26250  t=10.5  mu=+0.500  elapsed 22.8s
+[05:30:39]     line_origin_p_h0.0025_Tr5_phi0.3 batch 4 t=17.11: all norms < 0.0001, stop
+[05:31:04]     line_origin_p_h0.0025_Tr5_phi0.3 batch 5 step 2625/26250  t=10.5  mu=+0.500  elapsed 22.8s
+[05:31:15]     line_origin_p_h0.0025_Tr5_phi0.3 batch 5 t=15.62: all norms < 0.0001, stop
+[05:31:20]     line_origin_p_h0.0025_Tr5_phi0.3 batch 6 step 2625/26250  t=10.5  mu=+0.500  elapsed 4.2s
+[05:31:21]     line_origin_p_h0.0025_Tr5_phi0.3 batch 6 t=14.14: all norms < 0.0001, stop
+[05:31:39] [line_origin_p_h0.0025_Tr5_phi0.3] f_unc q/TWA = 0.707/0.707  f_allK q/TWA = 0.586/0.586  L1 = 0.021  (189s quantum, 17s classical)
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "line", "family": "origin_p", "hbar": [0.0025], "T_ramp": [5.0], "hx": [0.0], "static": false, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 0.3, "n_line": 41, "phi": 0.3, "center": [0.0, 0.0], "dE": 0.3, "Lbox": 3.0, "N": 0, "pmax": 3.0, "dt": 0.004, "W0": 0.5, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 8, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 2000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:0", "seed": 12345, "tag": "_phi0.3", "out": "overnight/qsb_lad_Tr5_h0.0025_phi0.3"}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  origin_p Tr=5 _phi0.3        | 0.0025  | 0.707 / 0.707 | 0.586 / 0.586 | 0.598 / 0.609 | 0.021 | 1.000 5.19e-05 | 2336
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "line", "family": "origin_p", "hbar": [0.0025], "T_ramp": [5.0], "hx": [0.0], "static": false, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 0.3, "n_line": 41, "phi": 0.3, "center": [0.0, 0.0], "dE": 0.3, "Lbox": 3.0, "N": 0, "pmax": 3.0, "dt": 0.004, "W0": 0.5, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 8, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 2000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:0", "seed": 12345, "tag": "_phi0.3", "out": "overnight/qsb_lad_Tr5_h0.0025_phi0.3"}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  origin_p Tr=5 _phi0.3        | 0.0025  | 0.707 / 0.707 | 0.586 / 0.586 | 0.598 / 0.609 | 0.021 | 1.000 5.19e-05 | 2336
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+[05:31:39] done
+[05:31:40] qsb_wave.py 0.1.0 (2026-10-30)  backend torch:cuda:0  out=overnight/qsb_lad_Tr5_h0.0025_phi0.12
+[05:31:41] [line_origin_p_h0.0025_Tr5_phi0.12] E_bound=0.127 r_access=2.44 p_need=1.57 -> Lbox=3.05 pmax=3; N=2336 dx=0.002609 pmax_grid=3.01 dt=0.004 T=105 points=41/41 backend=torch:cuda:0
+[05:32:06]     line_origin_p_h0.0025_Tr5_phi0.12 batch 1 step 2625/26250  t=10.5  mu=+0.500  elapsed 23.3s
+[05:32:09]     line_origin_p_h0.0025_Tr5_phi0.12 batch 1 t=11.66: all norms < 0.0001, stop
+[05:32:34]     line_origin_p_h0.0025_Tr5_phi0.12 batch 2 step 2625/26250  t=10.5  mu=+0.500  elapsed 22.9s
+[05:32:47]     line_origin_p_h0.0025_Tr5_phi0.12 batch 2 t=16.62: all norms < 0.0001, stop
+[05:33:12]     line_origin_p_h0.0025_Tr5_phi0.12 batch 3 step 2625/26250  t=10.5  mu=+0.500  elapsed 22.9s
+[05:33:27]     line_origin_p_h0.0025_Tr5_phi0.12 batch 3 t=17.36: all norms < 0.0001, stop
+[05:33:52]     line_origin_p_h0.0025_Tr5_phi0.12 batch 4 step 2625/26250  t=10.5  mu=+0.500  elapsed 22.9s
+[05:34:06]     line_origin_p_h0.0025_Tr5_phi0.12 batch 4 t=17.11: all norms < 0.0001, stop
+[05:34:31]     line_origin_p_h0.0025_Tr5_phi0.12 batch 5 step 2625/26250  t=10.5  mu=+0.500  elapsed 22.9s
+[05:34:43]     line_origin_p_h0.0025_Tr5_phi0.12 batch 5 t=16.12: all norms < 0.0001, stop
+[05:34:48]     line_origin_p_h0.0025_Tr5_phi0.12 batch 6 step 2625/26250  t=10.5  mu=+0.500  elapsed 4.2s
+[05:34:49]     line_origin_p_h0.0025_Tr5_phi0.12 batch 6 t=14.63: all norms < 0.0001, stop
+[05:35:09] [line_origin_p_h0.0025_Tr5_phi0.12] f_unc q/TWA = 0.683/0.683  f_allK q/TWA = 0.750/0.750  L1 = 0.022  (189s quantum, 18s classical)
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "line", "family": "origin_p", "hbar": [0.0025], "T_ramp": [5.0], "hx": [0.0], "static": false, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 0.3, "n_line": 41, "phi": 0.12, "center": [0.0, 0.0], "dE": 0.3, "Lbox": 3.0, "N": 0, "pmax": 3.0, "dt": 0.004, "W0": 0.5, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 8, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 2000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:0", "seed": 12345, "tag": "_phi0.12", "out": "overnight/qsb_lad_Tr5_h0.0025_phi0.12"}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  origin_p Tr=5 _phi0.12       | 0.0025  | 0.683 / 0.683 | 0.750 / 0.750 | 0.629 / 0.641 | 0.022 | 1.000 5.32e-05 | 2336
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "line", "family": "origin_p", "hbar": [0.0025], "T_ramp": [5.0], "hx": [0.0], "static": false, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 0.3, "n_line": 41, "phi": 0.12, "center": [0.0, 0.0], "dE": 0.3, "Lbox": 3.0, "N": 0, "pmax": 3.0, "dt": 0.004, "W0": 0.5, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 8, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 2000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:0", "seed": 12345, "tag": "_phi0.12", "out": "overnight/qsb_lad_Tr5_h0.0025_phi0.12"}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  origin_p Tr=5 _phi0.12       | 0.0025  | 0.683 / 0.683 | 0.750 / 0.750 | 0.629 / 0.641 | 0.022 | 1.000 5.32e-05 | 2336
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+[05:35:09] done
+[05:35:10] qsb_wave.py 0.1.0 (2026-10-30)  backend torch:cuda:0  out=overnight/qsb_lad_Tr5_h0.0025_phi0.40
+[05:35:11] [line_origin_p_h0.0025_Tr5_phi0.40] E_bound=0.127 r_access=2.44 p_need=1.57 -> Lbox=3.05 pmax=3; N=2336 dx=0.002609 pmax_grid=3.01 dt=0.004 T=105 points=41/41 backend=torch:cuda:0
+[05:35:36]     line_origin_p_h0.0025_Tr5_phi0.40 batch 1 step 2625/26250  t=10.5  mu=+0.500  elapsed 23.2s
+[05:35:42]     line_origin_p_h0.0025_Tr5_phi0.40 batch 1 t=13.14: all norms < 0.0001, stop
+[05:36:07]     line_origin_p_h0.0025_Tr5_phi0.40 batch 2 step 2625/26250  t=10.5  mu=+0.500  elapsed 22.8s
+[05:36:20]     line_origin_p_h0.0025_Tr5_phi0.40 batch 2 t=16.62: all norms < 0.0001, stop
+[05:36:45]     line_origin_p_h0.0025_Tr5_phi0.40 batch 3 step 2625/26250  t=10.5  mu=+0.500  elapsed 22.8s
+[05:37:00]     line_origin_p_h0.0025_Tr5_phi0.40 batch 3 t=17.36: all norms < 0.0001, stop
+[05:37:25]     line_origin_p_h0.0025_Tr5_phi0.40 batch 4 step 2625/26250  t=10.5  mu=+0.500  elapsed 22.8s
+[05:37:39]     line_origin_p_h0.0025_Tr5_phi0.40 batch 4 t=17.11: all norms < 0.0001, stop
+[05:38:04]     line_origin_p_h0.0025_Tr5_phi0.40 batch 5 step 2625/26250  t=10.5  mu=+0.500  elapsed 22.8s
+[05:38:14]     line_origin_p_h0.0025_Tr5_phi0.40 batch 5 t=15.13: all norms < 0.0001, stop
+[05:38:19]     line_origin_p_h0.0025_Tr5_phi0.40 batch 6 step 2625/26250  t=10.5  mu=+0.500  elapsed 4.2s
+[05:38:20]     line_origin_p_h0.0025_Tr5_phi0.40 batch 6 t=13.14: all norms < 0.0001, stop
+[05:38:36] [line_origin_p_h0.0025_Tr5_phi0.40] f_unc q/TWA = 0.634/0.634  f_allK q/TWA = 0.615/0.615  L1 = 0.023  (189s quantum, 15s classical)
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "line", "family": "origin_p", "hbar": [0.0025], "T_ramp": [5.0], "hx": [0.0], "static": false, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 0.3, "n_line": 41, "phi": 0.4, "center": [0.0, 0.0], "dE": 0.3, "Lbox": 3.0, "N": 0, "pmax": 3.0, "dt": 0.004, "W0": 0.5, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 8, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 2000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:0", "seed": 12345, "tag": "_phi0.40", "out": "overnight/qsb_lad_Tr5_h0.0025_phi0.40"}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  origin_p Tr=5 _phi0.40       | 0.0025  | 0.634 / 0.634 | 0.615 / 0.615 | 0.545 / 0.560 | 0.023 | 1.000 5.05e-05 | 2336
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "line", "family": "origin_p", "hbar": [0.0025], "T_ramp": [5.0], "hx": [0.0], "static": false, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 0.3, "n_line": 41, "phi": 0.4, "center": [0.0, 0.0], "dE": 0.3, "Lbox": 3.0, "N": 0, "pmax": 3.0, "dt": 0.004, "W0": 0.5, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 8, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 2000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:0", "seed": 12345, "tag": "_phi0.40", "out": "overnight/qsb_lad_Tr5_h0.0025_phi0.40"}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  origin_p Tr=5 _phi0.40       | 0.0025  | 0.634 / 0.634 | 0.615 / 0.615 | 0.545 / 0.560 | 0.023 | 1.000 5.05e-05 | 2336
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+[05:38:36] done
+[05:38:38] qsb_wave.py 0.1.0 (2026-10-30)  backend torch:cuda:0  out=overnight/qsb_lad_Tr10_h0.0016_phi0.3
+[05:38:38] [line_origin_p_h0.0016_Tr10_phi0.3] E_bound=0.112 r_access=2.44 p_need=1.56 -> Lbox=3.05 pmax=3; N=3840 dx=0.001587 pmax_grid=3.17 dt=0.004 T=110 points=41/41 backend=torch:cuda:0
+[05:39:36]     line_origin_p_h0.0016_Tr10_phi0.3 batch 1 step 2750/27500  t=11  mu=+0.500  elapsed 51.0s
+[05:40:12]     line_origin_p_h0.0016_Tr10_phi0.3 batch 1 t=18.85: all norms < 0.0001, stop
+[05:41:07]     line_origin_p_h0.0016_Tr10_phi0.3 batch 2 step 2750/27500  t=11  mu=+0.500  elapsed 50.0s
+[05:41:45]     line_origin_p_h0.0016_Tr10_phi0.3 batch 2 t=19.34: all norms < 0.0001, stop
+[05:42:40]     line_origin_p_h0.0016_Tr10_phi0.3 batch 3 step 2750/27500  t=11  mu=+0.500  elapsed 50.0s
+[05:43:26]     line_origin_p_h0.0016_Tr10_phi0.3 batch 3 t=21.08: all norms < 0.0001, stop
+[05:44:21]     line_origin_p_h0.0016_Tr10_phi0.3 batch 4 step 2750/27500  t=11  mu=+0.500  elapsed 49.9s
+[05:45:00]     line_origin_p_h0.0016_Tr10_phi0.3 batch 4 t=19.59: all norms < 0.0001, stop
+[05:45:55]     line_origin_p_h0.0016_Tr10_phi0.3 batch 5 step 2750/27500  t=11  mu=+0.500  elapsed 49.9s
+[05:46:24]     line_origin_p_h0.0016_Tr10_phi0.3 batch 5 t=17.36: all norms < 0.0001, stop
+[05:46:35]     line_origin_p_h0.0016_Tr10_phi0.3 batch 6 step 2750/27500  t=11  mu=+0.500  elapsed 9.1s
+[05:46:40]     line_origin_p_h0.0016_Tr10_phi0.3 batch 6 t=17.61: all norms < 0.0001, stop
+[05:46:58] [line_origin_p_h0.0016_Tr10_phi0.3] f_unc q/TWA = 0.634/0.634  f_allK q/TWA = 0.385/0.385  L1 = 0.023  (482s quantum, 17s classical)
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "line", "family": "origin_p", "hbar": [0.0016], "T_ramp": [10.0], "hx": [0.0], "static": false, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 0.3, "n_line": 41, "phi": 0.3, "center": [0.0, 0.0], "dE": 0.3, "Lbox": 3.0, "N": 3840, "pmax": 3.0, "dt": 0.004, "W0": 0.5, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 8, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 2000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:0", "seed": 12345, "tag": "_phi0.3", "out": "overnight/qsb_lad_Tr10_h0.0016_phi0.3"}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  origin_p Tr=10 _phi0.3       | 0.0016  | 0.634 / 0.634 | 0.385 / 0.385 | 0.492 / 0.508 | 0.023 | 1.000 4.97e-05 | 3840
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "line", "family": "origin_p", "hbar": [0.0016], "T_ramp": [10.0], "hx": [0.0], "static": false, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 0.3, "n_line": 41, "phi": 0.3, "center": [0.0, 0.0], "dE": 0.3, "Lbox": 3.0, "N": 3840, "pmax": 3.0, "dt": 0.004, "W0": 0.5, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 8, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 2000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:0", "seed": 12345, "tag": "_phi0.3", "out": "overnight/qsb_lad_Tr10_h0.0016_phi0.3"}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  origin_p Tr=10 _phi0.3       | 0.0016  | 0.634 / 0.634 | 0.385 / 0.385 | 0.492 / 0.508 | 0.023 | 1.000 4.97e-05 | 3840
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+[05:46:58] done
+[05:47:00] qsb_wave.py 0.1.0 (2026-10-30)  backend torch:cuda:0  out=overnight/qsb_lad_Tr10_h0.0016_phi0.12
+[05:47:01] [line_origin_p_h0.0016_Tr10_phi0.12] E_bound=0.112 r_access=2.44 p_need=1.56 -> Lbox=3.05 pmax=3; N=3840 dx=0.001587 pmax_grid=3.17 dt=0.004 T=110 points=41/41 backend=torch:cuda:0
+[05:47:58]     line_origin_p_h0.0016_Tr10_phi0.12 batch 1 step 2750/27500  t=11  mu=+0.500  elapsed 51.0s
+[05:48:36]     line_origin_p_h0.0016_Tr10_phi0.12 batch 1 t=19.34: all norms < 0.0001, stop
+[05:49:31]     line_origin_p_h0.0016_Tr10_phi0.12 batch 2 step 2750/27500  t=11  mu=+0.500  elapsed 49.9s
+[05:50:11]     line_origin_p_h0.0016_Tr10_phi0.12 batch 2 t=19.59: all norms < 0.0001, stop
+[05:51:06]     line_origin_p_h0.0016_Tr10_phi0.12 batch 3 step 2750/27500  t=11  mu=+0.500  elapsed 49.9s
+[05:51:52]     line_origin_p_h0.0016_Tr10_phi0.12 batch 3 t=21.08: all norms < 0.0001, stop
+[05:52:47]     line_origin_p_h0.0016_Tr10_phi0.12 batch 4 step 2750/27500  t=11  mu=+0.500  elapsed 49.9s
+[05:53:25]     line_origin_p_h0.0016_Tr10_phi0.12 batch 4 t=19.34: all norms < 0.0001, stop
+[05:54:20]     line_origin_p_h0.0016_Tr10_phi0.12 batch 5 step 2750/27500  t=11  mu=+0.500  elapsed 49.9s
+[05:54:31]     line_origin_p_h0.0016_Tr10_phi0.12 batch 5 t=13.39: all norms < 0.0001, stop
+[05:54:42]     line_origin_p_h0.0016_Tr10_phi0.12 batch 6 step 2750/27500  t=11  mu=+0.500  elapsed 9.1s
+[05:54:44]     line_origin_p_h0.0016_Tr10_phi0.12 batch 6 t=13.39: all norms < 0.0001, stop
+[05:55:01] [line_origin_p_h0.0016_Tr10_phi0.12] f_unc q/TWA = 0.585/0.585  f_allK q/TWA = 0.458/0.458  L1 = 0.014  (463s quantum, 17s classical)
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "line", "family": "origin_p", "hbar": [0.0016], "T_ramp": [10.0], "hx": [0.0], "static": false, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 0.3, "n_line": 41, "phi": 0.12, "center": [0.0, 0.0], "dE": 0.3, "Lbox": 3.0, "N": 3840, "pmax": 3.0, "dt": 0.004, "W0": 0.5, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 8, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 2000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:0", "seed": 12345, "tag": "_phi0.12", "out": "overnight/qsb_lad_Tr10_h0.0016_phi0.12"}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  origin_p Tr=10 _phi0.12      | 0.0016  | 0.585 / 0.585 | 0.458 / 0.458 | 0.480 / 0.488 | 0.014 | 1.000 5.45e-05 | 3840
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "line", "family": "origin_p", "hbar": [0.0016], "T_ramp": [10.0], "hx": [0.0], "static": false, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 0.3, "n_line": 41, "phi": 0.12, "center": [0.0, 0.0], "dE": 0.3, "Lbox": 3.0, "N": 3840, "pmax": 3.0, "dt": 0.004, "W0": 0.5, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 8, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 2000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:0", "seed": 12345, "tag": "_phi0.12", "out": "overnight/qsb_lad_Tr10_h0.0016_phi0.12"}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  origin_p Tr=10 _phi0.12      | 0.0016  | 0.585 / 0.585 | 0.458 / 0.458 | 0.480 / 0.488 | 0.014 | 1.000 5.45e-05 | 3840
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+[05:55:02] done
+[05:55:03] qsb_wave.py 0.1.0 (2026-10-30)  backend torch:cuda:0  out=overnight/qsb_lad_Tr10_h0.0016_phi0.40
+[05:55:04] [line_origin_p_h0.0016_Tr10_phi0.40] E_bound=0.112 r_access=2.44 p_need=1.56 -> Lbox=3.05 pmax=3; N=3840 dx=0.001587 pmax_grid=3.17 dt=0.004 T=110 points=41/41 backend=torch:cuda:0
+[05:56:01]     line_origin_p_h0.0016_Tr10_phi0.40 batch 1 step 2750/27500  t=11  mu=+0.500  elapsed 51.0s
+[05:56:37]     line_origin_p_h0.0016_Tr10_phi0.40 batch 1 t=18.85: all norms < 0.0001, stop
+[05:57:32]     line_origin_p_h0.0016_Tr10_phi0.40 batch 2 step 2750/27500  t=11  mu=+0.500  elapsed 49.9s
+[05:58:10]     line_origin_p_h0.0016_Tr10_phi0.40 batch 2 t=19.34: all norms < 0.0001, stop
+[05:59:05]     line_origin_p_h0.0016_Tr10_phi0.40 batch 3 step 2750/27500  t=11  mu=+0.500  elapsed 49.9s
+[05:59:51]     line_origin_p_h0.0016_Tr10_phi0.40 batch 3 t=21.08: all norms < 0.0001, stop
+[06:00:46]     line_origin_p_h0.0016_Tr10_phi0.40 batch 4 step 2750/27500  t=11  mu=+0.500  elapsed 49.9s
+[06:01:25]     line_origin_p_h0.0016_Tr10_phi0.40 batch 4 t=19.59: all norms < 0.0001, stop
+[06:02:20]     line_origin_p_h0.0016_Tr10_phi0.40 batch 5 step 2750/27500  t=11  mu=+0.500  elapsed 49.9s
+[06:02:55]     line_origin_p_h0.0016_Tr10_phi0.40 batch 5 t=18.6: all norms < 0.0001, stop
+[06:03:05]     line_origin_p_h0.0016_Tr10_phi0.40 batch 6 step 2750/27500  t=11  mu=+0.500  elapsed 9.1s
+[06:03:11]     line_origin_p_h0.0016_Tr10_phi0.40 batch 6 t=18.6: all norms < 0.0001, stop
+[06:03:32] [line_origin_p_h0.0016_Tr10_phi0.40] f_unc q/TWA = 0.732/0.732  f_allK q/TWA = 0.300/0.367  L1 = 0.021  (487s quantum, 20s classical)
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "line", "family": "origin_p", "hbar": [0.0016], "T_ramp": [10.0], "hx": [0.0], "static": false, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 0.3, "n_line": 41, "phi": 0.4, "center": [0.0, 0.0], "dE": 0.3, "Lbox": 3.0, "N": 3840, "pmax": 3.0, "dt": 0.004, "W0": 0.5, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 8, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 2000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:0", "seed": 12345, "tag": "_phi0.40", "out": "overnight/qsb_lad_Tr10_h0.0016_phi0.40"}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  origin_p Tr=10 _phi0.40      | 0.0016  | 0.732 / 0.732 | 0.300 / 0.367 | 0.527 / 0.544 | 0.021 | 1.000 4.77e-05 | 3840
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "line", "family": "origin_p", "hbar": [0.0016], "T_ramp": [10.0], "hx": [0.0], "static": false, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 0.3, "n_line": 41, "phi": 0.4, "center": [0.0, 0.0], "dE": 0.3, "Lbox": 3.0, "N": 3840, "pmax": 3.0, "dt": 0.004, "W0": 0.5, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 8, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 2000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:0", "seed": 12345, "tag": "_phi0.40", "out": "overnight/qsb_lad_Tr10_h0.0016_phi0.40"}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  origin_p Tr=10 _phi0.40      | 0.0016  | 0.732 / 0.732 | 0.300 / 0.367 | 0.527 / 0.544 | 0.021 | 1.000 4.77e-05 | 3840
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+[06:03:32] done
+[06:03:34] qsb_wave.py 0.1.0 (2026-10-30)  backend torch:cuda:0  out=overnight/qsb_lad_Tr15_h0.001_phi0.3
+[06:03:36] [line_origin_p_h0.001_Tr15_phi0.3] E_bound=0.0998 r_access=2.44 p_need=1.55 -> Lbox=3.04 pmax=3; N=6144 dx=0.0009904 pmax_grid=3.17 dt=0.004 T=115 points=41/41 backend=torch:cuda:0
+[06:05:39]     line_origin_p_h0.001_Tr15_phi0.3 batch 1 step 2875/28750  t=11.5  mu=+0.150  elapsed 109.9s
+[06:07:13]     line_origin_p_h0.001_Tr15_phi0.3 batch 1 t=21.58: all norms < 0.0001, stop
+[06:09:11]     line_origin_p_h0.001_Tr15_phi0.3 batch 2 step 2875/28750  t=11.5  mu=+0.150  elapsed 105.7s
+[06:10:56]     line_origin_p_h0.001_Tr15_phi0.3 batch 2 t=22.82: all norms < 0.0001, stop
+[06:12:54]     line_origin_p_h0.001_Tr15_phi0.3 batch 3 step 2875/28750  t=11.5  mu=+0.150  elapsed 105.7s
+[06:14:40]     line_origin_p_h0.001_Tr15_phi0.3 batch 3 step 5750/28750  t=23  mu=+0.500  elapsed 211.8s
+[06:15:01]     line_origin_p_h0.001_Tr15_phi0.3 batch 3 t=25.3: all norms < 0.0001, stop
+[06:16:59]     line_origin_p_h0.001_Tr15_phi0.3 batch 4 step 2875/28750  t=11.5  mu=+0.150  elapsed 105.7s
+[06:18:46]     line_origin_p_h0.001_Tr15_phi0.3 batch 4 step 5750/28750  t=23  mu=+0.500  elapsed 211.8s
+[06:18:56]     line_origin_p_h0.001_Tr15_phi0.3 batch 4 t=24.06: all norms < 0.0001, stop
+[06:20:54]     line_origin_p_h0.001_Tr15_phi0.3 batch 5 step 2875/28750  t=11.5  mu=+0.150  elapsed 105.7s
+[06:22:34]     line_origin_p_h0.001_Tr15_phi0.3 batch 5 t=22.32: all norms < 0.0001, stop
+[06:22:57]     line_origin_p_h0.001_Tr15_phi0.3 batch 6 step 2875/28750  t=11.5  mu=+0.150  elapsed 19.8s
+[06:23:11]     line_origin_p_h0.001_Tr15_phi0.3 batch 6 t=19.84: all norms < 0.0001, stop
+[06:23:32] [line_origin_p_h0.001_Tr15_phi0.3] f_unc q/TWA = 0.756/0.805  f_allK q/TWA = 0.387/0.455  L1 = 0.031  (1175s quantum, 20s classical)
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "line", "family": "origin_p", "hbar": [0.001], "T_ramp": [15.0], "hx": [0.0], "static": false, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 0.3, "n_line": 41, "phi": 0.3, "center": [0.0, 0.0], "dE": 0.3, "Lbox": 3.0, "N": 6144, "pmax": 3.0, "dt": 0.004, "W0": 0.5, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 8, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 2000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:0", "seed": 12345, "tag": "_phi0.3", "out": "overnight/qsb_lad_Tr15_h0.001_phi0.3"}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  origin_p Tr=15 _phi0.3       | 0.001   | 0.756 / 0.805 | 0.387 / 0.455 | 0.570 / 0.598 | 0.031 | 1.000 5.45e-05 | 6144
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "line", "family": "origin_p", "hbar": [0.001], "T_ramp": [15.0], "hx": [0.0], "static": false, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 0.3, "n_line": 41, "phi": 0.3, "center": [0.0, 0.0], "dE": 0.3, "Lbox": 3.0, "N": 6144, "pmax": 3.0, "dt": 0.004, "W0": 0.5, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 8, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 2000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:0", "seed": 12345, "tag": "_phi0.3", "out": "overnight/qsb_lad_Tr15_h0.001_phi0.3"}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  origin_p Tr=15 _phi0.3       | 0.001   | 0.756 / 0.805 | 0.387 / 0.455 | 0.570 / 0.598 | 0.031 | 1.000 5.45e-05 | 6144
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+[06:23:32] done
+[06:23:34] qsb_wave.py 0.1.0 (2026-10-30)  backend torch:cuda:0  out=overnight/qsb_lad_Tr15_h0.001_phi0.12
+[06:23:36] [line_origin_p_h0.001_Tr15_phi0.12] E_bound=0.0998 r_access=2.44 p_need=1.55 -> Lbox=3.04 pmax=3; N=6144 dx=0.0009904 pmax_grid=3.17 dt=0.004 T=115 points=41/41 backend=torch:cuda:0
+[06:25:38]     line_origin_p_h0.001_Tr15_phi0.12 batch 1 step 2875/28750  t=11.5  mu=+0.150  elapsed 109.2s
+[06:27:19]     line_origin_p_h0.001_Tr15_phi0.12 batch 1 t=22.32: all norms < 0.0001, stop
+[06:29:17]     line_origin_p_h0.001_Tr15_phi0.12 batch 2 step 2875/28750  t=11.5  mu=+0.150  elapsed 105.7s
+[06:31:01]     line_origin_p_h0.001_Tr15_phi0.12 batch 2 t=22.82: all norms < 0.0001, stop
+[06:32:59]     line_origin_p_h0.001_Tr15_phi0.12 batch 3 step 2875/28750  t=11.5  mu=+0.150  elapsed 105.7s
+[06:34:45]     line_origin_p_h0.001_Tr15_phi0.12 batch 3 step 5750/28750  t=23  mu=+0.500  elapsed 211.8s
+[06:35:07]     line_origin_p_h0.001_Tr15_phi0.12 batch 3 t=25.3: all norms < 0.0001, stop
+[06:37:05]     line_origin_p_h0.001_Tr15_phi0.12 batch 4 step 2875/28750  t=11.5  mu=+0.150  elapsed 105.7s
+[06:38:51]     line_origin_p_h0.001_Tr15_phi0.12 batch 4 step 5750/28750  t=23  mu=+0.500  elapsed 211.7s
+[06:39:01]     line_origin_p_h0.001_Tr15_phi0.12 batch 4 t=24.06: all norms < 0.0001, stop
+[06:40:59]     line_origin_p_h0.001_Tr15_phi0.12 batch 5 step 2875/28750  t=11.5  mu=+0.150  elapsed 105.7s
+[06:42:30]     line_origin_p_h0.001_Tr15_phi0.12 batch 5 t=21.33: all norms < 0.0001, stop
+[06:42:53]     line_origin_p_h0.001_Tr15_phi0.12 batch 6 step 2875/28750  t=11.5  mu=+0.150  elapsed 19.8s
+[06:42:59]     line_origin_p_h0.001_Tr15_phi0.12 batch 6 t=14.88: all norms < 0.0001, stop
+[06:43:19] [line_origin_p_h0.001_Tr15_phi0.12] f_unc q/TWA = 0.512/0.512  f_allK q/TWA = 0.571/0.619  L1 = 0.023  (1163s quantum, 19s classical)
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "line", "family": "origin_p", "hbar": [0.001], "T_ramp": [15.0], "hx": [0.0], "static": false, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 0.3, "n_line": 41, "phi": 0.12, "center": [0.0, 0.0], "dE": 0.3, "Lbox": 3.0, "N": 6144, "pmax": 3.0, "dt": 0.004, "W0": 0.5, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 8, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 2000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:0", "seed": 12345, "tag": "_phi0.12", "out": "overnight/qsb_lad_Tr15_h0.001_phi0.12"}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  origin_p Tr=15 _phi0.12      | 0.001   | 0.512 / 0.512 | 0.571 / 0.619 | 0.471 / 0.488 | 0.023 | 1.000 4.87e-05 | 6144
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "line", "family": "origin_p", "hbar": [0.001], "T_ramp": [15.0], "hx": [0.0], "static": false, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 0.3, "n_line": 41, "phi": 0.12, "center": [0.0, 0.0], "dE": 0.3, "Lbox": 3.0, "N": 6144, "pmax": 3.0, "dt": 0.004, "W0": 0.5, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 8, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 2000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:0", "seed": 12345, "tag": "_phi0.12", "out": "overnight/qsb_lad_Tr15_h0.001_phi0.12"}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  origin_p Tr=15 _phi0.12      | 0.001   | 0.512 / 0.512 | 0.571 / 0.619 | 0.471 / 0.488 | 0.023 | 1.000 4.87e-05 | 6144
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+[06:43:19] done
+[06:43:21] qsb_wave.py 0.1.0 (2026-10-30)  backend torch:cuda:0  out=overnight/qsb_lad_Tr15_h0.001_phi0.40
+[06:43:23] [line_origin_p_h0.001_Tr15_phi0.40] E_bound=0.0998 r_access=2.44 p_need=1.55 -> Lbox=3.04 pmax=3; N=6144 dx=0.0009904 pmax_grid=3.17 dt=0.004 T=115 points=41/41 backend=torch:cuda:0
+[06:45:25]     line_origin_p_h0.001_Tr15_phi0.40 batch 1 step 2875/28750  t=11.5  mu=+0.150  elapsed 108.6s
+[06:47:03]     line_origin_p_h0.001_Tr15_phi0.40 batch 1 t=22.07: all norms < 0.0001, stop
+[06:49:01]     line_origin_p_h0.001_Tr15_phi0.40 batch 2 step 2875/28750  t=11.5  mu=+0.150  elapsed 105.6s
+[06:50:47]     line_origin_p_h0.001_Tr15_phi0.40 batch 2 step 5750/28750  t=23  mu=+0.500  elapsed 211.6s
+[06:50:48]     line_origin_p_h0.001_Tr15_phi0.40 batch 2 t=23.06: all norms < 0.0001, stop
+[06:52:45]     line_origin_p_h0.001_Tr15_phi0.40 batch 3 step 2875/28750  t=11.5  mu=+0.150  elapsed 105.6s
+[06:54:31]     line_origin_p_h0.001_Tr15_phi0.40 batch 3 step 5750/28750  t=23  mu=+0.500  elapsed 211.6s
+[06:54:53]     line_origin_p_h0.001_Tr15_phi0.40 batch 3 t=25.3: all norms < 0.0001, stop
+[06:56:51]     line_origin_p_h0.001_Tr15_phi0.40 batch 4 step 2875/28750  t=11.5  mu=+0.150  elapsed 105.8s
+[06:58:38]     line_origin_p_h0.001_Tr15_phi0.40 batch 4 step 5750/28750  t=23  mu=+0.500  elapsed 212.1s
+[06:58:45]     line_origin_p_h0.001_Tr15_phi0.40 batch 4 t=23.81: all norms < 0.0001, stop
+[07:00:43]     line_origin_p_h0.001_Tr15_phi0.40 batch 5 step 2875/28750  t=11.5  mu=+0.150  elapsed 105.6s
+[07:02:26]     line_origin_p_h0.001_Tr15_phi0.40 batch 5 t=22.57: all norms < 0.0001, stop
+[07:02:48]     line_origin_p_h0.001_Tr15_phi0.40 batch 6 step 2875/28750  t=11.5  mu=+0.150  elapsed 19.8s
+[07:03:04]     line_origin_p_h0.001_Tr15_phi0.40 batch 6 t=20.83: all norms < 0.0001, stop
+[07:03:25] [line_origin_p_h0.001_Tr15_phi0.40] f_unc q/TWA = 0.927/0.951  f_allK q/TWA = 0.395/0.487  L1 = 0.033  (1182s quantum, 20s classical)
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "line", "family": "origin_p", "hbar": [0.001], "T_ramp": [15.0], "hx": [0.0], "static": false, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 0.3, "n_line": 41, "phi": 0.4, "center": [0.0, 0.0], "dE": 0.3, "Lbox": 3.0, "N": 6144, "pmax": 3.0, "dt": 0.004, "W0": 0.5, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 8, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 2000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:0", "seed": 12345, "tag": "_phi0.40", "out": "overnight/qsb_lad_Tr15_h0.001_phi0.40"}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  origin_p Tr=15 _phi0.40      | 0.001   | 0.927 / 0.951 | 0.395 / 0.487 | 0.693 / 0.714 | 0.033 | 1.000 5.47e-05 | 6144
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "line", "family": "origin_p", "hbar": [0.001], "T_ramp": [15.0], "hx": [0.0], "static": false, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 0.3, "n_line": 41, "phi": 0.4, "center": [0.0, 0.0], "dE": 0.3, "Lbox": 3.0, "N": 6144, "pmax": 3.0, "dt": 0.004, "W0": 0.5, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 8, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 2000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:0", "seed": 12345, "tag": "_phi0.40", "out": "overnight/qsb_lad_Tr15_h0.001_phi0.40"}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  origin_p Tr=15 _phi0.40      | 0.001   | 0.927 / 0.951 | 0.395 / 0.487 | 0.693 / 0.714 | 0.033 | 1.000 5.47e-05 | 6144
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+[07:03:25] done
+[07:03:27] qsb_wave.py 0.1.0 (2026-10-30)  backend torch:cuda:0  out=overnight/qsb_lad_Tr20_h0.0005_phi0.3
+[07:03:35] [line_origin_p_h0.0005_Tr20_phi0.3] E_bound=0.088 r_access=2.43 p_need=1.54 -> Lbox=3.03 pmax=3; N=12288 dx=0.0004938 pmax_grid=3.18 dt=0.004 T=120 points=41/41 backend=torch:cuda:0
+[07:08:16]     line_origin_p_h0.0005_Tr20_phi0.3 batch 1 step 3000/30000  t=12  mu=-0.100  elapsed 252.2s
+[07:12:24]     line_origin_p_h0.0005_Tr20_phi0.3 batch 1 step 6000/30000  t=24  mu=+0.500  elapsed 500.3s
+[07:12:31]     line_origin_p_h0.0005_Tr20_phi0.3 batch 1 t=24.3: all norms < 0.0001, stop
+[07:17:05]     line_origin_p_h0.0005_Tr20_phi0.3 batch 2 step 3000/30000  t=12  mu=-0.100  elapsed 246.3s
+[07:19:42]     line_origin_p_h0.0005_Tr20_phi0.3 batch 2 t=19.59: all norms < 0.0001, stop
+[07:24:15]     line_origin_p_h0.0005_Tr20_phi0.3 batch 3 step 3000/30000  t=12  mu=-0.100  elapsed 246.3s
+[07:26:52]     line_origin_p_h0.0005_Tr20_phi0.3 batch 3 t=19.59: all norms < 0.0001, stop
+[07:31:26]     line_origin_p_h0.0005_Tr20_phi0.3 batch 4 step 3000/30000  t=12  mu=-0.100  elapsed 246.4s
+[07:35:32]     line_origin_p_h0.0005_Tr20_phi0.3 batch 4 step 6000/30000  t=24  mu=+0.500  elapsed 493.2s
+[07:36:15]     line_origin_p_h0.0005_Tr20_phi0.3 batch 4 t=26.04: all norms < 0.0001, stop
+[07:40:48]     line_origin_p_h0.0005_Tr20_phi0.3 batch 5 step 3000/30000  t=12  mu=-0.100  elapsed 246.3s
+[07:44:55]     line_origin_p_h0.0005_Tr20_phi0.3 batch 5 step 6000/30000  t=24  mu=+0.500  elapsed 493.0s
+[07:46:49]     line_origin_p_h0.0005_Tr20_phi0.3 batch 5 t=29.51: all norms < 0.0001, stop
+[07:51:21]     line_origin_p_h0.0005_Tr20_phi0.3 batch 6 step 3000/30000  t=12  mu=-0.100  elapsed 246.2s
+[07:55:28]     line_origin_p_h0.0005_Tr20_phi0.3 batch 6 step 6000/30000  t=24  mu=+0.500  elapsed 493.1s
+[07:57:22]     line_origin_p_h0.0005_Tr20_phi0.3 batch 6 t=29.51: all norms < 0.0001, stop
+[08:01:55]     line_origin_p_h0.0005_Tr20_phi0.3 batch 7 step 3000/30000  t=12  mu=-0.100  elapsed 246.4s
+[08:06:02]     line_origin_p_h0.0005_Tr20_phi0.3 batch 7 step 6000/30000  t=24  mu=+0.500  elapsed 493.2s
+[08:07:10]     line_origin_p_h0.0005_Tr20_phi0.3 batch 7 t=27.28: all norms < 0.0001, stop
+[08:11:44]     line_origin_p_h0.0005_Tr20_phi0.3 batch 8 step 3000/30000  t=12  mu=-0.100  elapsed 246.4s
+[08:15:51]     line_origin_p_h0.0005_Tr20_phi0.3 batch 8 step 6000/30000  t=24  mu=+0.500  elapsed 493.3s
+[08:16:18]     line_origin_p_h0.0005_Tr20_phi0.3 batch 8 t=25.3: all norms < 0.0001, stop
+[08:20:51]     line_origin_p_h0.0005_Tr20_phi0.3 batch 9 step 3000/30000  t=12  mu=-0.100  elapsed 246.2s
+[08:24:58]     line_origin_p_h0.0005_Tr20_phi0.3 batch 9 step 6000/30000  t=24  mu=+0.500  elapsed 493.0s
+[08:25:31]     line_origin_p_h0.0005_Tr20_phi0.3 batch 9 t=25.54: all norms < 0.0001, stop
+[08:30:04]     line_origin_p_h0.0005_Tr20_phi0.3 batch 10 step 3000/30000  t=12  mu=-0.100  elapsed 246.2s
+[08:34:11]     line_origin_p_h0.0005_Tr20_phi0.3 batch 10 step 6000/30000  t=24  mu=+0.500  elapsed 492.9s
+[08:34:48]     line_origin_p_h0.0005_Tr20_phi0.3 batch 10 t=25.79: all norms < 0.0001, stop
+[08:36:22]     line_origin_p_h0.0005_Tr20_phi0.3 batch 11 step 3000/30000  t=12  mu=-0.100  elapsed 83.7s
+[08:37:46]     line_origin_p_h0.0005_Tr20_phi0.3 batch 11 step 6000/30000  t=24  mu=+0.500  elapsed 167.7s
+[08:37:51]     line_origin_p_h0.0005_Tr20_phi0.3 batch 11 t=24.55: all norms < 0.0001, stop
+[08:38:11] [line_origin_p_h0.0005_Tr20_phi0.3] f_unc q/TWA = 0.659/0.659  f_allK q/TWA = 0.593/0.630  L1 = 0.017  (5656s quantum, 19s classical)
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "line", "family": "origin_p", "hbar": [0.0005], "T_ramp": [20.0], "hx": [0.0], "static": false, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 0.3, "n_line": 41, "phi": 0.3, "center": [0.0, 0.0], "dE": 0.3, "Lbox": 3.0, "N": 12288, "pmax": 3.0, "dt": 0.004, "W0": 0.5, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 4, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 2000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:0", "seed": 12345, "tag": "_phi0.3", "out": "overnight/qsb_lad_Tr20_h0.0005_phi0.3"}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  origin_p Tr=20 _phi0.3       | 0.0005  | 0.659 / 0.659 | 0.593 / 0.630 | 0.529 / 0.538 | 0.017 | 1.000 4.78e-05 | 12288
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "line", "family": "origin_p", "hbar": [0.0005], "T_ramp": [20.0], "hx": [0.0], "static": false, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 0.3, "n_line": 41, "phi": 0.3, "center": [0.0, 0.0], "dE": 0.3, "Lbox": 3.0, "N": 12288, "pmax": 3.0, "dt": 0.004, "W0": 0.5, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 4, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 2000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:0", "seed": 12345, "tag": "_phi0.3", "out": "overnight/qsb_lad_Tr20_h0.0005_phi0.3"}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  origin_p Tr=20 _phi0.3       | 0.0005  | 0.659 / 0.659 | 0.593 / 0.630 | 0.529 / 0.538 | 0.017 | 1.000 4.78e-05 | 12288
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+[08:38:11] done
+[08:38:13] qsb_wave.py 0.1.0 (2026-10-30)  backend torch:cuda:0  out=overnight/qsb_lad_Tr20_h0.0005_phi0.12
+[08:38:20] [line_origin_p_h0.0005_Tr20_phi0.12] E_bound=0.088 r_access=2.43 p_need=1.54 -> Lbox=3.03 pmax=3; N=12288 dx=0.0004938 pmax_grid=3.18 dt=0.004 T=120 points=41/41 backend=torch:cuda:0
+[08:43:02]     line_origin_p_h0.0005_Tr20_phi0.12 batch 1 step 3000/30000  t=12  mu=-0.100  elapsed 251.6s
+[08:46:40]     line_origin_p_h0.0005_Tr20_phi0.12 batch 1 t=22.57: all norms < 0.0001, stop
+[08:51:14]     line_origin_p_h0.0005_Tr20_phi0.12 batch 2 step 3000/30000  t=12  mu=-0.100  elapsed 246.3s
+[08:53:25]     line_origin_p_h0.0005_Tr20_phi0.12 batch 2 t=18.35: all norms < 0.0001, stop
+[08:57:59]     line_origin_p_h0.0005_Tr20_phi0.12 batch 3 step 3000/30000  t=12  mu=-0.100  elapsed 246.3s
+[08:59:50]     line_origin_p_h0.0005_Tr20_phi0.12 batch 3 t=17.36: all norms < 0.0001, stop
+[09:04:23]     line_origin_p_h0.0005_Tr20_phi0.12 batch 4 step 3000/30000  t=12  mu=-0.100  elapsed 246.3s
+[09:08:30]     line_origin_p_h0.0005_Tr20_phi0.12 batch 4 step 6000/30000  t=24  mu=+0.500  elapsed 493.1s
+[09:09:18]     line_origin_p_h0.0005_Tr20_phi0.12 batch 4 t=26.29: all norms < 0.0001, stop
+[09:13:51]     line_origin_p_h0.0005_Tr20_phi0.12 batch 5 step 3000/30000  t=12  mu=-0.100  elapsed 246.3s
+[09:17:58]     line_origin_p_h0.0005_Tr20_phi0.12 batch 5 step 6000/30000  t=24  mu=+0.500  elapsed 493.2s
+[09:19:52]     line_origin_p_h0.0005_Tr20_phi0.12 batch 5 t=29.51: all norms < 0.0001, stop
+[09:24:24]     line_origin_p_h0.0005_Tr20_phi0.12 batch 6 step 3000/30000  t=12  mu=-0.100  elapsed 246.3s
+[09:28:31]     line_origin_p_h0.0005_Tr20_phi0.12 batch 6 step 6000/30000  t=24  mu=+0.500  elapsed 493.1s
+[09:30:25]     line_origin_p_h0.0005_Tr20_phi0.12 batch 6 t=29.51: all norms < 0.0001, stop
+[09:34:58]     line_origin_p_h0.0005_Tr20_phi0.12 batch 7 step 3000/30000  t=12  mu=-0.100  elapsed 246.3s
+[09:39:05]     line_origin_p_h0.0005_Tr20_phi0.12 batch 7 step 6000/30000  t=24  mu=+0.500  elapsed 493.2s
+[09:40:14]     line_origin_p_h0.0005_Tr20_phi0.12 batch 7 t=27.28: all norms < 0.0001, stop
+[09:44:47]     line_origin_p_h0.0005_Tr20_phi0.12 batch 8 step 3000/30000  t=12  mu=-0.100  elapsed 246.4s
+[09:48:54]     line_origin_p_h0.0005_Tr20_phi0.12 batch 8 step 6000/30000  t=24  mu=+0.500  elapsed 493.5s
+[09:49:32]     line_origin_p_h0.0005_Tr20_phi0.12 batch 8 t=25.79: all norms < 0.0001, stop
+[09:54:06]     line_origin_p_h0.0005_Tr20_phi0.12 batch 9 step 3000/30000  t=12  mu=-0.100  elapsed 246.4s
+[09:58:13]     line_origin_p_h0.0005_Tr20_phi0.12 batch 9 step 6000/30000  t=24  mu=+0.500  elapsed 493.4s
+[09:58:55]     line_origin_p_h0.0005_Tr20_phi0.12 batch 9 t=26.04: all norms < 0.0001, stop
+[10:03:29]     line_origin_p_h0.0005_Tr20_phi0.12 batch 10 step 3000/30000  t=12  mu=-0.100  elapsed 246.4s
+[10:07:36]     line_origin_p_h0.0005_Tr20_phi0.12 batch 10 step 6000/30000  t=24  mu=+0.500  elapsed 493.4s
+[10:08:13]     line_origin_p_h0.0005_Tr20_phi0.12 batch 10 t=25.79: all norms < 0.0001, stop
+[10:09:47]     line_origin_p_h0.0005_Tr20_phi0.12 batch 11 step 3000/30000  t=12  mu=-0.100  elapsed 83.7s
+[10:11:03]     line_origin_p_h0.0005_Tr20_phi0.12 batch 11 t=22.82: all norms < 0.0001, stop
+[10:11:24] [line_origin_p_h0.0005_Tr20_phi0.12] f_unc q/TWA = 0.537/0.537  f_allK q/TWA = 0.955/0.955  L1 = 0.021  (5563s quantum, 19s classical)
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "line", "family": "origin_p", "hbar": [0.0005], "T_ramp": [20.0], "hx": [0.0], "static": false, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 0.3, "n_line": 41, "phi": 0.12, "center": [0.0, 0.0], "dE": 0.3, "Lbox": 3.0, "N": 12288, "pmax": 3.0, "dt": 0.004, "W0": 0.5, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 4, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 2000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:0", "seed": 12345, "tag": "_phi0.12", "out": "overnight/qsb_lad_Tr20_h0.0005_phi0.12"}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  origin_p Tr=20 _phi0.12      | 0.0005  | 0.537 / 0.537 | 0.955 / 0.955 | 0.527 / 0.537 | 0.021 | 1.000 5.03e-05 | 12288
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "line", "family": "origin_p", "hbar": [0.0005], "T_ramp": [20.0], "hx": [0.0], "static": false, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 0.3, "n_line": 41, "phi": 0.12, "center": [0.0, 0.0], "dE": 0.3, "Lbox": 3.0, "N": 12288, "pmax": 3.0, "dt": 0.004, "W0": 0.5, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 4, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 2000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:0", "seed": 12345, "tag": "_phi0.12", "out": "overnight/qsb_lad_Tr20_h0.0005_phi0.12"}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  origin_p Tr=20 _phi0.12      | 0.0005  | 0.537 / 0.537 | 0.955 / 0.955 | 0.527 / 0.537 | 0.021 | 1.000 5.03e-05 | 12288
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+[10:11:24] done

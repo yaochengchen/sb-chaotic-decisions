@@ -1,0 +1,5 @@
+numpy>=1.24,<2.4
+scipy>=1.10
+numba>=0.59
+matplotlib>=3.7
+# CUDA-capable PyTorch is supplied by the existing GH200 environment.

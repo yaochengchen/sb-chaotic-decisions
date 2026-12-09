@@ -1,0 +1,46 @@
+{
+  "python": "3.11.17 (main, Oct 13 2026, 16:47:03) [GCC 15.3.0]",
+  "platform": "Linux-7.0.0-1019-nvidia-64k-aarch64-with-glibc2.39",
+  "machine": "aarch64",
+  "numpy": "2.3.5",
+  "scipy": "1.17.1",
+  "numba": "0.68.0",
+  "gpus": [
+    {
+      "id": 0,
+      "name": "NVIDIA GH200 144G HBM3e",
+      "memory_bytes": 153008209920,
+      "fft_error": 8.671119018262735e-16,
+      "full_propagator_numpy_max_error": 3.552713678800501e-15
+    },
+    {
+      "id": 1,
+      "name": "NVIDIA GH200 144G HBM3e",
+      "memory_bytes": 153008209920,
+      "fft_error": 9.09180472805593e-16,
+      "full_propagator_numpy_max_error": 3.552713678800501e-15
+    }
+  ],
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "numerical_checks": {
+    "control_force": "pass",
+    "radial_barrier_invariance": "pass",
+    "saddle_frequency": "pass",
+    "training_objective": "pass",
+    "checkpoint_resume": "pass",
+    "original_solver_equivalence": "pass",
+    "classical_probability": "pass",
+    "zero_sink_limit": "pass",
+    "infinite_rate_classical_limit": "pass",
+    "plan_deduplication": "pass"
+  },
+  "collection_checks": {
+    "positive_delay_fits": "pass",
+    "paired_interventions": "pass",
+    "classical_refinement": "pass",
+    "full_curve_holdouts": "pass",
+    "sampling_intervals": "pass",
+    "report_serialization": "pass"
+  }
+}

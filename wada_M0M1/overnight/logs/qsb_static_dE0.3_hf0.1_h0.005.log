@@ -1,0 +1,50 @@
+# 2026-10-30 14:50:50  /home/cyc/miniconda3_aarch64/envs/matching-cd/bin/python -u qsb_wave.py --mode line --family qline --static --dE 0.3 --L 1.0 --phi 0.3 --hbar 0.005 --device cuda:1 --out /home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_static_dE0.3_hf0.1_h0.005 --hole-frac 0.1
+[14:50:51] qsb_wave.py 0.1.0 (2026-10-30)  backend torch:cuda:1  out=/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_static_dE0.3_hf0.1_h0.005
+[14:50:51] [line_qline_static_h0.005_Tr300_dE0.3_hf0.1] E_bound=0.606 r_access=2.54 p_need=1.85 -> Lbox=3.16 pmax=3; N=1216 dx=0.005205 pmax_grid=3.02 dt=0.004 T=300 points=41/41 backend=torch:cuda:1
+[14:51:03]     line_qline_static_h0.005_Tr300_dE0.3_hf0.1 batch 1 step 7500/75000  t=30  mu=+0.500  elapsed 11.1s
+[14:51:14]     line_qline_static_h0.005_Tr300_dE0.3_hf0.1 batch 1 step 15000/75000  t=60  mu=+0.500  elapsed 22.1s
+[14:51:25]     line_qline_static_h0.005_Tr300_dE0.3_hf0.1 batch 1 step 22500/75000  t=90  mu=+0.500  elapsed 33.1s
+[14:51:36]     line_qline_static_h0.005_Tr300_dE0.3_hf0.1 batch 1 step 30000/75000  t=120  mu=+0.500  elapsed 44.1s
+[14:51:47]     line_qline_static_h0.005_Tr300_dE0.3_hf0.1 batch 1 step 37500/75000  t=150  mu=+0.500  elapsed 55.1s
+[14:51:58]     line_qline_static_h0.005_Tr300_dE0.3_hf0.1 batch 1 step 45000/75000  t=180  mu=+0.500  elapsed 66.1s
+[14:52:09]     line_qline_static_h0.005_Tr300_dE0.3_hf0.1 batch 1 step 52500/75000  t=210  mu=+0.500  elapsed 77.1s
+[14:52:20]     line_qline_static_h0.005_Tr300_dE0.3_hf0.1 batch 1 step 60000/75000  t=240  mu=+0.500  elapsed 88.1s
+[14:52:25]     line_qline_static_h0.005_Tr300_dE0.3_hf0.1 batch 1 t=252.5: all norms < 0.0001, stop
+[14:52:36]     line_qline_static_h0.005_Tr300_dE0.3_hf0.1 batch 2 step 7500/75000  t=30  mu=+0.500  elapsed 11.0s
+[14:52:47]     line_qline_static_h0.005_Tr300_dE0.3_hf0.1 batch 2 step 15000/75000  t=60  mu=+0.500  elapsed 22.0s
+[14:52:51]     line_qline_static_h0.005_Tr300_dE0.3_hf0.1 batch 2 t=68.7: all norms < 0.0001, stop
+[14:53:02]     line_qline_static_h0.005_Tr300_dE0.3_hf0.1 batch 3 step 7500/75000  t=30  mu=+0.500  elapsed 11.0s
+[14:53:13]     line_qline_static_h0.005_Tr300_dE0.3_hf0.1 batch 3 step 15000/75000  t=60  mu=+0.500  elapsed 22.0s
+[14:53:16]     line_qline_static_h0.005_Tr300_dE0.3_hf0.1 batch 3 t=68.7: all norms < 0.0001, stop
+[14:53:28]     line_qline_static_h0.005_Tr300_dE0.3_hf0.1 batch 4 step 7500/75000  t=30  mu=+0.500  elapsed 11.0s
+[14:53:30]     line_qline_static_h0.005_Tr300_dE0.3_hf0.1 batch 4 t=35.46: all norms < 0.0001, stop
+[14:53:41]     line_qline_static_h0.005_Tr300_dE0.3_hf0.1 batch 5 step 7500/75000  t=30  mu=+0.500  elapsed 11.0s
+[14:53:52]     line_qline_static_h0.005_Tr300_dE0.3_hf0.1 batch 5 step 15000/75000  t=60  mu=+0.500  elapsed 22.0s
+[14:54:01]     line_qline_static_h0.005_Tr300_dE0.3_hf0.1 batch 5 t=84.07: all norms < 0.0001, stop
+[14:54:05]     line_qline_static_h0.005_Tr300_dE0.3_hf0.1 batch 6 step 7500/75000  t=30  mu=+0.500  elapsed 4.5s
+[14:54:10]     line_qline_static_h0.005_Tr300_dE0.3_hf0.1 batch 6 step 15000/75000  t=60  mu=+0.500  elapsed 8.9s
+[14:54:13]     line_qline_static_h0.005_Tr300_dE0.3_hf0.1 batch 6 t=81.1: all norms < 0.0001, stop
+[14:54:24] [line_qline_static_h0.005_Tr300_dE0.3_hf0.1] f_unc q/TWA = 0.585/0.512  f_allK q/TWA = 0.750/0.810  L1 = 0.078  (202s quantum, 11s classical)
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "line", "family": "qline", "hbar": [0.005], "T_ramp": [10.0, 30.0, 100.0], "hx": [0.0], "static": true, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.1, "L": 1.0, "n_line": 41, "phi": 0.3, "center": [0.0, 0.0], "dE": 0.3, "Lbox": 3.0, "N": 0, "pmax": 3.0, "dt": 0.004, "W0": 0.5, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 8, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 2000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:1", "seed": 12345, "tag": "", "out": "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_static_dE0.3_hf0.1_h0.005"}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  qline static Tr=300 dE=0.3 hf=0.1 | 0.005   | 0.585 / 0.512 | 0.750 / 0.810 | 0.557 / 0.482 | 0.078 | 1.000 3.35e-05 | 1216
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "line", "family": "qline", "hbar": [0.005], "T_ramp": [10.0, 30.0, 100.0], "hx": [0.0], "static": true, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.1, "L": 1.0, "n_line": 41, "phi": 0.3, "center": [0.0, 0.0], "dE": 0.3, "Lbox": 3.0, "N": 0, "pmax": 3.0, "dt": 0.004, "W0": 0.5, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 8, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 2000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:1", "seed": 12345, "tag": "", "out": "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_static_dE0.3_hf0.1_h0.005"}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  qline static Tr=300 dE=0.3 hf=0.1 | 0.005   | 0.585 / 0.512 | 0.750 / 0.810 | 0.557 / 0.482 | 0.078 | 1.000 3.35e-05 | 1216
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+[14:54:25] done

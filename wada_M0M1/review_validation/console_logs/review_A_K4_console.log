@@ -1,0 +1,24 @@
+[01:57:30] 3 configs, 63 tasks, 6 worker processes, n = 2000
+[01:58:19]   10/63 tasks done (49s)
+[01:58:50]   20/63 tasks done (80s)
+[01:58:59]   30/63 tasks done (88s)
+[01:59:07]   40/63 tasks done (97s)
+[01:59:11]   50/63 tasks done (101s)
+[01:59:17]   60/63 tasks done (107s)
+[01:59:18]   63/63 tasks done (108s)
+[01:59:19] config gamma=0.375 T_ramp=100 dt=0.004: Lambda p50/p90 = 4.61/7.67, weyl_share = 0.962, eps* = 0.0010689638975846382, label agreement A = 1.0
+[01:59:19] config gamma=0.375 T_ramp=300 dt=0.004: Lambda p50/p90 = 6.52/10.75, weyl_share = 0.992, eps* = 4.030126962657769e-05, label agreement A = 1.0
+[01:59:19] config gamma=0.375 T_ramp=1000 dt=0.004: Lambda p50/p90 = 9.87/17.67, weyl_share = 0.999, eps* = 6.23133349180144e-08, label agreement A = 1.0
+[01:59:19] all tasks finished in 109s wall time
+jacobi_quick  ln(ell) = 0.800; training full-curve mean squared log error = None
+fit selectors: None; external calibration: True
+gamma T_ramp dt | agreeA | mu_exit | Lam50 Lam90 | I_tot weyl_share | ln eps*_meas ln eps*_pred | x50
+0.375    100 4e-03 | 1.0 | -0.051 |  4.61  7.67 |   6.03 0.962 |   -6.84   -6.85 |   0.64
+0.375    300 4e-03 | 1.0 | -0.131 |  6.52 10.75 |  10.18 0.992 |  -10.12   -9.97 |   0.60
+0.375   1000 4e-03 | 1.0 | -0.183 |  9.87 17.67 |  21.81 0.999 |  -16.59  -16.88 |   0.96
+
+A  integrator sanity: min label agreement = 1.0  (expect >= 0.99)
+B  collapse: spread of ln eps* across configs = 9.75; spread of x50 = 0.36; ratio = 0.04  (geometry explains sensitivity if ratio << 1, e.g. < 0.2)
+C  one-parameter prediction: max |ln eps*_pred - ln eps*_meas| = 0.29
+  external_calibration: 3 configs; max log error 0.286; factor 1.331
+D  attribution: see weyl_share and median mu at exit per row (decision before mu = 0 with high weyl_share = 'Weyl makes the decision, the pump sets when').

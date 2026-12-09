@@ -1,0 +1,3 @@
+T_ramp,T_hold,n,dt,U_saddle,first_hit_fraction,first_final_disagreements,first_ramp_disagreements,post_ramp_sector_switches,other_hole_visits,energy_gap_min,energy_gap_median,energy_gap_max,energy_gap_q99,below_saddle_count,margin_certified_count,max_sampled_hold_energy_error,seconds
+200.0,2000,2000,0.001,-0.007087534097654459,1.0,3,3,0,3,-1.0930880640742417,-0.9351853229805391,-0.32124787266481386,-0.5012645162592131,2000,2000,8.379551701409582e-07,29.498
+300.0,2000,2000,0.001,-0.007087534097654459,1.0,11,11,0,11,-1.0947766344381034,-0.9468989328158651,-0.3546895242685069,-0.5236414798802391,2000,2000,9.640338749505872e-07,21.146

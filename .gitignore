@@ -1,0 +1,26 @@
+# build products and caches
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.blg
+paper/*Notes.bib
+__pycache__/
+*.pyc
+
+# files of the journal submission
+paper/cover_letter.*
+paper/highlights.tex
+paper/CSF_submission.md
+paper/CSF_latex_source.zip
+
+# raw arrays: deposited on Zenodo (see README.md). The two files kept are read by make_figures.py.
+wada_M0M1/overnight/**/*.npz
+!wada_M0M1/overnight/qsb_vac_h0.01_Tr300/qsb_vac_h0.01_Tr300_hx0.npz
+!wada_M0M1/overnight/qsb_line_h0.0025_Tr10/qsb_line_origin_p_h0.0025_Tr10.npz
+wada_M0M1/night_results/jobs/
+
+# internal history and package-assembly scripts
+archive/
+tools/
+README_Paper1.md
+wada_M0M1/NIGHT_UPDATE_SHA256.json

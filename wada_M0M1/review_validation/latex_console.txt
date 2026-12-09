@@ -1,0 +1,960 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(main.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/revtex\revtex4-2.cls
+Document Class: revtex4-2 2022/06/05 4.2f (https://journals.aps.org/revtex/ for
+ documentation)
+ltxutil[2022/06/05 4.2f utilities package (portions licensed from W. E. Baxter 
+web at superscript.com)]
+ltxfront[2022/06/05 4.2f frontmatter package (AO,DPC,MD)]
+ltxgrid[2022/06/05 4.2f page grid package (portions licensed from W. E. Baxter 
+web at superscript.com)]
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/revtex\aip4-2.rtx)
+
+Class revtex4-2 Warning: No journal specified, using default cha.
+
+Using journal substyle cha.
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/revtex\aps10pt4-2.rtx)
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/textcase\textcase.sty)
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty))
+ (C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+For additional information on amsmath, use the `?' option.
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty))
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty)
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty))
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty)
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/natbib\natbib.sty)
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/revtex\revsymb4-2.sty))
+ (C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty)
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty)
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.c
+fg)
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def
+))) (C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/tools\bm.sty)
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg)
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
+) (C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty
+) (C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty)
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+)
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefine
+keys.sty)
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.s
+ty
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty)
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds
+.sty
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.s
+ty)))
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty)
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty)
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettit
+lestring.sty
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+))
+
+Package nameref Warning: The definition of \label has changed! 
+(nameref)                Check your packages! 
+(nameref)                Replacing it with the kernel definition on input line 
+149.
+
+) (C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
+)
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.s
+ty) (C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
+) (C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
+) (C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def)
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc
+.sty)))
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfil
+echeck.sty
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquec
+ounter.sty)))
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdf
+tex.def)
+
+LaTeX Warning: Unused global option(s):
+    [chaos].
+
+No file main.aux.
+
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mk
+ii
+[Loading MPS to PDF converter (version 2006.09.02).]
+)
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-b
+ase.sty
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.c
+fg)) (C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd)
+(C:\Users\10201\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd)
+
+Package natbib Warning: Citation `Goto2019SciAdv' on page 1 undefined on input 
+line 77.
+
+
+Package natbib Warning: Citation `Goto2021SciAdv' on page 1 undefined on input 
+line 77.
+
+
+Package natbib Warning: Citation `Goto2016SciRep' on page 1 undefined on input 
+line 79.
+
+
+Package natbib Warning: Citation `Goto2019JPSJ' on page 1 undefined on input li
+ne 79.
+
+
+Package natbib Warning: Citation `Puri2017npj' on page 1 undefined on input lin
+e 79.
+
+
+Package natbib Warning: Citation `Goto2019SciAdv' on page 1 undefined on input 
+line 82.
+
+
+Package natbib Warning: Citation `PdSB' on page 1 undefined on input line 84.
+
+
+Package natbib Warning: Citation `ClockdSB' on page 1 undefined on input line 8
+4.
+
+
+Package natbib Warning: Citation `KennedyYorke1991' on page 1 undefined on inpu
+t line 86.
+
+
+Package natbib Warning: Citation `Aguirre2001PRE' on page 1 undefined on input 
+line 86.
+
+
+Package natbib Warning: Citation `Aguirre2009RMP' on page 1 undefined on input 
+line 86.
+
+
+Package natbib Warning: Citation `Eisenhart1928' on page 1 undefined on input l
+ine 97.
+
+
+Package natbib Warning: Citation `Duval1985PRD' on page 1 undefined on input li
+ne 97.
+
+
+Package natbib Warning: Citation `Duval1991PRD' on page 1 undefined on input li
+ne 97.
+
+
+Package natbib Warning: Citation `Cariglia2014RMP' on page 1 undefined on input
+ line 97.
+
+
+Package natbib Warning: Citation `Rossetto2020IASCS' on page 1 undefined on inp
+ut line 99.
+
+
+Package natbib Warning: Citation `Rossetto2026Chaos' on page 1 undefined on inp
+ut line 99.
+
+
+LaTeX Warning: Reference `sec:geometry' on page 1 undefined on input line 103.
+
+
+LaTeX Warning: Reference `fig:schematic' on page 1 undefined on input line 103.
+
+
+
+Package natbib Warning: Citation `Pettini1993PRE' on page 1 undefined on input 
+line 108.
+
+
+Package natbib Warning: Citation `CerrutiSola1996PRE' on page 1 undefined on in
+put line 108.
+
+
+Package natbib Warning: Citation `Casetti1996PRE' on page 1 undefined on input 
+line 108.
+
+
+Package natbib Warning: Citation `Casetti2000PhysRep' on page 1 undefined on in
+put line 108.
+
+
+Package natbib Warning: Citation `Janosi2019Chaos' on page 1 undefined on input
+ line 109.
+
+
+Package natbib Warning: Citation `Janosi2024PhysRep' on page 1 undefined on inp
+ut line 109.
+
+
+Package natbib Warning: Citation `Su2026PRE' on page 1 undefined on input line 
+109.
+
+
+Package natbib Warning: Citation `LaiGrebogi1991IJBC' on page 1 undefined on in
+put line 110.
+
+
+Package natbib Warning: Citation `Seoane2007PRE' on page 1 undefined on input l
+ine 111.
+
+
+Package natbib Warning: Citation `Burton2023PRE' on page 1 undefined on input l
+ine 111.
+
+
+Package natbib Warning: Citation `Collins2013JCP' on page 1 undefined on input 
+line 112.
+
+[1{C:/Users/10201/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}]
+
+LaTeX Warning: Reference `sec:static' on page 2 undefined on input line 118.
+
+
+LaTeX Warning: Reference `sec:hh' on page 2 undefined on input line 120.
+
+
+LaTeX Warning: Reference `sec:ramp' on page 2 undefined on input line 121.
+
+
+LaTeX Warning: Reference `sec:jacobi' on page 2 undefined on input line 124.
+
+
+LaTeX Warning: Reference `sec:landau' on page 2 undefined on input line 126.
+
+
+LaTeX Warning: Reference `sec:bias' on page 2 undefined on input line 128.
+
+
+LaTeX Warning: Reference `sec:quantum' on page 2 undefined on input line 132.
+
+
+LaTeX Warning: Reference `sec:discussion' on page 2 undefined on input line 134
+.
+
+
+LaTeX Warning: Reference `app:multispin' on page 2 undefined on input line 134.
+
+
+
+LaTeX Warning: Reference `eq:U' on page 2 undefined on input line 142.
+
+
+LaTeX Warning: Reference `eq:U' on page 2 undefined on input line 155.
+
+
+Package natbib Warning: Citation `Eisenhart1928' on page 2 undefined on input l
+ine 166.
+
+
+Package natbib Warning: Citation `Duval1985PRD' on page 2 undefined on input li
+ne 166.
+
+
+Package natbib Warning: Citation `Duval1991PRD' on page 2 undefined on input li
+ne 166.
+
+
+LaTeX Warning: Reference `eq:ppwave' on page 2 undefined on input line 166.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 170.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 170.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 170.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 170.
+
+
+LaTeX Warning: Reference `eq:ppwave' on page 2 undefined on input line 171.
+
+
+Package natbib Warning: Citation `Rossetto2020IASCS' on page 2 undefined on inp
+ut line 179.
+
+
+Package natbib Warning: Citation `Rossetto2026Chaos' on page 2 undefined on inp
+ut line 179.
+
+[2]
+
+LaTeX Warning: Reference `eq:pred' on page 3 undefined on input line 200.
+
+
+LaTeX Warning: Reference `eq:U' on page 3 undefined on input line 201.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 223.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 223.
+
+
+Package natbib Warning: Citation `HenonHeiles1964' on page 3 undefined on input
+ line 231.
+
+
+Package natbib Warning: Citation `Aguirre2001PRE' on page 3 undefined on input 
+line 239.
+
+
+Package natbib Warning: Citation `Barrio2008EPL' on page 3 undefined on input l
+ine 239.
+
+
+Package natbib Warning: Citation `Ott1979PRL' on page 3 undefined on input line
+ 242.
+
+
+LaTeX Warning: Reference `sec:ramp' on page 3 undefined on input line 252.
+
+
+LaTeX Warning: Reference `sec:ramp' on page 3 undefined on input line 257.
+
+
+LaTeX Warning: Reference `eq:mucross' on page 3 undefined on input line 258.
+
+
+LaTeX Warning: Reference `sec:quantum' on page 3 undefined on input line 259.
+
+
+LaTeX Warning: Reference `sec:jacobi' on page 3 undefined on input line 261.
+
+
+Package natbib Warning: Citation `Daza2015SciRep' on page 3 undefined on input 
+line 269.
+
+
+Package natbib Warning: Citation `Grebogi1983PLA' on page 3 undefined on input 
+line 275.
+
+
+LaTeX Warning: Reference `tab:static' on page 3 undefined on input line 281.
+
+
+LaTeX Warning: Reference `fig:static' on page 3 undefined on input line 281.
+
+
+Package natbib Warning: Citation `Rossetto2020IASCS' on page 3 undefined on inp
+ut line 282.
+
+
+Package natbib Warning: Citation `Rossetto2026Chaos' on page 3 undefined on inp
+ut line 282.
+
+[3]
+
+LaTeX Warning: Reference `tab:holes' on page 4 undefined on input line 312.
+
+
+Package natbib Warning: Citation `Aguirre2003PRE' on page 4 undefined on input 
+line 319.
+
+
+LaTeX Warning: Reference `sec:hh' on page 4 undefined on input line 342.
+
+[4 <./figs/fig1_schematic.pdf>]
+
+Package natbib Warning: Citation `Rossetto2026Chaos' on page 5 undefined on inp
+ut line 349.
+
+
+Package natbib Warning: Citation `Rossetto2026Chaos' on page 5 undefined on inp
+ut line 349.
+
+
+LaTeX Warning: Reference `tab:ramp' on page 5 undefined on input line 359.
+
+
+LaTeX Warning: Reference `fig:ramp' on page 5 undefined on input line 359.
+
+
+Package natbib Warning: Citation `Cary1986PRA' on page 5 undefined on input lin
+e 395.
+
+
+LaTeX Warning: Reference `sec:hh' on page 5 undefined on input line 396.
+
+
+LaTeX Warning: Reference `sec:hh' on page 5 undefined on input line 417.
+
+
+LaTeX Warning: Reference `eq:law' on page 5 undefined on input line 430.
+
+
+LaTeX Warning: Reference `eq:law' on page 5 undefined on input line 437.
+
+
+LaTeX Warning: Reference `sec:landau' on page 5 undefined on input line 437.
+
+
+LaTeX Warning: Reference `eq:law' on page 5 undefined on input line 437.
+
+
+LaTeX Warning: Reference `sec:landau' on page 5 undefined on input line 437.
+
+[5]
+
+LaTeX Warning: Reference `eq:jacobi' on page 6 undefined on input line 445.
+
+
+LaTeX Warning: Reference `tab:jacobi' on page 6 undefined on input line 446.
+
+
+LaTeX Warning: Reference `fig:jacobi' on page 6 undefined on input line 450.
+
+
+LaTeX Warning: Reference `fig:jacobi' on page 6 undefined on input line 459.
+
+
+LaTeX Warning: Reference `eq:pred' on page 6 undefined on input line 461.
+
+
+LaTeX Warning: Reference `eq:law' on page 6 undefined on input line 466.
+
+
+LaTeX Warning: Reference `eq:Lambda' on page 6 undefined on input line 478.
+
+
+LaTeX Warning: Reference `sec:decision' on page 6 undefined on input line 483.
+
+
+LaTeX Warning: Reference `sec:hh' on page 6 undefined on input line 494.
+
+
+LaTeX Warning: Reference `eq:linear' on page 6 undefined on input line 498.
+
+
+Package natbib Warning: Citation `Burton2023PRE' on page 6 undefined on input l
+ine 514.
+
+[6 <./figs/fig2_static.pdf>]
+
+LaTeX Warning: Reference `eq:pred' on page 7 undefined on input line 519.
+
+
+LaTeX Warning: Reference `eq:pred' on page 7 undefined on input line 519.
+
+
+LaTeX Warning: Reference `tab:jacobi' on page 7 undefined on input line 543.
+
+
+LaTeX Warning: Reference `tab:landau' on page 7 undefined on input line 543.
+
+
+LaTeX Warning: Reference `eq:pred' on page 7 undefined on input line 543.
+
+
+LaTeX Warning: Reference `tab:jacobi' on page 7 undefined on input line 543.
+
+
+LaTeX Warning: Reference `tab:landau' on page 7 undefined on input line 543.
+
+
+LaTeX Warning: Reference `eq:pred' on page 7 undefined on input line 543.
+
+
+LaTeX Warning: Reference `sec:geometry' on page 7 undefined on input line 551.
+
+
+LaTeX Warning: Reference `tab:landau' on page 7 undefined on input line 553.
+
+
+LaTeX Warning: Reference `eq:linear' on page 7 undefined on input line 558.
+
+
+LaTeX Warning: Reference `sec:jacobi' on page 7 undefined on input line 562.
+
+
+LaTeX Warning: Reference `app:k4p6' on page 7 undefined on input line 569.
+
+[7 <./figs/fig3_ramp.pdf> <./figs/fig4_jacobi.pdf>]
+
+LaTeX Warning: Reference `tab:bias' on page 8 undefined on input line 599.
+
+
+LaTeX Warning: Reference `eq:tst' on page 8 undefined on input line 640.
+
+[8]
+
+LaTeX Warning: Reference `eq:ppwave' on page 9 undefined on input line 654.
+
+
+Package natbib Warning: Citation `Duval1985PRD' on page 9 undefined on input li
+ne 655.
+
+
+Package natbib Warning: Citation `Duval1991PRD' on page 9 undefined on input li
+ne 655.
+
+
+Package natbib Warning: Citation `Cariglia2014RMP' on page 9 undefined on input
+ line 655.
+
+
+LaTeX Warning: Reference `eq:schr' on page 9 undefined on input line 669.
+
+
+Package natbib Warning: Citation `Goto2016SciRep' on page 9 undefined on input 
+line 671.
+
+
+Package natbib Warning: Citation `Goto2019SciAdv' on page 9 undefined on input 
+line 671.
+
+
+Package natbib Warning: Citation `Chang2020PRX' on page 9 undefined on input li
+ne 673.
+
+
+LaTeX Warning: Reference `eq:schr' on page 9 undefined on input line 674.
+
+
+LaTeX Warning: Reference `eq:U' on page 9 undefined on input line 676.
+
+
+Package natbib Warning: Citation `Henderson2009NJP' on page 9 undefined on inpu
+t line 679.
+
+
+Package natbib Warning: Citation `Gauthier2016Optica' on page 9 undefined on in
+put line 679.
+
+
+Package natbib Warning: Citation `Daza2017PRA' on page 9 undefined on input lin
+e 684.
+
+
+Package natbib Warning: Citation `Daza2018chapter' on page 9 undefined on input
+ line 684.
+
+
+Package natbib Warning: Citation `Goto2021PRR' on page 9 undefined on input lin
+e 687.
+
+
+Package natbib Warning: Citation `Margiani2023PRR' on page 9 undefined on input
+ line 687.
+
+
+Package natbib Warning: Citation `Heugel2024PRE' on page 9 undefined on input l
+ine 687.
+
+
+Package natbib Warning: Citation `Ameye2025PRR' on page 9 undefined on input li
+ne 687.
+
+
+Package natbib Warning: Citation `Grimm2020Nature' on page 9 undefined on input
+ line 689.
+
+
+LaTeX Warning: Reference `sec:qnum' on page 9 undefined on input line 690.
+
+
+LaTeX Warning: Reference `eq:U' on page 9 undefined on input line 690.
+
+
+Package natbib Warning: Citation `Larkin1969' on page 9 undefined on input line
+ 694.
+
+
+Package natbib Warning: Citation `Maldacena2016' on page 9 undefined on input l
+ine 694.
+
+
+LaTeX Warning: Reference `eq:Lambda' on page 9 undefined on input line 701.
+
+
+LaTeX Warning: Reference `eq:otoc' on page 9 undefined on input line 706.
+
+[9]
+
+LaTeX Warning: Reference `eq:linear' on page 10 undefined on input line 712.
+
+
+LaTeX Warning: Reference `eq:law' on page 10 undefined on input line 712.
+
+
+LaTeX Warning: Reference `eq:Tc' on page 10 undefined on input line 718.
+
+
+LaTeX Warning: Reference `eq:law' on page 10 undefined on input line 718.
+
+
+Package natbib Warning: Citation `Goto2016SciRep' on page 10 undefined on input
+ line 721.
+
+
+Package natbib Warning: Citation `Puri2017npj' on page 10 undefined on input li
+ne 721.
+
+
+LaTeX Warning: Reference `sec:qnum' on page 10 undefined on input line 722.
+
+
+LaTeX Warning: Reference `tab:qline' on page 10 undefined on input line 723.
+
+
+LaTeX Warning: Reference `fig:quantum' on page 10 undefined on input line 724.
+
+
+Package natbib Warning: Citation `Polkovnikov2010' on page 10 undefined on inpu
+t line 740.
+
+
+Package natbib Warning: Citation `Seoane2010IJBC' on page 10 undefined on input
+ line 747.
+
+
+Package natbib Warning: Citation `KennedyYorke1991' on page 10 undefined on inp
+ut line 749.
+
+
+Package natbib Warning: Citation `Wagemakers2021DCDSB' on page 10 undefined on 
+input line 749.
+
+
+Package natbib Warning: Citation `FeitFleck1984' on page 10 undefined on input 
+line 750.
+
+
+Package natbib Warning: Citation `Joseph2016IJBC' on page 10 undefined on input
+ line 750.
+
+
+Package natbib Warning: Citation `Daza2017PRA' on page 10 undefined on input li
+ne 751.
+
+
+Package natbib Warning: Citation `Daza2018chapter' on page 10 undefined on inpu
+t line 751.
+
+
+Package natbib Warning: Citation `Lu2003PRL' on page 10 undefined on input line
+ 752.
+
+
+Package natbib Warning: Citation `Nonnenmacher2011' on page 10 undefined on inp
+ut line 752.
+
+
+LaTeX Warning: Reference `eq:tst' on page 10 undefined on input line 755.
+
+
+Package natbib Warning: Citation `Kemble1935' on page 10 undefined on input lin
+e 757.
+
+
+LaTeX Warning: Reference `eq:tst' on page 10 undefined on input line 763.
+
+
+LaTeX Warning: Reference `tab:qvac' on page 10 undefined on input line 766.
+
+
+LaTeX Warning: Reference `eq:qtst' on page 10 undefined on input line 769.
+
+
+LaTeX Warning: Reference `tab:qvac' on page 10 undefined on input line 772.
+
+
+LaTeX Warning: Reference `eq:dmu' on page 10 undefined on input line 779.
+
+
+LaTeX Warning: Reference `sec:bias' on page 10 undefined on input line 781.
+
+[10]
+
+LaTeX Warning: Reference `sec:hh' on page 11 undefined on input line 786.
+
+
+LaTeX Warning: Reference `eq:mucross' on page 11 undefined on input line 787.
+
+
+LaTeX Warning: Reference `eq:muq' on page 11 undefined on input line 796.
+
+
+LaTeX Warning: Reference `fig:quantum' on page 11 undefined on input line 800.
+
+
+LaTeX Warning: Reference `sec:hh' on page 11 undefined on input line 809.
+
+
+LaTeX Warning: Reference `eq:qtst' on page 11 undefined on input line 841.
+
+
+LaTeX Warning: Reference `eq:schr' on page 11 undefined on input line 847.
+
+
+Package natbib Warning: Citation `Feit1982' on page 11 undefined on input line 
+847.
+
+
+LaTeX Warning: Reference `tab:qvac' on page 11 undefined on input line 855.
+
+[11]
+
+LaTeX Warning: Reference `eq:dmu' on page 12 undefined on input line 882.
+
+
+LaTeX Warning: Reference `tab:qline' on page 12 undefined on input line 885.
+
+
+LaTeX Warning: Reference `eq:Tc' on page 12 undefined on input line 889.
+
+
+LaTeX Warning: Reference `tab:qladder' on page 12 undefined on input line 898.
+
+
+LaTeX Warning: Reference `fig:ladder' on page 12 undefined on input line 898.
+
+
+LaTeX Warning: Reference `sec:ramp' on page 12 undefined on input line 903.
+
+
+LaTeX Warning: Reference `tab:qladder' on page 12 undefined on input line 912.
+
+
+LaTeX Warning: Reference `tab:qladder' on page 12 undefined on input line 922.
+
+
+LaTeX Warning: Reference `tab:qladder' on page 12 undefined on input line 922.
+
+
+LaTeX Warning: Reference `tab:qstatic' on page 12 undefined on input line 926.
+
+
+LaTeX Warning: Reference `tab:qvac' on page 12 undefined on input line 934.
+
+
+LaTeX Warning: Reference `sec:quantum' on page 12 undefined on input line 935.
+
+[12]
+
+LaTeX Warning: A float is stuck (cannot be placed); try class option [floatfix]
+ on input line 937.
+
+
+Overfull \hbox (39.09166pt too wide) in alignment at lines 971--980
+ [] [] [] [] [] [] 
+
+LaTeX Warning: Reference `tab:static' on page 13 undefined on input line 988.
+
+
+LaTeX Warning: Reference `tab:holes' on page 13 undefined on input line 988.
+
+
+LaTeX Warning: Reference `tab:static' on page 13 undefined on input line 988.
+
+
+LaTeX Warning: Reference `tab:holes' on page 13 undefined on input line 988.
+
+
+LaTeX Warning: Reference `eq:dmu_est' on page 13 undefined on input line 1023.
+
+
+LaTeX Warning: Reference `eq:dmu_est' on page 13 undefined on input line 1023.
+
+
+LaTeX Warning: Reference `app:multispin' on page 13 undefined on input line 104
+4.
+
+
+Package natbib Warning: Citation `Rossetto2020IASCS' on page 13 undefined on in
+put line 1047.
+
+
+Package natbib Warning: Citation `Rossetto2026Chaos' on page 13 undefined on in
+put line 1047.
+
+
+Package natbib Warning: Citation `Janosi2019Chaos' on page 13 undefined on inpu
+t line 1048.
+
+
+Package natbib Warning: Citation `Janosi2024PhysRep' on page 13 undefined on in
+put line 1048.
+
+
+Package natbib Warning: Citation `Pettini1993PRE' on page 13 undefined on input
+ line 1050.
+
+
+Package natbib Warning: Citation `Casetti1996PRE' on page 13 undefined on input
+ line 1050.
+
+
+Package natbib Warning: Citation `Casetti2000PhysRep' on page 13 undefined on i
+nput line 1050.
+
+
+Package natbib Warning: Citation `Collins2013JCP' on page 13 undefined on input
+ line 1051.
+
+
+Package natbib Warning: Citation `Mandel1987JSP' on page 13 undefined on input 
+line 1053.
+
+
+Package natbib Warning: Citation `Baer1989SIAM' on page 13 undefined on input l
+ine 1053.
+
+
+Package natbib Warning: Citation `Neishtadt2009DCDSS' on page 13 undefined on i
+nput line 1053.
+
+
+Package natbib Warning: Citation `Maree1996SIAM' on page 13 undefined on input 
+line 1053.
+
+
+Package natbib Warning: Citation `Haberman2000Chaos' on page 13 undefined on in
+put line 1054.
+
+
+Package natbib Warning: Citation `Diminnie2002SAM' on page 13 undefined on inpu
+t line 1054.
+
+
+Package natbib Warning: Citation `Aguirre2003PRE' on page 13 undefined on input
+ line 1057.
+
+
+Package natbib Warning: Citation `Kanao2022CommPhys' on page 13 undefined on in
+put line 1058.
+
+
+Package natbib Warning: Citation `Kanao2023APEX' on page 13 undefined on input 
+line 1058.
+
+
+Package natbib Warning: Citation `Goto2021PRR' on page 13 undefined on input li
+ne 1059.
+
+
+Package natbib Warning: Citation `McMahon2016Science' on page 13 undefined on i
+nput line 1060.
+
+
+Package natbib Warning: Citation `Inagaki2016Science' on page 13 undefined on i
+nput line 1060.
+
+
+Package natbib Warning: Citation `Lu2003PRL' on page 13 undefined on input line
+ 1075.
+
+
+LaTeX Warning: Reference `app:multispin' on page 13 undefined on input line 107
+6.
+
+
+Package natbib Warning: Citation `Bartsch2008ACP' on page 13 undefined on input
+ line 1077.
+
+[13 <./figs/fig5_ladder.pdf>] [14 <./figs/fig6_quantum.pdf>]
+
+LaTeX Warning: A float is stuck (cannot be placed); try class option [floatfix]
+ on input line 1083.
+
+
+LaTeX Warning: Reference `tab:static' on page 15 undefined on input line 1087.
+
+
+LaTeX Warning: Reference `tab:ramp' on page 15 undefined on input line 1087.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 1095.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 1095.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 1095.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 1095.
+
+
+LaTeX Warning: Reference `eq:linear' on page 15 undefined on input line 1097.
+
+[15]
+No file main.bbl.
+
+Package natbib Warning: There were undefined citations.
+
+[16] (main.aux)
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+
+Package rerunfilecheck Warning: File `main.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+ )
+(see the transcript file for additional information)<C:/Users/10201/AppData/Loc
+al/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx10.pfb><C:/Users/10201/Ap
+pData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx7.pfb><C:/Users/
+10201/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx9.pfb><C
+:/Users/10201/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex
+10.pfb><C:/Users/10201/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfont
+s/cmextra/cmex9.pfb><C:/Users/10201/AppData/Local/Programs/MiKTeX/fonts/type1/p
+ublic/amsfonts/cm/cmmi10.pfb><C:/Users/10201/AppData/Local/Programs/MiKTeX/font
+s/type1/public/amsfonts/cm/cmmi5.pfb><C:/Users/10201/AppData/Local/Programs/MiK
+TeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/10201/AppData/Local/Prog
+rams/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Users/10201/AppData/Lo
+cal/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi9.pfb><C:/Users/10201/Ap
+pData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmib10.pfb><C:/User
+s/10201/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cmextra/cmmib
+9.pfb><C:/Users/10201/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts
+/cm/cmr10.pfb><C:/Users/10201/AppData/Local/Programs/MiKTeX/fonts/type1/public/
+amsfonts/cm/cmr5.pfb><C:/Users/10201/AppData/Local/Programs/MiKTeX/fonts/type1/
+public/amsfonts/cm/cmr6.pfb><C:/Users/10201/AppData/Local/Programs/MiKTeX/fonts
+/type1/public/amsfonts/cm/cmr7.pfb><C:/Users/10201/AppData/Local/Programs/MiKTe
+X/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/10201/AppData/Local/Program
+s/MiKTeX/fonts/type1/public/amsfonts/cm/cmr9.pfb><C:/Users/10201/AppData/Local/
+Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmss10.pfb><C:/Users/10201/AppDa
+ta/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmssbx10.pfb><C:/Users/
+10201/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><
+C:/Users/10201/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cms
+y6.pfb><C:/Users/10201/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfont
+s/cm/cmsy7.pfb><C:/Users/10201/AppData/Local/Programs/MiKTeX/fonts/type1/public
+/amsfonts/cm/cmsy9.pfb><C:/Users/10201/AppData/Local/Programs/MiKTeX/fonts/type
+1/public/amsfonts/cm/cmti10.pfb><C:/Users/10201/AppData/Local/Programs/MiKTeX/f
+onts/type1/public/amsfonts/cm/cmti9.pfb><C:/Users/10201/AppData/Local/Programs/
+MiKTeX/fonts/type1/public/amsfonts/cm/cmtt10.pfb><C:/Users/10201/AppData/Local/
+Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msam10.pfb><C:/Users/10201/
+AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm10.pfb><C
+:/Users/10201/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols
+/msbm7.pfb>
+Output written on main.pdf (16 pages, 1094835 bytes).
+Transcript written on main.log.
+pdflatex: major issue: So far, you have not checked for MiKTeX updates.

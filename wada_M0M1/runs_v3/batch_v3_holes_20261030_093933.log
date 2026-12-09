@@ -1,0 +1,322 @@
+
+### /home/cyc/miniconda3_aarch64/envs/matching-cd/bin/python /home/cyc/software/garbage_papers/geodesic/wada_M0M1/wada_sb.py --model m1 --K 3 --kappa 1 --mu 0.5 --dE 0.3 --family qplane --L 2.7 --res 600 --hole-frac 0.1 --T 1000 --analysis-hole-frac 0.45 --tag v3_m1_dE0.3_hf0.1_mask0.45 --feps-samples 100000 --backend torch --device cuda:0 --out runs_v3
+[09:39:34] run v3_m1_dE0.3_hf0.1_mask0.45  v0.3.0 (2026-10-30)  backend=torch:cuda:0  E=0.32147244544375303  T=1000.0  dt=0.004
+[09:39:34]   (final) minima=3  U_min=-1.1023  U_saddle=-0.0070875  hole radii=['0.166', '0.166', '0.166']
+[09:39:35]   analysis mask: hole_frac 0.45, radii=['0.746', '0.746', '0.746']
+[09:39:35]   grid 600x600: 100776 valid initial conditions
+[09:39:50]     step 25000/250000  t=100  active=832/100776  elapsed=14.8s
+[09:40:02]     step 50000/250000  t=200  active=524/100776  elapsed=26.4s
+[09:40:13]     step 75000/250000  t=300  active=468/100776  elapsed=37.9s
+[09:40:24]     step 100000/250000  t=400  active=463/100776  elapsed=49.2s
+[09:40:36]     step 125000/250000  t=500  active=462/100776  elapsed=60.5s
+[09:40:47]     step 150000/250000  t=600  active=462/100776  elapsed=71.8s
+[09:40:58]     step 175000/250000  t=700  active=462/100776  elapsed=83.2s
+[09:41:10]     step 200000/250000  t=800  active=462/100776  elapsed=94.6s
+[09:41:21]     step 225000/250000  t=900  active=462/100776  elapsed=105.9s
+[09:41:32]     step 250000/250000  t=1e+03  active=462/100776  elapsed=117.2s
+[09:41:32]   grid done in 117.6s
+[09:41:33]   basin entropy
+[09:41:33]   merging-type boundary coincidence
+[09:41:33]   Wada grid test
+[09:41:38]     Wada grid q=1: new points=1057, promoted=77, W=0.6460
+[09:41:45]     Wada grid q=2: new points=1534, promoted=42, W=0.6880
+[09:41:54]     Wada grid q=3: new points=2620, promoted=35, W=0.7230
+[09:42:05]     Wada grid q=4: new points=4616, promoted=16, W=0.7390
+[09:42:14]     Wada grid q=5: new points=8736, promoted=11, W=0.7500
+[09:42:25]     Wada grid q=6: new points=17056, promoted=5, W=0.7550
+[09:42:38]     Wada grid q=7: new points=33792, promoted=7, W=0.7620
+[09:42:42]     Wada grid q=8: new points=65920, promoted=0, W=0.7620
+[09:42:46]     Wada grid q=9: new points=131840, promoted=0, W=0.7620
+[09:42:50]     Wada grid q=10: new points=263680, promoted=2, W=0.7640
+[09:42:54]     Wada grid q=11: new points=524288, promoted=0, W=0.7640
+[09:42:54]     Wada grid: re-checking 195 promotion points with dt/2
+[09:43:02]     Wada grid: W_verified(dt/2) = 0.7580  (confirmed fraction 0.9692307692307692)
+[09:43:02]     Wada grid: DOP853 on 100 promotion points
+[09:43:03]   uncertainty f(eps)
+[09:47:01]     f(eps): eps=1.00e-07  f=0.0004  pairs=47848
+[09:49:00]     f(eps): eps=3.16e-07  f=0.0006  pairs=47848
+[09:50:58]     f(eps): eps=1.00e-06  f=0.0013  pairs=47848
+[09:52:57]     f(eps): eps=3.16e-06  f=0.0023  pairs=47848
+[09:54:55]     f(eps): eps=1.00e-05  f=0.0038  pairs=47848
+[09:56:54]     f(eps): eps=3.16e-05  f=0.0070  pairs=47847
+[09:58:52]     f(eps): eps=1.00e-04  f=0.0122  pairs=47844
+[10:00:52]     f(eps): eps=3.16e-04  f=0.0194  pairs=47837
+[10:02:50]     f(eps): eps=1.00e-03  f=0.0350  pairs=47803
+[10:04:49]     f(eps): eps=3.16e-03  f=0.0585  pairs=47711
+[10:06:49]     f(eps): eps=1.00e-02  f=0.0974  pairs=47459
+[10:08:48]     f(eps): eps=3.16e-02  f=0.1561  pairs=46527
+[10:10:47]     f(eps): eps=1.00e-01  f=0.2617  pairs=44021
+[10:10:47]   verification: dt/2
+[10:12:26]   verification: energy drift
+[10:13:20]   verification: DOP853
+[10:13:21] done v3_m1_dE0.3_hf0.1_mask0.45 in 2027.8s -> runs_v3/v3_m1_dE0.3_hf0.1_mask0.45_metrics.json
+[10:13:21]   NOTE: 0.518 of valid ICs start inside a hole (excluded=True)
+
+### /home/cyc/miniconda3_aarch64/envs/matching-cd/bin/python /home/cyc/software/garbage_papers/geodesic/wada_M0M1/wada_sb.py --model m1 --K 3 --kappa 1 --mu 0.5 --dE 0.3 --family qplane --L 2.7 --res 600 --hole-frac 0.15 --T 1000 --analysis-hole-frac 0.45 --tag v3_m1_dE0.3_hf0.15_mask0.45 --feps-samples 100000 --backend torch --device cuda:0 --out runs_v3
+[10:13:23] run v3_m1_dE0.3_hf0.15_mask0.45  v0.3.0 (2026-10-30)  backend=torch:cuda:0  E=0.32147244544375303  T=1000.0  dt=0.004
+[10:13:23]   (final) minima=3  U_min=-1.1023  U_saddle=-0.0070875  hole radii=['0.249', '0.249', '0.249']
+[10:13:23]   analysis mask: hole_frac 0.45, radii=['0.746', '0.746', '0.746']
+[10:13:23]   grid 600x600: 100776 valid initial conditions
+[10:13:39]     step 25000/250000  t=100  active=125/100776  elapsed=15.0s
+[10:13:52]     step 50000/250000  t=200  active=17/100776  elapsed=27.8s
+[10:14:04]     step 75000/250000  t=300  active=3/100776  elapsed=40.5s
+[10:14:17]     step 100000/250000  t=400  active=1/100776  elapsed=53.2s
+[10:14:18]   grid done in 54.6s
+[10:14:18]   basin entropy
+[10:14:18]   merging-type boundary coincidence
+[10:14:18]   Wada grid test
+[10:14:23]     Wada grid q=1: new points=1293, promoted=98, W=0.5850
+[10:14:29]     Wada grid q=2: new points=1848, promoted=95, W=0.6800
+[10:14:37]     Wada grid q=3: new points=2680, promoted=45, W=0.7250
+[10:14:45]     Wada grid q=4: new points=4560, promoted=39, W=0.7640
+[10:14:52]     Wada grid q=5: new points=7888, promoted=30, W=0.7940
+[10:15:02]     Wada grid q=6: new points=14176, promoted=13, W=0.8070
+[10:15:08]     Wada grid q=7: new points=27072, promoted=5, W=0.8120
+[10:15:13]     Wada grid q=8: new points=53120, promoted=2, W=0.8140
+[10:15:17]     Wada grid q=9: new points=105728, promoted=0, W=0.8140
+[10:15:22]     Wada grid q=10: new points=211456, promoted=2, W=0.8160
+[10:15:25]     Wada grid q=11: new points=413696, promoted=0, W=0.8160
+[10:15:25]     Wada grid: re-checking 329 promotion points with dt/2
+[10:15:37]     Wada grid: W_verified(dt/2) = 0.8100  (confirmed fraction 0.9817629179331308)
+[10:15:37]     Wada grid: DOP853 on 100 promotion points
+[10:15:38]   uncertainty f(eps)
+[10:17:13]     f(eps): eps=1.00e-07  f=0.0002  pairs=47846
+[10:18:02]     f(eps): eps=3.16e-07  f=0.0003  pairs=47846
+[10:18:50]     f(eps): eps=1.00e-06  f=0.0007  pairs=47846
+[10:19:38]     f(eps): eps=3.16e-06  f=0.0011  pairs=47846
+[10:20:23]     f(eps): eps=1.00e-05  f=0.0019  pairs=47846
+[10:21:42]     f(eps): eps=3.16e-05  f=0.0033  pairs=47846
+[10:22:40]     f(eps): eps=1.00e-04  f=0.0062  pairs=47845
+[10:23:20]     f(eps): eps=3.16e-04  f=0.0107  pairs=47831
+[10:24:04]     f(eps): eps=1.00e-03  f=0.0192  pairs=47802
+[10:25:00]     f(eps): eps=3.16e-03  f=0.0339  pairs=47728
+[10:25:46]     f(eps): eps=1.00e-02  f=0.0588  pairs=47478
+[10:26:38]     f(eps): eps=3.16e-02  f=0.0995  pairs=46567
+[10:27:28]     f(eps): eps=1.00e-01  f=0.1697  pairs=44026
+[10:27:28]   verification: dt/2
+[10:29:08]   verification: energy drift
+[10:30:02]   verification: DOP853
+[10:30:03] done v3_m1_dE0.3_hf0.15_mask0.45 in 1001.2s -> runs_v3/v3_m1_dE0.3_hf0.15_mask0.45_metrics.json
+[10:30:03]   NOTE: 0.518 of valid ICs start inside a hole (excluded=True)
+
+### /home/cyc/miniconda3_aarch64/envs/matching-cd/bin/python /home/cyc/software/garbage_papers/geodesic/wada_M0M1/wada_sb.py --model m1 --K 3 --kappa 1 --mu 0.5 --dE 0.3 --family qplane --L 2.7 --res 600 --hole-frac 0.2 --T 1000 --analysis-hole-frac 0.45 --tag v3_m1_dE0.3_hf0.2_mask0.45 --feps-samples 100000 --backend torch --device cuda:0 --out runs_v3
+[10:30:05] run v3_m1_dE0.3_hf0.2_mask0.45  v0.3.0 (2026-10-30)  backend=torch:cuda:0  E=0.32147244544375303  T=1000.0  dt=0.004
+[10:30:05]   (final) minima=3  U_min=-1.1023  U_saddle=-0.0070875  hole radii=['0.332', '0.332', '0.332']
+[10:30:05]   analysis mask: hole_frac 0.45, radii=['0.746', '0.746', '0.746']
+[10:30:05]   grid 600x600: 100776 valid initial conditions
+[10:30:08]   grid done in 3.4s
+[10:30:09]   basin entropy
+[10:30:09]   merging-type boundary coincidence
+[10:30:09]   Wada grid test
+[10:30:12]     Wada grid q=1: new points=1233, promoted=116, W=0.5200
+[10:30:14]     Wada grid q=2: new points=1732, promoted=110, W=0.6300
+[10:30:17]     Wada grid q=3: new points=2404, promoted=91, W=0.7210
+[10:30:20]     Wada grid q=4: new points=3368, promoted=74, W=0.7950
+[10:30:22]     Wada grid q=5: new points=4880, promoted=50, W=0.8450
+[10:30:25]     Wada grid q=6: new points=7552, promoted=33, W=0.8780
+[10:30:28]     Wada grid q=7: new points=12864, promoted=10, W=0.8880
+[10:30:31]     Wada grid q=8: new points=23040, promoted=5, W=0.8930
+[10:30:33]     Wada grid q=9: new points=44800, promoted=5, W=0.8980
+[10:30:36]     Wada grid q=10: new points=87040, promoted=0, W=0.8980
+[10:30:38]     Wada grid q=11: new points=174080, promoted=0, W=0.8980
+[10:30:38]     Wada grid: re-checking 494 promotion points with dt/2
+[10:30:43]     Wada grid: W_verified(dt/2) = 0.8960  (confirmed fraction 0.9959514170040485)
+[10:30:43]     Wada grid: DOP853 on 100 promotion points
+[10:30:44]   uncertainty f(eps)
+[10:30:51]     f(eps): eps=1.00e-07  f=0.0000  pairs=47846
+[10:30:54]     f(eps): eps=3.16e-07  f=0.0000  pairs=47846
+[10:30:58]     f(eps): eps=1.00e-06  f=0.0000  pairs=47846
+[10:31:01]     f(eps): eps=3.16e-06  f=0.0001  pairs=47846
+[10:31:05]     f(eps): eps=1.00e-05  f=0.0002  pairs=47846
+[10:31:08]     f(eps): eps=3.16e-05  f=0.0004  pairs=47846
+[10:31:12]     f(eps): eps=1.00e-04  f=0.0011  pairs=47845
+[10:31:16]     f(eps): eps=3.16e-04  f=0.0025  pairs=47831
+[10:31:19]     f(eps): eps=1.00e-03  f=0.0056  pairs=47802
+[10:31:23]     f(eps): eps=3.16e-03  f=0.0109  pairs=47728
+[10:31:26]     f(eps): eps=1.00e-02  f=0.0233  pairs=47478
+[10:31:29]     f(eps): eps=3.16e-02  f=0.0557  pairs=46567
+[10:31:33]     f(eps): eps=1.00e-01  f=0.1324  pairs=44026
+[10:31:33]   verification: dt/2
+[10:31:38]   verification: energy drift
+[10:31:41]   verification: DOP853
+[10:31:42] done v3_m1_dE0.3_hf0.2_mask0.45 in 98.6s -> runs_v3/v3_m1_dE0.3_hf0.2_mask0.45_metrics.json
+[10:31:42]   NOTE: 0.518 of valid ICs start inside a hole (excluded=True)
+
+### /home/cyc/miniconda3_aarch64/envs/matching-cd/bin/python /home/cyc/software/garbage_papers/geodesic/wada_M0M1/wada_sb.py --model m1 --K 3 --kappa 1 --mu 0.5 --dE 0.3 --family qplane --L 2.7 --res 600 --hole-frac 0.3 --T 1000 --analysis-hole-frac 0.45 --tag v3_m1_dE0.3_hf0.3_mask0.45 --feps-samples 100000 --backend torch --device cuda:0 --out runs_v3
+[10:31:44] run v3_m1_dE0.3_hf0.3_mask0.45  v0.3.0 (2026-10-30)  backend=torch:cuda:0  E=0.32147244544375303  T=1000.0  dt=0.004
+[10:31:44]   (final) minima=3  U_min=-1.1023  U_saddle=-0.0070875  hole radii=['0.497', '0.497', '0.497']
+[10:31:44]   analysis mask: hole_frac 0.45, radii=['0.746', '0.746', '0.746']
+[10:31:44]   grid 600x600: 100776 valid initial conditions
+[10:31:47]   grid done in 2.8s
+[10:31:47]   basin entropy
+[10:31:47]   merging-type boundary coincidence
+[10:31:47]   Wada grid test
+[10:31:49]     Wada grid q=1: new points=1158, promoted=127, W=0.5580
+[10:31:51]     Wada grid q=2: new points=1520, promoted=133, W=0.6910
+[10:31:53]     Wada grid q=3: new points=1808, promoted=91, W=0.7820
+[10:31:55]     Wada grid q=4: new points=2288, promoted=85, W=0.8670
+[10:31:57]     Wada grid q=5: new points=2512, promoted=65, W=0.9320
+[10:31:59]     Wada grid q=6: new points=2432, promoted=34, W=0.9660
+[10:32:01]     Wada grid q=7: new points=2496, promoted=18, W=0.9840
+[10:32:03]     Wada grid q=8: new points=2048, promoted=5, W=0.9890
+[10:32:05]     Wada grid q=9: new points=2816, promoted=6, W=0.9950
+[10:32:06]     Wada grid q=10: new points=2560, promoted=4, W=0.9990
+[10:32:08]     Wada grid q=11: new points=1024, promoted=1, W=1.0000
+[10:32:08]     Wada grid: re-checking 569 promotion points with dt/2
+[10:32:11]     Wada grid: W_verified(dt/2) = 1.0000  (confirmed fraction 1.0)
+[10:32:11]     Wada grid: DOP853 on 100 promotion points
+[10:32:12]   uncertainty f(eps)
+[10:32:17]     f(eps): eps=1.00e-07  f=0.0000  pairs=47846
+[10:32:19]     f(eps): eps=3.16e-07  f=0.0000  pairs=47846
+[10:32:22]     f(eps): eps=1.00e-06  f=0.0000  pairs=47846
+[10:32:24]     f(eps): eps=3.16e-06  f=0.0001  pairs=47846
+[10:32:27]     f(eps): eps=1.00e-05  f=0.0001  pairs=47846
+[10:32:29]     f(eps): eps=3.16e-05  f=0.0002  pairs=47846
+[10:32:31]     f(eps): eps=1.00e-04  f=0.0007  pairs=47845
+[10:32:33]     f(eps): eps=3.16e-04  f=0.0017  pairs=47831
+[10:32:36]     f(eps): eps=1.00e-03  f=0.0041  pairs=47802
+[10:32:38]     f(eps): eps=3.16e-03  f=0.0092  pairs=47728
+[10:32:41]     f(eps): eps=1.00e-02  f=0.0215  pairs=47478
+[10:32:43]     f(eps): eps=3.16e-02  f=0.0541  pairs=46567
+[10:32:45]     f(eps): eps=1.00e-01  f=0.1318  pairs=44026
+[10:32:45]   verification: dt/2
+[10:32:50]   verification: energy drift
+[10:32:52]   verification: DOP853
+[10:32:53] done v3_m1_dE0.3_hf0.3_mask0.45 in 70.2s -> runs_v3/v3_m1_dE0.3_hf0.3_mask0.45_metrics.json
+[10:32:53]   NOTE: 0.518 of valid ICs start inside a hole (excluded=True)
+
+### /home/cyc/miniconda3_aarch64/envs/matching-cd/bin/python /home/cyc/software/garbage_papers/geodesic/wada_M0M1/wada_sb.py --model m1 --K 3 --kappa 1 --mu 0.5 --dE 0.3 --family qplane --L 2.7 --res 600 --hole-frac 0.45 --T 1000 --analysis-hole-frac 0.45 --tag v3_m1_dE0.3_hf0.45_mask0.45 --feps-samples 100000 --backend torch --device cuda:0 --out runs_v3
+[10:32:54] run v3_m1_dE0.3_hf0.45_mask0.45  v0.3.0 (2026-10-30)  backend=torch:cuda:0  E=0.32147244544375303  T=1000.0  dt=0.004
+[10:32:54]   (final) minima=3  U_min=-1.1023  U_saddle=-0.0070875  hole radii=['0.746', '0.746', '0.746']
+[10:32:55]   analysis mask: hole_frac 0.45, radii=['0.746', '0.746', '0.746']
+[10:32:55]   grid 600x600: 100776 valid initial conditions
+[10:32:58]   grid done in 3.0s
+[10:32:58]   basin entropy
+[10:32:58]   merging-type boundary coincidence
+[10:32:58]   Wada grid test
+[10:33:00]     Wada grid q=1: new points=1158, promoted=127, W=0.5580
+[10:33:02]     Wada grid q=2: new points=1520, promoted=133, W=0.6910
+[10:33:04]     Wada grid q=3: new points=1808, promoted=91, W=0.7820
+[10:33:07]     Wada grid q=4: new points=2288, promoted=85, W=0.8670
+[10:33:09]     Wada grid q=5: new points=2512, promoted=65, W=0.9320
+[10:33:11]     Wada grid q=6: new points=2432, promoted=34, W=0.9660
+[10:33:13]     Wada grid q=7: new points=2496, promoted=18, W=0.9840
+[10:33:14]     Wada grid q=8: new points=2048, promoted=5, W=0.9890
+[10:33:16]     Wada grid q=9: new points=2816, promoted=6, W=0.9950
+[10:33:18]     Wada grid q=10: new points=2560, promoted=4, W=0.9990
+[10:33:20]     Wada grid q=11: new points=1024, promoted=1, W=1.0000
+[10:33:20]     Wada grid: re-checking 569 promotion points with dt/2
+[10:33:23]     Wada grid: W_verified(dt/2) = 1.0000  (confirmed fraction 1.0)
+[10:33:23]     Wada grid: DOP853 on 100 promotion points
+[10:33:24]   uncertainty f(eps)
+[10:33:29]     f(eps): eps=1.00e-07  f=0.0000  pairs=47846
+[10:33:32]     f(eps): eps=3.16e-07  f=0.0000  pairs=47846
+[10:33:34]     f(eps): eps=1.00e-06  f=0.0000  pairs=47846
+[10:33:37]     f(eps): eps=3.16e-06  f=0.0001  pairs=47846
+[10:33:39]     f(eps): eps=1.00e-05  f=0.0001  pairs=47846
+[10:33:41]     f(eps): eps=3.16e-05  f=0.0002  pairs=47846
+[10:33:44]     f(eps): eps=1.00e-04  f=0.0007  pairs=47845
+[10:33:46]     f(eps): eps=3.16e-04  f=0.0017  pairs=47831
+[10:33:49]     f(eps): eps=1.00e-03  f=0.0041  pairs=47802
+[10:33:51]     f(eps): eps=3.16e-03  f=0.0092  pairs=47728
+[10:33:54]     f(eps): eps=1.00e-02  f=0.0215  pairs=47478
+[10:33:56]     f(eps): eps=3.16e-02  f=0.0541  pairs=46567
+[10:33:58]     f(eps): eps=1.00e-01  f=0.1318  pairs=44026
+[10:33:58]   verification: dt/2
+[10:34:03]   verification: energy drift
+[10:34:06]   verification: DOP853
+[10:34:06] done v3_m1_dE0.3_hf0.45_mask0.45 in 72.6s -> runs_v3/v3_m1_dE0.3_hf0.45_mask0.45_metrics.json
+[10:34:06]   NOTE: 0.518 of valid ICs start inside a hole (excluded=True)
+
+### /home/cyc/miniconda3_aarch64/envs/matching-cd/bin/python /home/cyc/software/garbage_papers/geodesic/wada_M0M1/wada_sb.py --model m1 --K 3 --kappa 1 --mu 0.5 --dE 0.3 --family qplane --L 2.7 --res 600 --hole-frac 0.1 --T 1000 --tag v3_m1_dE0.3_hf0.1_nomask --feps-samples 100000 --backend torch --device cuda:0 --out runs_v3
+[10:34:08] run v3_m1_dE0.3_hf0.1_nomask  v0.3.0 (2026-10-30)  backend=torch:cuda:0  E=0.32147244544375303  T=1000.0  dt=0.004
+[10:34:08]   (final) minima=3  U_min=-1.1023  U_saddle=-0.0070875  hole radii=['0.166', '0.166', '0.166']
+[10:34:08]   grid 600x600: 100776 valid initial conditions
+[10:34:23]     step 25000/250000  t=100  active=832/100776  elapsed=15.0s
+[10:34:35]     step 50000/250000  t=200  active=524/100776  elapsed=26.9s
+[10:34:47]     step 75000/250000  t=300  active=468/100776  elapsed=38.5s
+[10:34:58]     step 100000/250000  t=400  active=463/100776  elapsed=50.0s
+[10:35:10]     step 125000/250000  t=500  active=462/100776  elapsed=61.5s
+[10:35:22]     step 150000/250000  t=600  active=462/100776  elapsed=73.1s
+[10:35:33]     step 175000/250000  t=700  active=462/100776  elapsed=84.7s
+[10:35:45]     step 200000/250000  t=800  active=462/100776  elapsed=96.2s
+[10:35:56]     step 225000/250000  t=900  active=462/100776  elapsed=107.8s
+[10:36:08]     step 250000/250000  t=1e+03  active=462/100776  elapsed=119.3s
+[10:36:08]   grid done in 119.7s
+[10:36:08]   basin entropy
+[10:36:08]   merging-type boundary coincidence
+[10:36:08]   Wada grid test
+[10:36:14]     Wada grid q=1: new points=1114, promoted=76, W=0.6230
+[10:36:22]     Wada grid q=2: new points=1656, promoted=56, W=0.6790
+[10:36:29]     Wada grid q=3: new points=2720, promoted=57, W=0.7360
+[10:36:41]     Wada grid q=4: new points=4328, promoted=22, W=0.7580
+[10:36:50]     Wada grid q=5: new points=8032, promoted=9, W=0.7670
+[10:37:02]     Wada grid q=6: new points=15616, promoted=1, W=0.7680
+[10:37:15]     Wada grid q=7: new points=31168, promoted=3, W=0.7710
+[10:37:28]     Wada grid q=8: new points=61440, promoted=0, W=0.7710
+[10:37:48]     Wada grid q=9: new points=122880, promoted=1, W=0.7720
+[10:37:52]     Wada grid q=10: new points=245248, promoted=0, W=0.7720
+[10:37:57]     Wada grid q=11: new points=490496, promoted=0, W=0.7720
+[10:37:57]     Wada grid: re-checking 225 promotion points with dt/2
+[10:38:15]     Wada grid: W_verified(dt/2) = 0.7580  (confirmed fraction 0.9377777777777778)
+[10:38:15]     Wada grid: DOP853 on 100 promotion points
+[10:38:16]   uncertainty f(eps)
+[10:42:20]     f(eps): eps=1.00e-07  f=0.0003  pairs=96316
+[10:44:21]     f(eps): eps=3.16e-07  f=0.0004  pairs=96316
+[10:46:23]     f(eps): eps=1.00e-06  f=0.0008  pairs=96316
+[10:48:24]     f(eps): eps=3.16e-06  f=0.0016  pairs=96315
+[10:50:26]     f(eps): eps=1.00e-05  f=0.0025  pairs=96315
+[10:52:27]     f(eps): eps=3.16e-05  f=0.0046  pairs=96314
+[10:54:28]     f(eps): eps=1.00e-04  f=0.0080  pairs=96311
+[10:56:30]     f(eps): eps=3.16e-04  f=0.0134  pairs=96294
+[10:58:31]     f(eps): eps=1.00e-03  f=0.0244  pairs=96239
+[11:00:32]     f(eps): eps=3.16e-03  f=0.0410  pairs=96090
+[11:02:34]     f(eps): eps=1.00e-02  f=0.0689  pairs=95651
+[11:04:35]     f(eps): eps=3.16e-02  f=0.1094  pairs=94090
+[11:06:36]     f(eps): eps=1.00e-01  f=0.1837  pairs=89324
+[11:06:36]   verification: dt/2
+[11:10:33]   verification: energy drift
+[11:12:34]   verification: DOP853
+[11:12:37] done v3_m1_dE0.3_hf0.1_nomask in 2310.3s -> runs_v3/v3_m1_dE0.3_hf0.1_nomask_metrics.json
+
+### /home/cyc/miniconda3_aarch64/envs/matching-cd/bin/python /home/cyc/software/garbage_papers/geodesic/wada_M0M1/wada_sb.py --model m1 --K 3 --kappa 1 --mu 0.5 --dE 0.3 --family qplane --L 2.7 --res 600 --hole-frac 0.45 --T 1000 --tag v3_m1_dE0.3_hf0.45_nomask --feps-samples 100000 --backend torch --device cuda:0 --out runs_v3
+[11:12:39] run v3_m1_dE0.3_hf0.45_nomask  v0.3.0 (2026-10-30)  backend=torch:cuda:0  E=0.32147244544375303  T=1000.0  dt=0.004
+[11:12:39]   (final) minima=3  U_min=-1.1023  U_saddle=-0.0070875  hole radii=['0.746', '0.746', '0.746']
+[11:12:39]   grid 600x600: 100776 valid initial conditions
+[11:12:42]   grid done in 2.9s
+[11:12:42]   basin entropy
+[11:12:42]   merging-type boundary coincidence
+[11:12:42]   Wada grid test
+[11:12:44]     Wada grid q=1: new points=1158, promoted=127, W=0.5580
+[11:12:46]     Wada grid q=2: new points=1520, promoted=133, W=0.6910
+[11:12:49]     Wada grid q=3: new points=1808, promoted=91, W=0.7820
+[11:12:51]     Wada grid q=4: new points=2288, promoted=85, W=0.8670
+[11:12:53]     Wada grid q=5: new points=2512, promoted=65, W=0.9320
+[11:12:55]     Wada grid q=6: new points=2432, promoted=34, W=0.9660
+[11:12:57]     Wada grid q=7: new points=2496, promoted=18, W=0.9840
+[11:12:59]     Wada grid q=8: new points=2048, promoted=5, W=0.9890
+[11:13:01]     Wada grid q=9: new points=2816, promoted=6, W=0.9950
+[11:13:02]     Wada grid q=10: new points=2560, promoted=4, W=0.9990
+[11:13:04]     Wada grid q=11: new points=1024, promoted=1, W=1.0000
+[11:13:04]     Wada grid: re-checking 569 promotion points with dt/2
+[11:13:08]     Wada grid: W_verified(dt/2) = 1.0000  (confirmed fraction 1.0)
+[11:13:08]     Wada grid: DOP853 on 100 promotion points
+[11:13:08]   uncertainty f(eps)
+[11:13:14]     f(eps): eps=1.00e-07  f=0.0000  pairs=47846
+[11:13:16]     f(eps): eps=3.16e-07  f=0.0000  pairs=47846
+[11:13:19]     f(eps): eps=1.00e-06  f=0.0000  pairs=47846
+[11:13:21]     f(eps): eps=3.16e-06  f=0.0001  pairs=47846
+[11:13:23]     f(eps): eps=1.00e-05  f=0.0001  pairs=47846
+[11:13:26]     f(eps): eps=3.16e-05  f=0.0002  pairs=47846
+[11:13:28]     f(eps): eps=1.00e-04  f=0.0007  pairs=47845
+[11:13:30]     f(eps): eps=3.16e-04  f=0.0017  pairs=47831
+[11:13:33]     f(eps): eps=1.00e-03  f=0.0041  pairs=47802
+[11:13:35]     f(eps): eps=3.16e-03  f=0.0092  pairs=47728
+[11:13:38]     f(eps): eps=1.00e-02  f=0.0215  pairs=47478
+[11:13:40]     f(eps): eps=3.16e-02  f=0.0541  pairs=46567
+[11:13:43]     f(eps): eps=1.00e-01  f=0.1318  pairs=44026
+[11:13:43]   verification: dt/2
+[11:13:47]   verification: energy drift
+[11:13:50]   verification: DOP853
+[11:13:50] done v3_m1_dE0.3_hf0.45_nomask in 72.7s -> runs_v3/v3_m1_dE0.3_hf0.45_nomask_metrics.json
+[11:13:50]   NOTE: 0.518 of valid ICs start inside a hole (excluded=True)

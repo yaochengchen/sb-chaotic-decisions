@@ -1,0 +1,52 @@
+# 2026-10-30 14:14:21  /home/cyc/miniconda3_aarch64/envs/matching-cd/bin/python -u qsb_wave.py --mode vacuum --hbar 0.01 --T-ramp 100 --hx 0 -0.005 -0.01 -0.02 --n-twa 8000 --device cuda:0 --out /home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_vac_h0.01_Tr100
+[14:14:22] qsb_wave.py 0.1.0 (2026-10-30)  backend torch:cuda:0  out=/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_vac_h0.01_Tr100
+[14:14:23] [vac_h0.01_Tr100_hx0] E_bound=0.1 r_access=2.44 -> Lbox=3.04 pmax=3; N=608 dx=0.01001 pmax_grid=3.14 dt=0.004 T=200 deepest well 0 backend=torch:cuda:0
+[14:14:27]     vac_h0.01_Tr100_hx0 step 5000/50000  t=20  mu=-0.700  elapsed 3.9s
+[14:14:31]     vac_h0.01_Tr100_hx0 step 10000/50000  t=40  mu=-0.400  elapsed 7.7s
+[14:14:34]     vac_h0.01_Tr100_hx0 step 15000/50000  t=60  mu=-0.100  elapsed 11.6s
+[14:14:38]     vac_h0.01_Tr100_hx0 step 20000/50000  t=80  mu=+0.200  elapsed 15.5s
+[14:14:39]     vac_h0.01_Tr100_hx0 t=84.32: all norms < 0.0001, stop
+[14:14:53] [vac_h0.01_Tr100_hx0] P_q = 0.3333;0.3333;0.3333  P_TWA = 0.3346;0.3339;0.3315  p_lowest q/TWA = 0.333/0.335  mu_dec q/TWA = -0.082/-0.144
+[14:14:54] [vac_h0.01_Tr100_hx-0.005] E_bound=0.1 r_access=2.44 -> Lbox=3.05 pmax=3; N=608 dx=0.01002 pmax_grid=3.13 dt=0.004 T=200 deepest well 1 backend=torch:cuda:0
+[14:14:58]     vac_h0.01_Tr100_hx-0.005 step 5000/50000  t=20  mu=-0.700  elapsed 3.9s
+[14:15:01]     vac_h0.01_Tr100_hx-0.005 step 10000/50000  t=40  mu=-0.400  elapsed 7.7s
+[14:15:05]     vac_h0.01_Tr100_hx-0.005 step 15000/50000  t=60  mu=-0.100  elapsed 11.6s
+[14:15:09]     vac_h0.01_Tr100_hx-0.005 step 20000/50000  t=80  mu=+0.200  elapsed 15.4s
+[14:15:10]     vac_h0.01_Tr100_hx-0.005 t=83.82: all norms < 0.0001, stop
+[14:15:23] [vac_h0.01_Tr100_hx-0.005] P_q = 0.2082;0.5835;0.2082  P_TWA = 0.2435;0.5128;0.2437  p_lowest q/TWA = 0.584/0.513  mu_dec q/TWA = -0.093/-0.151
+[14:15:24] [vac_h0.01_Tr100_hx-0.01] E_bound=0.1 r_access=2.44 -> Lbox=3.05 pmax=3; N=608 dx=0.01002 pmax_grid=3.13 dt=0.004 T=200 deepest well 1 backend=torch:cuda:0
+[14:15:28]     vac_h0.01_Tr100_hx-0.01 step 5000/50000  t=20  mu=-0.700  elapsed 3.8s
+[14:15:31]     vac_h0.01_Tr100_hx-0.01 step 10000/50000  t=40  mu=-0.400  elapsed 7.6s
+[14:15:35]     vac_h0.01_Tr100_hx-0.01 step 15000/50000  t=60  mu=-0.100  elapsed 11.6s
+[14:15:39]     vac_h0.01_Tr100_hx-0.01 step 20000/50000  t=80  mu=+0.200  elapsed 15.4s
+[14:15:40]     vac_h0.01_Tr100_hx-0.01 t=82.34: all norms < 0.0001, stop
+[14:15:53] [vac_h0.01_Tr100_hx-0.01] P_q = 0.0962;0.8075;0.0962  P_TWA = 0.1605;0.6859;0.1536  p_lowest q/TWA = 0.808/0.686  mu_dec q/TWA = -0.127/-0.167
+[14:15:53] [vac_h0.01_Tr100_hx-0.02] E_bound=0.1 r_access=2.44 -> Lbox=3.05 pmax=3; N=608 dx=0.01003 pmax_grid=3.13 dt=0.004 T=200 deepest well 1 backend=torch:cuda:0
+[14:15:57]     vac_h0.01_Tr100_hx-0.02 step 5000/50000  t=20  mu=-0.700  elapsed 3.9s
+[14:16:01]     vac_h0.01_Tr100_hx-0.02 step 10000/50000  t=40  mu=-0.400  elapsed 7.7s
+[14:16:05]     vac_h0.01_Tr100_hx-0.02 step 15000/50000  t=60  mu=-0.100  elapsed 11.6s
+[14:16:08]     vac_h0.01_Tr100_hx-0.02 t=76.38: all norms < 0.0001, stop
+[14:16:21] [vac_h0.01_Tr100_hx-0.02] P_q = 0.0087;0.9825;0.0087  P_TWA = 0.0554;0.8874;0.0573  p_lowest q/TWA = 0.983/0.887  mu_dec q/TWA = -0.204/-0.216
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "vacuum", "family": "origin_p", "hbar": [0.01], "T_ramp": [100.0], "hx": [0.0, -0.005, -0.01, -0.02], "static": false, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 0.3, "n_line": 41, "phi": 0.3, "center": [0.0, 0.0], "dE": 0.3, "Lbox": 3.0, "N": 0, "pmax": 3.0, "dt": 0.004, "W0": 0.5, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 8, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 8000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:0", "seed": 12345, "tag": "", "out": "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_vac_h0.01_Tr100"}
+
+VACUUM  hbar T_ramp hx | P_q | P_TWA | p_lowest q / TWA | mu_dec q / TWA | resolved left | N
+  0.01    100    0       | 0.3333;0.3333;0.3333 | 0.3346;0.3339;0.3315 | 0.333 / 0.335 | -0.082 / -0.144 | 1.000 9.36e-05 | 608
+  0.01    100    -0.005  | 0.2082;0.5835;0.2082 | 0.2435;0.5128;0.2437 | 0.584 / 0.513 | -0.093 / -0.151 | 1.000 9.19e-05 | 608
+  0.01    100    -0.01   | 0.0962;0.8075;0.0962 | 0.1605;0.6859;0.1536 | 0.808 / 0.686 | -0.127 / -0.167 | 1.000 8.84e-05 | 608
+  0.01    100    -0.02   | 0.0087;0.9825;0.0087 | 0.0554;0.8874;0.0573 | 0.983 / 0.887 | -0.204 / -0.216 | 1.000 9.15e-05 | 608
+checks: hx = 0 -> P_k = 1/K (quantum exactly by symmetry up to grid; TWA within sampling);
+        resolved_q + left_norm close to 1 (otherwise probability reached the edge absorber).
+classical mu_exit reference (jacobi_n1e4, momentum square L=0.3, not the vacuum): Tr10: +0.345, Tr30: -0.159, Tr100: -0.306, Tr300: -0.388
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "vacuum", "family": "origin_p", "hbar": [0.01], "T_ramp": [100.0], "hx": [0.0, -0.005, -0.01, -0.02], "static": false, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 0.3, "n_line": 41, "phi": 0.3, "center": [0.0, 0.0], "dE": 0.3, "Lbox": 3.0, "N": 0, "pmax": 3.0, "dt": 0.004, "W0": 0.5, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 8, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 8000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:0", "seed": 12345, "tag": "", "out": "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_vac_h0.01_Tr100"}
+
+VACUUM  hbar T_ramp hx | P_q | P_TWA | p_lowest q / TWA | mu_dec q / TWA | resolved left | N
+  0.01    100    0       | 0.3333;0.3333;0.3333 | 0.3346;0.3339;0.3315 | 0.333 / 0.335 | -0.082 / -0.144 | 1.000 9.36e-05 | 608
+  0.01    100    -0.005  | 0.2082;0.5835;0.2082 | 0.2435;0.5128;0.2437 | 0.584 / 0.513 | -0.093 / -0.151 | 1.000 9.19e-05 | 608
+  0.01    100    -0.01   | 0.0962;0.8075;0.0962 | 0.1605;0.6859;0.1536 | 0.808 / 0.686 | -0.127 / -0.167 | 1.000 8.84e-05 | 608
+  0.01    100    -0.02   | 0.0087;0.9825;0.0087 | 0.0554;0.8874;0.0573 | 0.983 / 0.887 | -0.204 / -0.216 | 1.000 9.15e-05 | 608
+checks: hx = 0 -> P_k = 1/K (quantum exactly by symmetry up to grid; TWA within sampling);
+        resolved_q + left_norm close to 1 (otherwise probability reached the edge absorber).
+classical mu_exit reference (jacobi_n1e4, momentum square L=0.3, not the vacuum): Tr10: +0.345, Tr30: -0.159, Tr100: -0.306, Tr300: -0.388
+[14:16:21] done

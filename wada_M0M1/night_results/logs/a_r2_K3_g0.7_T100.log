@@ -1,0 +1,8 @@
+[15:08:49] 1 configs, 21 tasks, 1 worker processes, n = 10000
+[15:09:33]   10/21 tasks done (43s)
+[15:10:10]   20/21 tasks done (81s)
+[15:10:14]   21/21 tasks done (85s)
+[15:10:15] config gamma=0.7 T_ramp=100 dt=0.002: Lambda p50/p90 = 6.03/10.13, weyl_share = 0.998, eps* = 0.00013488083074949674, label agreement A = 1.0
+[15:10:15] all tasks finished in 85s wall time
+[15:10:15] cache-only: no length calibration or sensitivity prediction performed
+{"job": "a_r2_K3_g0.7_T100", "state": "ok", "seconds": 85.51457762392238}

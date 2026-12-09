@@ -1,0 +1,50 @@
+decision_geometry.py 0.1.0 (2026-10-30)
+args: {"mode": "both", "cases": ["K3", "K4P6", "K4P4"], "T_ramp": [10.0, 30.0, 100.0, 300.0, 1000.0], "n": 10000, "L": 0.3, "kappa": 1.0, "mu0": -1.0, "mu1": 0.5, "T_hold": 200.0, "dt": 0.004, "hole_frac": 0.3, "n_tab": 301, "R_free": 2.0, "n_mu": 41, "mu_hi": 0.0, "n_mc": 400, "T_frozen": 200.0, "workers": 140, "seed": 2026, "out": "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/decision_geometry"}
+
+RAMP: median mu at t_exit / t_sector / t_cell  (ref mu_exit)  |  Lambda90 at exit / sector / cell  |  sector==label
+  K3    Tr=10     mu +0.345 / -0.442 / -0.242  (ref +0.345)  | L90 5.12 / 1.44 / 1.41  | 1.000  exit 1.000
+  K3    Tr=30     mu -0.156 / -0.436 / -0.347  (ref -0.159)  | L90 6.00 / 2.60 / 2.59  | 1.000  exit 1.000
+  K3    Tr=100    mu -0.309 / -0.417 / -0.381  (ref -0.306)  | L90 8.84 / 6.21 / 6.59  | 1.000  exit 1.000
+  K3    Tr=300    mu -0.389 / -0.449 / -0.432  (ref -0.388)  | L90 15.95 / 13.61 / 14.05  | 1.000  exit 1.000
+  K3    Tr=1000   mu -0.417 / -0.462 / -0.457  (ref +nan)  | L90 41.06 / 38.62 / 39.17  | 1.000  exit 1.000
+  K4P4  Tr=10     mu +0.500 / -0.444 / +0.003  (ref +0.500)  | L90 3.18 / 0.00 / 0.58  | 1.000  exit 1.000
+  K4P4  Tr=30     mu +0.357 / -0.141 / +0.003  (ref +0.355)  | L90 4.28 / 1.82 / 1.15  | 1.000  exit 1.000
+  K4P4  Tr=100    mu +0.284 / +0.042 / +0.003  (ref +0.286)  | L90 5.38 / 3.20 / 2.47  | 1.000  exit 1.000
+  K4P4  Tr=300    mu +0.254 / +0.082 / +0.003  (ref +0.253)  | L90 8.84 / 7.01 / 3.78  | 1.000  exit 1.000
+  K4P4  Tr=1000   mu +0.242 / +0.106 / +0.003  (ref +nan)  | L90 20.70 / 18.35 / 7.16  | 1.000  exit 1.000
+  K4P6  Tr=10     mu +0.340 / -0.370 / -0.132  (ref +0.340)  | L90 4.02 / 0.35 / 0.55  | 1.000  exit 1.000
+  K4P6  Tr=30     mu +0.167 / -0.213 / -0.122  (ref +0.166)  | L90 5.67 / 2.44 / 2.14  | 1.000  exit 1.000
+  K4P6  Tr=100    mu -0.056 / -0.157 / -0.131  (ref -0.049)  | L90 7.67 / 4.59 / 4.23  | 1.000  exit 1.000
+  K4P6  Tr=300    mu -0.135 / -0.175 / -0.160  (ref -0.131)  | L90 10.94 / 7.88 / 7.70  | 1.000  exit 1.000
+  K4P6  Tr=1000   mu -0.181 / -0.193 / -0.188  (ref +nan)  | L90 17.40 / 14.64 / 14.55  | 1.000  exit 1.000
+slopes of Lambda quantiles vs T_ramp (T_ramp >= 100) vs measured slope of -ln eps*:
+  K3    lam_exit_q50    0.0172   (ref 0.0340, 3 pts)
+  K3    lam_exit_q90    0.0358   (ref 0.0340, 3 pts)
+  K3    lam_sector_q50  0.0169   (ref 0.0340, 3 pts)
+  K3    lam_sector_q90  0.0359   (ref 0.0340, 3 pts)
+  K3    lam_cell_q50    0.0171   (ref 0.0340, 3 pts)
+  K3    lam_cell_q90    0.0361   (ref 0.0340, 3 pts)
+  K4P4  lam_exit_q50    0.0099   (ref 0.0170, 3 pts)
+  K4P4  lam_exit_q90    0.0170   (ref 0.0170, 3 pts)
+  K4P4  lam_sector_q50  0.0085   (ref 0.0170, 3 pts)
+  K4P4  lam_sector_q90  0.0167   (ref 0.0170, 3 pts)
+  K4P4  lam_cell_q50    0.0025   (ref 0.0170, 3 pts)
+  K4P4  lam_cell_q90    0.0051   (ref 0.0170, 3 pts)
+  K4P6  lam_exit_q50    0.0054   (ref 0.0160, 3 pts)
+  K4P6  lam_exit_q90    0.0104   (ref 0.0160, 3 pts)
+  K4P6  lam_sector_q50  0.0047   (ref 0.0160, 3 pts)
+  K4P6  lam_sector_q90  0.0108   (ref 0.0160, 3 pts)
+  K4P6  lam_cell_q50    0.0048   (ref 0.0160, 3 pts)
+  K4P6  lam_cell_q90    0.0110   (ref 0.0160, 3 pts)
+
+FROZEN (adiabatic band): predicted slope dLambda/dT_ramp = (1/dmu) int lambda dmu
+  K3: per E0 decile (5..95%): slope to ref mu_exit = 0.0020, 0.0046, 0.0113, 0.0202, 0.0281, 0.0352, 0.0414, 0.0475, 0.0529, 0.0628
+         median 0.0317, 90th pct 0.0539  (measured -ln eps* slope 0.0340); mu_cross per class: -0.225, -0.350, -0.425, -0.475, -0.500, -0.525, -0.550, -0.550, -0.550, -0.550
+         Omega(E(mu),mu)/Omega0 below the saddle (check, should be ~1): [0.995,1.001], [0.998,1.000], [0.999,1.000], [0.999,1.000], [0.998,1.000], [0.997,1.000], [0.999,1.000], [0.992,1.000], [0.992,1.000], [0.994,1.000]
+  K4P6: per E0 decile (5..95%): slope to ref mu_exit = 0.0019, 0.0042, 0.0067, 0.0098, 0.0136, 0.0181, 0.0223, 0.0272, 0.0323, 0.0430
+         median 0.0159, 90th pct 0.0333  (measured -ln eps* slope 0.0160); mu_cross per class: -0.050, -0.125, -0.175, -0.225, -0.250, -0.300, -0.325, -0.350, -0.375, -0.450
+         Omega(E(mu),mu)/Omega0 below the saddle (check, should be ~1): [0.984,1.000], [0.996,1.000], [0.998,1.000], [0.999,1.001], [0.999,1.000], [0.999,1.001], [0.999,1.000], [0.999,1.000], [0.998,1.000], [0.999,1.000]
+  K4P4: per E0 decile (5..95%): slope to ref mu_exit = 0.0024, 0.0046, 0.0061, 0.0073, 0.0081, 0.0088, 0.0097, 0.0103, 0.0110, 0.0125
+         median 0.0085, 90th pct 0.0111  (measured -ln eps* slope 0.0170); mu_cross per class: +nan, +nan, +nan, +nan, +nan, +nan, +nan, +nan, +nan, +nan
+         Omega(E(mu),mu)/Omega0 below the saddle (check, should be ~1): [0.958,1.009], [0.987,1.001], [0.984,1.000], [0.993,1.001], [0.995,1.000], [0.995,1.000], [0.996,1.000], [1.000,1.001], [0.999,1.000], [0.999,1.000]
+total 206s

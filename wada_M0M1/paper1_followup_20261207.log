@@ -1,0 +1,178 @@
+nohup: ignoring input
+[10:37:08] 2 configs, 28 tasks, 28 worker processes, n = 10000
+[10:37:38]   10/28 tasks done (30s)
+[10:38:06]   20/28 tasks done (58s)
+[10:39:28]   28/28 tasks done (140s)
+[10:39:29] config gamma=0.375 T_ramp=1000 dt=0.004: Lambda p50/p90 = 9.75/17.70, weyl_share = 0.999, eps* = 9.254670676196477e-08, label agreement A = 1.0
+[10:39:29] config gamma=0.375 T_ramp=1000 dt=0.002: Lambda p50/p90 = 9.74/17.75, weyl_share = 0.999, eps* = 8.49288417134023e-08, label agreement A = 1.0
+[10:39:29] all tasks finished in 141s wall time
+jacobi_quick  ln(ell) = 1.350; training full-curve mean squared log error = 0.006952178453511811
+fit selectors: None; external calibration: False
+K P gamma T_ramp dt | role | agreeA | mu_exit | Lam50 Lam90 | I_tot weyl_share | ln eps*_meas ln eps*_pred | x50
+4 6 0.375   1000 4e-03 | train | 1.0 | -0.177 |  9.75 17.70 |  21.56 0.999 |  -16.20  -16.36 |   0.63
+4 6 0.375   1000 2e-03 | train | 1.0 | -0.177 |  9.74 17.75 |  21.77 0.999 |  -16.28  -16.39 |   0.60
+
+A  integrator sanity: min label agreement = 1.0  (expect >= 0.99)
+B  collapse: spread of ln eps* across configs = 0.09; spread of x50 = 0.03; ratio = 0.35  (geometry explains sensitivity if ratio << 1, e.g. < 0.2)
+C  one-parameter prediction: max |ln eps*_pred - ln eps*_meas| = 0.16
+  train: 2 configs; max log error 0.161; factor 1.175
+D  attribution: see weyl_share and median mu at exit per row (decision before mu = 0 with high weyl_share = 'Weyl makes the decision, the pump sets when').
+[10:39:30] wrote jacobi_K4_P6_Tr1000_n1e4/jacobi_summary.csv, jacobi_collapse.csv, jacobi_fe.json, jacobi_report.txt, jacobi_quick.png
+[10:39:30] 3 configs, 45 tasks, 45 worker processes, n = 4000
+[10:39:36]   10/45 tasks done (6s)
+[10:39:50]   20/45 tasks done (20s)
+[10:40:10]   30/45 tasks done (40s)
+[10:40:10]   40/45 tasks done (40s)
+[10:41:09]   45/45 tasks done (99s)
+[10:41:10] config gamma=0.15 T_ramp=300 dt=0.004: Lambda p50/p90 = 4.92/8.77, weyl_share = 0.867, eps* = 0.00011462259768929174, label agreement A = 1.0
+[10:41:10] config gamma=0.15 T_ramp=1000 dt=0.004: Lambda p50/p90 = 11.53/20.19, weyl_share = 0.889, eps* = 2.28683859400289e-09, label agreement A = 1.0
+[10:41:10] config gamma=0.15 T_ramp=1000 dt=0.002: Lambda p50/p90 = 11.74/20.53, weyl_share = 0.887, eps* = 1.2143116023814342e-09, label agreement A = 1.0
+[10:41:10] all tasks finished in 100s wall time
+jacobi_quick  ln(ell) = -0.150; training full-curve mean squared log error = 0.018010356374854607
+fit selectors: None; external calibration: False
+K P gamma T_ramp dt | role | agreeA | mu_exit | Lam50 Lam90 | I_tot weyl_share | ln eps*_meas ln eps*_pred | x50
+4 4  0.15    300 4e-03 | train | 1.0 | +0.254 |  4.92  8.77 |   5.63 0.867 |   -9.07   -8.94 |  -0.83
+4 4  0.15   1000 4e-03 | train | 1.0 | +0.243 | 11.53 20.19 |  17.15 0.889 |  -19.90  -20.30 |  -0.83
+4 4  0.15   1000 2e-03 | train | 1.0 | +0.242 | 11.74 20.53 |  17.40 0.887 |  -20.53  -20.69 |  -0.82
+
+A  integrator sanity: min label agreement = 1.0  (expect >= 0.99)
+B  collapse: spread of ln eps* across configs = 11.46; spread of x50 = 0.01; ratio = 0.00  (geometry explains sensitivity if ratio << 1, e.g. < 0.2)
+C  one-parameter prediction: max |ln eps*_pred - ln eps*_meas| = 0.40
+  train: 3 configs; max log error 0.402; factor 1.494
+D  attribution: see weyl_share and median mu at exit per row (decision before mu = 0 with high weyl_share = 'Weyl makes the decision, the pump sets when').
+[10:41:11] wrote jacobi_K4_P4_Tr1000/jacobi_summary.csv, jacobi_collapse.csv, jacobi_fe.json, jacobi_report.txt, jacobi_quick.png
+[10:41:11] decision_geometry.py 0.2.0 (2026-10-31)  mode=both  cases=['K3', 'K4P6']  workers=144
+[10:41:12]   K3: saddle-radius table done (1s)
+[10:41:13]   K4P6: saddle-radius table done (2s)
+[10:41:15]   ramp K3 Tr=10 done in 2s
+[10:41:16]   ramp K4P6 Tr=10 done in 2s
+[10:41:17]   ramp K3 Tr=30 done in 4s
+[10:41:19]   ramp K4P6 Tr=30 done in 5s
+[10:41:24]   ramp K3 Tr=100 done in 10s
+[10:41:28]   ramp K4P6 Tr=100 done in 15s
+[10:41:40]   ramp K3 Tr=300 done in 27s
+[10:41:52]   ramp K4P6 Tr=300 done in 39s
+[10:42:38]   ramp K3 Tr=1000 done in 84s
+[10:43:22]   ramp K4P6 Tr=1000 done in 129s
+[10:43:27]   frozen K3: adiabatic energies done, tasks queued (136s)
+[10:43:41]   frozen K4P6: adiabatic energies done, tasks queued (150s)
+[10:43:41]   frozen tasks 50/3180  (150s)
+[10:43:41]   frozen tasks 100/3180  (150s)
+[10:43:41]   frozen tasks 150/3180  (150s)
+[10:43:41]   frozen tasks 200/3180  (150s)
+[10:43:41]   frozen tasks 250/3180  (150s)
+[10:43:41]   frozen tasks 300/3180  (150s)
+[10:43:41]   frozen tasks 350/3180  (150s)
+[10:43:41]   frozen tasks 400/3180  (150s)
+[10:43:41]   frozen tasks 450/3180  (150s)
+[10:43:41]   frozen tasks 500/3180  (150s)
+[10:43:41]   frozen tasks 550/3180  (150s)
+[10:43:41]   frozen tasks 600/3180  (150s)
+[10:43:41]   frozen tasks 650/3180  (150s)
+[10:43:41]   frozen tasks 700/3180  (150s)
+[10:43:41]   frozen tasks 750/3180  (150s)
+[10:43:41]   frozen tasks 800/3180  (150s)
+[10:43:41]   frozen tasks 850/3180  (150s)
+[10:43:41]   frozen tasks 900/3180  (150s)
+[10:43:41]   frozen tasks 950/3180  (150s)
+[10:43:41]   frozen tasks 1000/3180  (150s)
+[10:43:41]   frozen tasks 1050/3180  (150s)
+[10:43:41]   frozen tasks 1100/3180  (150s)
+[10:43:41]   frozen tasks 1150/3180  (150s)
+[10:43:41]   frozen tasks 1200/3180  (150s)
+[10:43:41]   frozen tasks 1250/3180  (150s)
+[10:43:41]   frozen tasks 1300/3180  (150s)
+[10:43:41]   frozen tasks 1350/3180  (150s)
+[10:43:41]   frozen tasks 1400/3180  (150s)
+[10:43:41]   frozen tasks 1450/3180  (150s)
+[10:43:41]   frozen tasks 1500/3180  (150s)
+[10:43:42]   frozen tasks 1550/3180  (151s)
+[10:43:43]   frozen tasks 1600/3180  (152s)
+[10:43:44]   frozen tasks 1650/3180  (153s)
+[10:43:44]   frozen tasks 1700/3180  (153s)
+[10:43:46]   frozen tasks 1750/3180  (154s)
+[10:43:46]   frozen tasks 1800/3180  (155s)
+[10:43:46]   frozen tasks 1850/3180  (155s)
+[10:43:48]   frozen tasks 1900/3180  (157s)
+[10:43:48]   frozen tasks 1950/3180  (157s)
+[10:43:48]   frozen tasks 2000/3180  (157s)
+[10:43:50]   frozen tasks 2050/3180  (158s)
+[10:43:50]   frozen tasks 2100/3180  (159s)
+[10:43:51]   frozen tasks 2150/3180  (159s)
+[10:43:51]   frozen tasks 2200/3180  (160s)
+[10:43:52]   frozen tasks 2250/3180  (161s)
+[10:43:53]   frozen tasks 2300/3180  (162s)
+[10:43:53]   frozen tasks 2350/3180  (162s)
+[10:43:54]   frozen tasks 2400/3180  (163s)
+[10:43:55]   frozen tasks 2450/3180  (164s)
+[10:43:55]   frozen tasks 2500/3180  (164s)
+[10:43:56]   frozen tasks 2550/3180  (165s)
+[10:43:57]   frozen tasks 2600/3180  (166s)
+[10:43:57]   frozen tasks 2650/3180  (166s)
+[10:43:58]   frozen tasks 2700/3180  (167s)
+[10:43:59]   frozen tasks 2750/3180  (168s)
+[10:43:59]   frozen tasks 2800/3180  (168s)
+[10:44:00]   frozen tasks 2850/3180  (168s)
+[10:44:00]   frozen tasks 2900/3180  (169s)
+[10:44:01]   frozen tasks 2950/3180  (170s)
+[10:44:01]   frozen tasks 3000/3180  (170s)
+[10:44:02]   frozen tasks 3050/3180  (171s)
+[10:44:03]   frozen tasks 3100/3180  (172s)
+[10:44:03]   frozen tasks 3150/3180  (172s)
+decision_geometry.py 0.2.0 (2026-10-31)
+args: {"mode": "both", "cases": ["K3", "K4P6"], "T_ramp": [10.0, 30.0, 100.0, 300.0, 1000.0], "n": 10000, "L": 0.3, "kappa": 1.0, "mu0": -1.0, "mu1": 0.5, "T_hold": 200.0, "dt": 0.004, "hole_frac": 0.3, "n_tab": 301, "R_free": 2.0, "n_mu": 161, "mu_hi": 0.0, "n_mc": 400, "T_frozen": 200.0, "workers": null, "seed": 2026, "frozen_L0": false, "energy_checkpoints": [], "out": "dg_fine"}
+
+RAMP: median mu at t_exit / t_sector / t_cell  (ref mu_exit)  |  Lambda90 at exit / sector / cell  |  sector==label
+  K3    Tr=10     mu +0.345 / -0.442 / -0.242  (ref +0.345)  | L90 5.12 / 1.44 / 1.41  | 1.000  exit 1.000
+  K3    Tr=30     mu -0.156 / -0.436 / -0.347  (ref -0.159)  | L90 6.00 / 2.60 / 2.59  | 1.000  exit 1.000
+  K3    Tr=100    mu -0.309 / -0.417 / -0.381  (ref -0.306)  | L90 8.84 / 6.21 / 6.59  | 1.000  exit 1.000
+  K3    Tr=300    mu -0.389 / -0.449 / -0.432  (ref -0.388)  | L90 15.95 / 13.61 / 14.05  | 1.000  exit 1.000
+  K3    Tr=1000   mu -0.417 / -0.462 / -0.457  (ref +nan)  | L90 41.06 / 38.62 / 39.17  | 1.000  exit 1.000
+  K4P6  Tr=10     mu +0.340 / -0.370 / -0.132  (ref +0.340)  | L90 4.02 / 0.35 / 0.55  | 1.000  exit 1.000
+  K4P6  Tr=30     mu +0.167 / -0.213 / -0.122  (ref +0.166)  | L90 5.67 / 2.44 / 2.14  | 1.000  exit 1.000
+  K4P6  Tr=100    mu -0.056 / -0.157 / -0.131  (ref -0.049)  | L90 7.67 / 4.59 / 4.23  | 1.000  exit 1.000
+  K4P6  Tr=300    mu -0.135 / -0.175 / -0.160  (ref -0.131)  | L90 10.94 / 7.88 / 7.70  | 1.000  exit 1.000
+  K4P6  Tr=1000   mu -0.181 / -0.193 / -0.188  (ref +nan)  | L90 17.40 / 14.64 / 14.55  | 1.000  exit 1.000
+slopes of Lambda quantiles vs T_ramp (T_ramp >= 100) vs measured slope of -ln eps*:
+  K3    lam_exit_q50    0.0172   (ref 0.0340, 3 pts)
+  K3    lam_exit_q90    0.0358   (ref 0.0340, 3 pts)
+  K3    lam_sector_q50  0.0169   (ref 0.0340, 3 pts)
+  K3    lam_sector_q90  0.0359   (ref 0.0340, 3 pts)
+  K3    lam_cell_q50    0.0171   (ref 0.0340, 3 pts)
+  K3    lam_cell_q90    0.0361   (ref 0.0340, 3 pts)
+  K4P6  lam_exit_q50    0.0054   (ref 0.0160, 3 pts)
+  K4P6  lam_exit_q90    0.0104   (ref 0.0160, 3 pts)
+  K4P6  lam_sector_q50  0.0047   (ref 0.0160, 3 pts)
+  K4P6  lam_sector_q90  0.0108   (ref 0.0160, 3 pts)
+  K4P6  lam_cell_q50    0.0048   (ref 0.0160, 3 pts)
+  K4P6  lam_cell_q90    0.0110   (ref 0.0160, 3 pts)
+
+FROZEN (adiabatic band): predicted slope dLambda/dT_ramp = (1/dmu) int lambda dmu   [ensemble: all L]
+  K3: per E0 decile (5..95%): slope to ref mu_exit = 0.0020, 0.0048, 0.0121, 0.0211, 0.0293, 0.0363, 0.0426, 0.0480, 0.0540, 0.0639
+         median 0.0328, 90th pct 0.0550  (measured -ln eps* slope 0.0340); mu_cross per class: -0.244, -0.356, -0.431, -0.475, -0.506, -0.537, -0.556, -0.556, -0.556, -0.556
+         Omega(E(mu),mu)/Omega0 below the saddle (check, should be ~1): [1.000,1.002], [1.000,1.000], [0.999,1.000], [1.000,1.000], [0.999,1.000], [1.000,1.000], [1.000,1.000], [0.999,1.000], [0.999,1.000], [0.999,1.000]
+  K4P6: per E0 decile (5..95%): slope to ref mu_exit = 0.0020, 0.0044, 0.0076, 0.0114, 0.0158, 0.0209, 0.0256, 0.0304, 0.0354, 0.0455
+         median 0.0183, 90th pct 0.0365  (measured -ln eps* slope 0.0160); mu_cross per class: -0.056, -0.131, -0.181, -0.225, -0.262, -0.300, -0.331, -0.356, -0.394, -0.456
+         Omega(E(mu),mu)/Omega0 below the saddle (check, should be ~1): [0.995,1.000], [1.000,1.001], [0.999,1.000], [1.000,1.000], [1.000,1.000], [1.000,1.000], [1.000,1.000], [1.000,1.000], [1.000,1.000], [1.000,1.000]
+total 173s
+[10:44:04] done
+[10:44:04] decision_geometry.py 0.2.0 (2026-10-31)  mode=frozen  cases=['K4P4']  workers=144
+[10:44:05]   K4P4: saddle-radius table done (1s)
+[10:44:07]   frozen K4P4: adiabatic energies done, tasks queued (3s)
+[10:44:11]   frozen tasks 50/410  (7s)
+[10:44:13]   frozen tasks 100/410  (9s)
+[10:44:15]   frozen tasks 150/410  (11s)
+[10:44:16]   frozen tasks 200/410  (12s)
+[10:44:18]   frozen tasks 250/410  (14s)
+[10:44:19]   frozen tasks 300/410  (15s)
+[10:44:20]   frozen tasks 350/410  (16s)
+[10:44:22]   frozen tasks 400/410  (18s)
+decision_geometry.py 0.2.0 (2026-10-31)
+args: {"mode": "frozen", "cases": ["K4P4"], "T_ramp": [10.0, 30.0, 100.0, 300.0, 1000.0], "n": 10000, "L": 0.3, "kappa": 1.0, "mu0": -1.0, "mu1": 0.5, "T_hold": 200.0, "dt": 0.004, "hole_frac": 0.3, "n_tab": 301, "R_free": 2.0, "n_mu": 41, "mu_hi": 0.0, "n_mc": 400, "T_frozen": 400.0, "workers": null, "seed": 2026, "frozen_L0": false, "energy_checkpoints": [], "out": "dg_K4P4_Tf400"}
+
+FROZEN (adiabatic band): predicted slope dLambda/dT_ramp = (1/dmu) int lambda dmu   [ensemble: all L]
+  K4P4: per E0 decile (5..95%): slope to ref mu_exit = 0.0020, 0.0036, 0.0046, 0.0054, 0.0060, 0.0066, 0.0072, 0.0077, 0.0083, 0.0096
+         median 0.0063, 90th pct 0.0084  (measured -ln eps* slope 0.0170); mu_cross per class: +nan, +nan, +nan, +nan, +nan, +nan, +nan, +nan, +nan, +nan
+         Omega(E(mu),mu)/Omega0 below the saddle (check, should be ~1): [0.958,1.009], [0.987,1.001], [0.984,1.000], [0.993,1.001], [0.995,1.000], [0.995,1.000], [0.996,1.000], [1.000,1.001], [0.999,1.000], [0.999,1.000]
+total 19s
+[10:44:23] done

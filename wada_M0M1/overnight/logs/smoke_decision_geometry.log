@@ -1,0 +1,31 @@
+# 2026-10-30 14:06:36  /home/cyc/miniconda3_aarch64/envs/matching-cd/bin/python -u decision_geometry.py --mode both --cases K3 K4P4 --T-ramp 10 30 --n 300 --n-tab 61 --n-mu 7 --n-mc 40 --T-frozen 10 --out /home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/smoke/dg
+[14:06:36] decision_geometry.py 0.1.0 (2026-10-30)  mode=both  cases=['K3', 'K4P4']  workers=144
+[14:06:36]   K3: saddle-radius table done (0s)
+[14:06:36]   K4P4: saddle-radius table done (1s)
+[14:06:37]   ramp K3 Tr=10 done in 0s
+[14:06:37]   ramp K4P4 Tr=10 done in 1s
+[14:06:37]   ramp K3 Tr=30 done in 1s
+[14:06:37]   ramp K4P4 Tr=30 done in 1s
+[14:06:38]   frozen K3: adiabatic energies done, tasks queued (2s)
+[14:06:38]   frozen K4P4: adiabatic energies done, tasks queued (2s)
+[14:06:38]   frozen tasks 50/130  (2s)
+[14:06:38]   frozen tasks 100/130  (2s)
+decision_geometry.py 0.1.0 (2026-10-30)
+args: {"mode": "both", "cases": ["K3", "K4P4"], "T_ramp": [10.0, 30.0], "n": 300, "L": 0.3, "kappa": 1.0, "mu0": -1.0, "mu1": 0.5, "T_hold": 200.0, "dt": 0.004, "hole_frac": 0.3, "n_tab": 61, "R_free": 2.0, "n_mu": 7, "mu_hi": 0.0, "n_mc": 40, "T_frozen": 10.0, "workers": null, "seed": 2026, "out": "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/smoke/dg"}
+
+RAMP: median mu at t_exit / t_sector / t_cell  (ref mu_exit)  |  Lambda90 at exit / sector / cell  |  sector==label
+  K3    Tr=10     mu +0.373 / -0.428 / -0.228  (ref +0.345)  | L90 5.21 / 1.55 / 1.39  | 1.000  exit 1.000
+  K3    Tr=30     mu -0.138 / -0.434 / -0.339  (ref -0.159)  | L90 6.34 / 3.11 / 2.90  | 1.000  exit 1.000
+  K4P4  Tr=10     mu +0.500 / -0.444 / +0.013  (ref +0.500)  | L90 3.39 / 0.00 / 0.60  | 1.000  exit 1.000
+  K4P4  Tr=30     mu +0.357 / -0.140 / +0.013  (ref +0.355)  | L90 4.32 / 1.81 / 1.23  | 1.000  exit 1.000
+slopes of Lambda quantiles vs T_ramp (T_ramp >= 100) vs measured slope of -ln eps*:
+
+FROZEN (adiabatic band): predicted slope dLambda/dT_ramp = (1/dmu) int lambda dmu
+  K3: per E0 decile (5..95%): slope to ref mu_exit = 0.0019, 0.0039, 0.0099, 0.0154, 0.0206, 0.0265, 0.0282, 0.0364, 0.0378, 0.0475
+         median 0.0236, 90th pct 0.0388  (measured -ln eps* slope 0.0340); mu_cross per class: -0.167, -0.333, -0.333, -0.333, -0.500, -0.500, -0.500, -0.500, -0.500, -0.500
+         Omega(E(mu),mu)/Omega0 below the saddle (check, should be ~1): [0.973,1.000], [0.990,0.999], [0.983,1.000], [0.961,0.998], [0.993,0.998], [0.993,0.999], [0.992,0.999], [0.989,0.999], [0.984,0.997], [0.972,0.997]
+  K4P4: per E0 decile (5..95%): slope to ref mu_exit = 0.0039, 0.0128, 0.0124, 0.0121, 0.0140, 0.0153, 0.0174, 0.0172, 0.0205, 0.0255
+         median 0.0146, 90th pct 0.0210  (measured -ln eps* slope 0.0170); mu_cross per class: +nan, +nan, +nan, +nan, +nan, +nan, +nan, +nan, +nan, +nan
+         Omega(E(mu),mu)/Omega0 below the saddle (check, should be ~1): [0.000,1.007], [0.303,0.999], [0.603,0.999], [0.722,0.999], [0.796,0.999], [0.852,0.998], [0.882,0.999], [0.898,0.999], [0.920,0.999], [0.943,1.000]
+total 3s
+[14:06:38] done

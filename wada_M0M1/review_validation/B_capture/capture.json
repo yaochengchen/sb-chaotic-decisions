@@ -1,0 +1,324 @@
+{
+  "args": {
+    "n": 2000,
+    "T_ramp": [
+      10,
+      30,
+      50,
+      100,
+      150,
+      200,
+      300
+    ],
+    "T_hold": 2000,
+    "dt": 0.004,
+    "L": 0.3,
+    "gamma": 0.5,
+    "kappa": 1,
+    "mu0": -1,
+    "mu1": 0.5,
+    "hole_frac": 0.3,
+    "seed": 2026,
+    "threads": 4,
+    "out": "wada_M0M1/review_validation/B_capture"
+  },
+  "landscape": {
+    "search_radius": 4.656612873077393,
+    "critical_points": [
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "r": 0.0,
+        "theta": 0.0,
+        "U": 0.0,
+        "eig": [
+          -0.49999999990000005,
+          -0.4999999999
+        ],
+        "ricci_trace": -0.9999999998,
+        "weyl_norm": 2.7755575615628914e-17,
+        "kind": "max"
+      },
+      {
+        "x": 0.28077640640441515,
+        "y": 0.0,
+        "r": 0.28077640640441515,
+        "theta": 0.0,
+        "U": -0.007087534097654459,
+        "eig": [
+          -1.263493828719868,
+          0.5788353904925825
+        ],
+        "ricci_trace": -0.6846584382272856,
+        "weyl_norm": 0.9211646096062253,
+        "kind": "saddle"
+      },
+      {
+        "x": 0.8903882032022076,
+        "y": -1.5421976064061853,
+        "r": 1.7807764064044151,
+        "theta": 5.235987755982988,
+        "U": -1.102287465902346,
+        "eig": [
+          3.671164609898276,
+          8.013493829133903
+        ],
+        "ricci_trace": 11.68465843903218,
+        "weyl_norm": 2.171164609617813,
+        "kind": "min"
+      },
+      {
+        "x": 0.8903882032022076,
+        "y": 1.5421976064061853,
+        "r": 1.7807764064044151,
+        "theta": 1.0471975511965979,
+        "U": -1.102287465902346,
+        "eig": [
+          3.671164609898276,
+          8.013493829133903
+        ],
+        "ricci_trace": 11.68465843903218,
+        "weyl_norm": 2.171164609617813,
+        "kind": "min"
+      },
+      {
+        "x": -0.14038820320220757,
+        "y": -0.24315950072952727,
+        "r": 0.28077640640441515,
+        "theta": 4.1887902047863905,
+        "U": -0.007087534097654457,
+        "eig": [
+          -1.2634938287207627,
+          0.5788353904924155
+        ],
+        "ricci_trace": -0.684658438228347,
+        "weyl_norm": 0.9211646096065891,
+        "kind": "saddle"
+      },
+      {
+        "x": -0.14038820320220757,
+        "y": 0.24315950072952724,
+        "r": 0.28077640640441515,
+        "theta": 2.0943951023931957,
+        "U": -0.007087534097654457,
+        "eig": [
+          -1.2634938287217103,
+          0.5788353904933635
+        ],
+        "ricci_trace": -0.684658438228347,
+        "weyl_norm": 0.921164609607537,
+        "kind": "saddle"
+      },
+      {
+        "x": -1.7807764064044151,
+        "y": 0.0,
+        "r": 1.7807764064044151,
+        "theta": 3.141592653589793,
+        "U": -1.1022874659023456,
+        "eig": [
+          3.671164609918917,
+          8.013493829136985
+        ],
+        "ricci_trace": 11.684658439055902,
+        "weyl_norm": 2.1711646096090345,
+        "kind": "min"
+      }
+    ],
+    "minima": [
+      {
+        "x": 0.8903882032022076,
+        "y": 1.5421976064061853,
+        "r": 1.7807764064044151,
+        "theta": 1.0471975511965979,
+        "U": -1.102287465902346,
+        "eig": [
+          3.671164609898276,
+          8.013493829133903
+        ],
+        "ricci_trace": 11.68465843903218,
+        "weyl_norm": 2.171164609617813,
+        "kind": "min"
+      },
+      {
+        "x": -1.7807764064044151,
+        "y": 0.0,
+        "r": 1.7807764064044151,
+        "theta": 3.141592653589793,
+        "U": -1.1022874659023456,
+        "eig": [
+          3.671164609918917,
+          8.013493829136985
+        ],
+        "ricci_trace": 11.684658439055902,
+        "weyl_norm": 2.1711646096090345,
+        "kind": "min"
+      },
+      {
+        "x": 0.8903882032022076,
+        "y": -1.5421976064061853,
+        "r": 1.7807764064044151,
+        "theta": 5.235987755982988,
+        "U": -1.102287465902346,
+        "eig": [
+          3.671164609898276,
+          8.013493829133903
+        ],
+        "ricci_trace": 11.68465843903218,
+        "weyl_norm": 2.171164609617813,
+        "kind": "min"
+      }
+    ],
+    "hole_radii": [
+      0.4974937185533099,
+      0.49749371855331004,
+      0.4974937185533099
+    ],
+    "U_min": -1.102287465902346,
+    "U_saddle": -0.007087534097654459,
+    "barrier": 1.0951999318046917,
+    "warnings": [],
+    "origin_kind": "max"
+  },
+  "rows": [
+    {
+      "T_ramp": 10,
+      "T_hold": 2000,
+      "n": 2000,
+      "dt": 0.004,
+      "U_saddle": -0.007087534097654459,
+      "first_hit_fraction": 1.0,
+      "first_final_disagreements": 104,
+      "first_ramp_disagreements": 1,
+      "post_ramp_sector_switches": 162,
+      "other_hole_visits": 162,
+      "energy_gap_min": -0.9481014323732454,
+      "energy_gap_median": -0.35768685117286353,
+      "energy_gap_max": 0.01717934126757325,
+      "energy_gap_q99": 0.006151880568061461,
+      "below_saddle_count": 1812,
+      "margin_certified_count": 1810,
+      "max_sampled_hold_energy_error": 2.2096778258262617e-05,
+      "seconds": 7.296
+    },
+    {
+      "T_ramp": 30,
+      "T_hold": 2000,
+      "n": 2000,
+      "dt": 0.004,
+      "U_saddle": -0.007087534097654459,
+      "first_hit_fraction": 1.0,
+      "first_final_disagreements": 1,
+      "first_ramp_disagreements": 0,
+      "post_ramp_sector_switches": 2,
+      "other_hole_visits": 2,
+      "energy_gap_min": -1.0501494812862453,
+      "energy_gap_median": -0.7649930643589582,
+      "energy_gap_max": 0.0030261112214723506,
+      "energy_gap_q99": -0.16998169568975796,
+      "below_saddle_count": 1998,
+      "margin_certified_count": 1998,
+      "max_sampled_hold_energy_error": 2.3363851480384668e-05,
+      "seconds": 2.346
+    },
+    {
+      "T_ramp": 50,
+      "T_hold": 2000,
+      "n": 2000,
+      "dt": 0.004,
+      "U_saddle": -0.007087534097654459,
+      "first_hit_fraction": 1.0,
+      "first_final_disagreements": 0,
+      "first_ramp_disagreements": 0,
+      "post_ramp_sector_switches": 0,
+      "other_hole_visits": 0,
+      "energy_gap_min": -1.089679094499741,
+      "energy_gap_median": -0.8298344130775167,
+      "energy_gap_max": -0.1266205362190146,
+      "energy_gap_q99": -0.2809793049212983,
+      "below_saddle_count": 2000,
+      "margin_certified_count": 2000,
+      "max_sampled_hold_energy_error": 1.9453819775083758e-05,
+      "seconds": 3.279
+    },
+    {
+      "T_ramp": 100,
+      "T_hold": 2000,
+      "n": 2000,
+      "dt": 0.004,
+      "U_saddle": -0.007087534097654459,
+      "first_hit_fraction": 1.0,
+      "first_final_disagreements": 0,
+      "first_ramp_disagreements": 0,
+      "post_ramp_sector_switches": 0,
+      "other_hole_visits": 0,
+      "energy_gap_min": -1.0941335714354785,
+      "energy_gap_median": -0.8780664658445564,
+      "energy_gap_max": -0.22040836032963057,
+      "energy_gap_q99": -0.40905130643628534,
+      "below_saddle_count": 2000,
+      "margin_certified_count": 2000,
+      "max_sampled_hold_energy_error": 1.5020128155240897e-05,
+      "seconds": 2.395
+    },
+    {
+      "T_ramp": 150,
+      "T_hold": 2000,
+      "n": 2000,
+      "dt": 0.004,
+      "U_saddle": -0.007087534097654459,
+      "first_hit_fraction": 1.0,
+      "first_final_disagreements": 0,
+      "first_ramp_disagreements": 0,
+      "post_ramp_sector_switches": 0,
+      "other_hole_visits": 0,
+      "energy_gap_min": -1.0912430639909767,
+      "energy_gap_median": -0.9175342781175913,
+      "energy_gap_max": -0.3615967693243533,
+      "energy_gap_q99": -0.4597043081408756,
+      "below_saddle_count": 2000,
+      "margin_certified_count": 2000,
+      "max_sampled_hold_energy_error": 1.3667759774405042e-05,
+      "seconds": 2.481
+    },
+    {
+      "T_ramp": 200,
+      "T_hold": 2000,
+      "n": 2000,
+      "dt": 0.004,
+      "U_saddle": -0.007087534097654459,
+      "first_hit_fraction": 1.0,
+      "first_final_disagreements": 3,
+      "first_ramp_disagreements": 3,
+      "post_ramp_sector_switches": 0,
+      "other_hole_visits": 3,
+      "energy_gap_min": -1.0930881980026887,
+      "energy_gap_median": -0.9357416846815838,
+      "energy_gap_max": -0.32125044381063045,
+      "energy_gap_q99": -0.507859551011928,
+      "below_saddle_count": 2000,
+      "margin_certified_count": 2000,
+      "max_sampled_hold_energy_error": 1.3405443601510747e-05,
+      "seconds": 2.508
+    },
+    {
+      "T_ramp": 300,
+      "T_hold": 2000,
+      "n": 2000,
+      "dt": 0.004,
+      "U_saddle": -0.007087534097654459,
+      "first_hit_fraction": 1.0,
+      "first_final_disagreements": 14,
+      "first_ramp_disagreements": 14,
+      "post_ramp_sector_switches": 0,
+      "other_hole_visits": 14,
+      "energy_gap_min": -1.0947762257723155,
+      "energy_gap_median": -0.9485658487280534,
+      "energy_gap_max": -0.35150130604571506,
+      "energy_gap_q99": -0.5236454397697499,
+      "below_saddle_count": 2000,
+      "margin_certified_count": 2000,
+      "max_sampled_hold_energy_error": 1.5424589329904315e-05,
+      "seconds": 2.631
+    }
+  ]
+}

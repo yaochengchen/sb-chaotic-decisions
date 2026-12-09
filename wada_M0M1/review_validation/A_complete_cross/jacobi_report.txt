@@ -1,0 +1,24 @@
+jacobi_quick  ln(ell) = 1.050; training full-curve mean squared log error = 0.032307133737902484
+fit selectors: ['3:4:0.5:10', '3:4:0.5:30', '3:4:0.5:100', '3:4:0.5:300']; external calibration: False
+K P gamma T_ramp dt | role | agreeA | mu_exit | Lam50 Lam90 | I_tot weyl_share | ln eps*_meas ln eps*_pred | x50
+3 4   0.5     10 4e-03 | train | 1.0 | +0.342 |  3.19  5.09 |   3.47 0.898 |   -3.98   -4.04 |   1.37
+3 4   0.5     30 4e-03 | train | 1.0 | -0.158 |  3.16  5.94 |   3.64 0.976 |   -4.95   -4.89 |   0.71
+3 4   0.5     50 4e-03 | held_out | 1.0 | -0.225 |  3.92  7.06 |   4.19 0.992 |   -6.28   -6.00 |   0.96
+3 4   0.5    100 4e-03 | train | 1.0 | -0.313 |  4.93  8.92 |   5.05 0.997 |   -8.27   -7.86 |   0.58
+3 4   0.5    150 4e-03 | held_out | 1.0 | -0.350 |  6.14 10.82 |   5.89 0.998 |  -10.43   -9.78 |   0.70
+3 4   0.5    200 4e-03 | held_out | 1.0 | -0.373 |  6.96 12.72 |   6.76 0.999 |  -12.29  -11.68 |   0.22
+3 4   0.5    300 4e-03 | train | 1.0 | -0.387 |  9.09 16.15 |   8.53 1.000 |  -14.93  -15.14 |   0.46
+3 4  0.35     30 4e-03 | held_out | 1.0 | +0.073 |  2.56  5.17 |   3.05 0.956 |   -4.61   -4.12 |   0.39
+3 4  0.35    100 4e-03 | held_out | 1.0 | -0.099 |  3.76  7.16 |   3.58 0.991 |   -6.93   -6.09 |  -0.03
+3 4   0.7     30 4e-03 | held_out | 1.0 | -0.307 |  4.42  7.30 |   5.08 0.988 |   -5.95   -6.28 |   1.45
+3 4   0.7    100 4e-03 | held_out | 1.0 | -0.529 |  6.03 10.24 |   6.83 0.998 |   -8.89   -9.20 |   1.50
+4 6 0.375    100 4e-03 | held_out | 1.0 | -0.051 |  4.61  7.67 |   6.03 0.962 |   -6.84   -6.60 |   0.64
+4 6 0.375    300 4e-03 | held_out | 1.0 | -0.131 |  6.52 10.75 |  10.18 0.992 |  -10.12   -9.72 |   0.60
+4 6 0.375   1000 4e-03 | held_out | 1.0 | -0.183 |  9.87 17.67 |  21.81 0.999 |  -16.59  -16.63 |   0.96
+
+A  integrator sanity: min label agreement = 1.0  (expect >= 0.99)
+B  collapse: spread of ln eps* across configs = 12.61; spread of x50 = 1.52; ratio = 0.12  (geometry explains sensitivity if ratio << 1, e.g. < 0.2)
+C  one-parameter prediction: max |ln eps*_pred - ln eps*_meas| = 0.84
+  train: 4 configs; max log error 0.409; factor 1.506
+  held_out: 10 configs; max log error 0.839; factor 2.313
+D  attribution: see weyl_share and median mu at exit per row (decision before mu = 0 with high weyl_share = 'Weyl makes the decision, the pump sets when').

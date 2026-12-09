@@ -1,0 +1,12 @@
+jacobi_quick  ln(ell) = 1.050; training full-curve mean squared log error = None
+fit selectors: None; external calibration: True
+gamma T_ramp dt | agreeA | mu_exit | Lam50 Lam90 | I_tot weyl_share | ln eps*_meas ln eps*_pred | x50
+0.375    100 4e-03 | 1.0 | -0.051 |  4.61  7.67 |   6.03 0.962 |   -6.84   -6.60 |   0.64
+0.375    300 4e-03 | 1.0 | -0.131 |  6.52 10.75 |  10.18 0.992 |  -10.12   -9.72 |   0.60
+0.375   1000 4e-03 | 1.0 | -0.183 |  9.87 17.67 |  21.81 0.999 |  -16.59  -16.63 |   0.96
+
+A  integrator sanity: min label agreement = 1.0  (expect >= 0.99)
+B  collapse: spread of ln eps* across configs = 9.75; spread of x50 = 0.36; ratio = 0.04  (geometry explains sensitivity if ratio << 1, e.g. < 0.2)
+C  one-parameter prediction: max |ln eps*_pred - ln eps*_meas| = 0.40
+  external_calibration: 3 configs; max log error 0.398; factor 1.489
+D  attribution: see weyl_share and median mu at exit per row (decision before mu = 0 with high weyl_share = 'Weyl makes the decision, the pump sets when').

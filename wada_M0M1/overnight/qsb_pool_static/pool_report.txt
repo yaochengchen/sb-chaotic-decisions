@@ -1,0 +1,46 @@
+qsb_pool.py 0.1.0 (2026-10-30)
+files: 14   thr_dec = 0.9   thr_present = [0.02, 0.05, 0.1]
+errors: bootstrap over lines (needs >= 2 lines; '-' otherwise)
+
+POOLED  series | hbar | lines pts n_unc | f_unc q / TWA | f_allK(thr) q / TWA | K*minP|unc q / TWA | H/lnK q / TWA | L1
+  qline static Tr=300 dE=0.3 hf=0.1  | 0.005   |   1   41   24 | 0.585      / 0.512      | 0.750      / 0.810      | 0.405      / 0.389      | 0.507      / 0.439      | 0.078
+  qline static Tr=300 dE=0.3         | 0.005   |   5  200   39 | 0.195±0.009 / 0.195±0.009 | 0.718±0.047 / 0.667±0.045 | 0.293±0.023 / 0.290±0.020 | 0.152±0.008 / 0.152±0.008 | 0.004
+  qline static Tr=300 dE=3           | 0.005   |   5  205   47 | 0.229±0.029 / 0.180±0.022 | 0.426±0.116 / 0.405±0.162 | 0.183±0.050 / 0.183±0.072 | 0.179±0.024 / 0.138±0.023 | 0.093
+  qline static Tr=300 dE=0.3 hf=0.1  | 0.01    |   1   41   28 | 0.683      / 0.610      | 0.929      / 0.720      | 0.448      / 0.401      | 0.609      / 0.506      | 0.113
+  qline static Tr=300 dE=0.3         | 0.01    |   1   41   10 | 0.244      / 0.244      | 0.900      / 0.900      | 0.391      / 0.388      | 0.218      / 0.218      | 0.006
+  qline static Tr=300 dE=3           | 0.01    |   1   41   11 | 0.268      / 0.268      | 0.000      / 0.000      | 0.005      / 0.000      | 0.167      / 0.156      | 0.189
+
+THRESHOLD SENSITIVITY of f_allK (quantum, pooled): thr_present = 0.02, 0.05, 0.1
+  qline static Tr=300 dE=0.3         | hbar 0.005   | 0.958 / 0.750 / 0.583
+  qline static Tr=300 dE=0.3         | hbar 0.005   | 0.949 / 0.718 / 0.436
+  qline static Tr=300 dE=3           | hbar 0.005   | 0.617 / 0.426 / 0.298
+  qline static Tr=300 dE=0.3         | hbar 0.01    | 1.000 / 0.929 / 0.571
+  qline static Tr=300 dE=0.3         | hbar 0.01    | 1.000 / 0.900 / 0.600
+  qline static Tr=300 dE=3           | hbar 0.01    | 0.000 / 0.000 / 0.000
+
+hbar scaling of pooled f_unc (points with 0 < f_unc < 1 only): ln f_unc = c + slope ln hbar
+  qline static Tr=300 dE=0.3 f_unc_q   slope = 0.222  (n = 2)
+  qline static Tr=300 dE=0.3 f_unc_twa slope = 0.252  (n = 2)
+  qline static Tr=300 dE=0.3 f_unc_q   slope = 0.323  (n = 2)
+  qline static Tr=300 dE=0.3 f_unc_twa slope = 0.323  (n = 2)
+  qline static Tr=300 dE=3 f_unc_q   slope = 0.227  (n = 2)
+  qline static Tr=300 dE=3 f_unc_twa slope = 0.572  (n = 2)
+
+PER LINE  file | hbar Tr tag | pts indep_est crossings | f_unc q/TWA | f_allK q/TWA | H/lnK q | L1
+  qsb_line_qline_static_h0.005_Tr300_dE0.3.npz               | 0.005   300   -          |  41  40.0  4 | 0.220/0.220 | 0.889/0.778 | 0.177 | 0.005
+  qsb_line_qline_static_h0.01_Tr300_dE0.3.npz                | 0.01    300   -          |  41  28.3  4 | 0.244/0.244 | 0.900/0.900 | 0.218 | 0.006
+  qsb_line_qline_static_h0.005_Tr300_dE0.3_hf0.1.npz         | 0.005   300   -          |  41  40.0  8 | 0.585/0.512 | 0.750/0.810 | 0.507 | 0.078
+  qsb_line_qline_static_h0.01_Tr300_dE0.3_hf0.1.npz          | 0.01    300   -          |  41  28.3  8 | 0.683/0.610 | 0.929/0.720 | 0.609 | 0.113
+  qsb_line_qline_static_h0.005_Tr300_dE0.3_phi0.15.npz       | 0.005   300   _phi0.15   |  39  38.0  3 | 0.205/0.205 | 0.625/0.500 | 0.170 | 0.004
+  qsb_line_qline_static_h0.005_Tr300_dE0.3_phi0.45.npz       | 0.005   300   _phi0.45   |  41  40.0  3 | 0.195/0.195 | 0.625/0.625 | 0.135 | 0.004
+  qsb_line_qline_static_h0.005_Tr300_dE0.3_phi0.75.npz       | 0.005   300   _phi0.75   |  41  40.0  5 | 0.195/0.195 | 0.750/0.750 | 0.149 | 0.004
+  qsb_line_qline_static_h0.005_Tr300_dE0.3_phi1.0.npz        | 0.005   300   _phi1.0    |  38  37.0  3 | 0.158/0.158 | 0.667/0.667 | 0.128 | 0.004
+  qsb_line_qline_static_h0.005_Tr300_dE3.npz                 | 0.005   300   -          |  41  40.0  3 | 0.195/0.171 | 0.000/0.000 | 0.118 | 0.142
+  qsb_line_qline_static_h0.01_Tr300_dE3.npz                  | 0.01    300   -          |  41  28.3  3 | 0.268/0.268 | 0.000/0.000 | 0.167 | 0.189
+  qsb_line_qline_static_h0.005_Tr300_dE3_phi0.15.npz         | 0.005   300   _phi0.15   |  41  40.0  3 | 0.244/0.195 | 0.200/0.000 | 0.170 | 0.158
+  qsb_line_qline_static_h0.005_Tr300_dE3_phi0.45.npz         | 0.005   300   _phi0.45   |  41  40.0  2 | 0.122/0.122 | 0.600/0.600 | 0.123 | 0.030
+  qsb_line_qline_static_h0.005_Tr300_dE3_phi0.75.npz         | 0.005   300   _phi0.75   |  41  40.0  7 | 0.293/0.268 | 0.667/0.727 | 0.254 | 0.054
+  qsb_line_qline_static_h0.005_Tr300_dE3_phi1.0.npz          | 0.005   300   _phi1.0    |  41  40.0  4 | 0.293/0.146 | 0.583/0.667 | 0.228 | 0.083
+
+indep_est = (line length) / sqrt(hbar/2): rough number of independent packets on the line;
+crossings = changes of the classical centre label along the line (independent boundary events).

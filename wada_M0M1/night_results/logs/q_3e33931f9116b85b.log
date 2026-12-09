@@ -1,0 +1,11 @@
+step 6000/100000; elapsed 60.5s
+step 12000/100000; elapsed 121.1s
+step 18000/100000; elapsed 181.7s
+step 23880/100000; elapsed 241.8s
+step 29560/100000; elapsed 301.8s
+step 35340/100000; elapsed 361.8s
+step 41120/100000; elapsed 421.9s
+step 46900/100000; elapsed 482.0s
+step 52750/100000; elapsed 542.4s
+step 58600/100000; elapsed 602.5s
+{"job": "q_3e33931f9116b85b", "state": "ok", "seconds": 623.0067065279}

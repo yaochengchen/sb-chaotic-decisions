@@ -1,0 +1,33 @@
+# 2026-10-30 14:36:22  /home/cyc/miniconda3_aarch64/envs/matching-cd/bin/python -u qsb_wave.py --mode line --family qline --static --dE 3.0 --L 1.0 --phi 0.3 --hbar 0.005 --device cuda:0 --out /home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_static_dE3_h0.005
+[14:36:23] qsb_wave.py 0.1.0 (2026-10-30)  backend torch:cuda:0  out=/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_static_dE3_h0.005
+[14:36:24] [line_qline_static_h0.005_Tr300_dE3] E_bound=3.87 r_access=2.94 p_need=3.15 -> Lbox=3.64 pmax=3.94; N=1856 dx=0.003921 pmax_grid=4.01 dt=0.004 T=300 points=41/41 backend=torch:cuda:0
+[14:36:27]     line_qline_static_h0.005_Tr300_dE3 batch 1 t=2.232: all norms < 0.0001, stop
+[14:36:30]     line_qline_static_h0.005_Tr300_dE3 batch 2 t=1.984: all norms < 0.0001, stop
+[14:36:38]     line_qline_static_h0.005_Tr300_dE3 batch 3 t=8.68: all norms < 0.0001, stop
+[14:36:42]     line_qline_static_h0.005_Tr300_dE3 batch 4 t=3.472: all norms < 0.0001, stop
+[14:36:51]     line_qline_static_h0.005_Tr300_dE3 batch 5 t=10.66: all norms < 0.0001, stop
+[14:36:52]     line_qline_static_h0.005_Tr300_dE3 batch 6 t=4.464: all norms < 0.0001, stop
+[14:36:54] [line_qline_static_h0.005_Tr300_dE3] f_unc q/TWA = 0.195/0.171  f_allK q/TWA = 0.000/0.000  L1 = 0.142  (28s quantum, 1s classical)
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "line", "family": "qline", "hbar": [0.005], "T_ramp": [10.0, 30.0, 100.0], "hx": [0.0], "static": true, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 1.0, "n_line": 41, "phi": 0.3, "center": [0.0, 0.0], "dE": 3.0, "Lbox": 3.0, "N": 0, "pmax": 3.0, "dt": 0.004, "W0": 0.5, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 8, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 2000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:0", "seed": 12345, "tag": "", "out": "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_static_dE3_h0.005"}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  qline static Tr=300 dE=3.0   | 0.005   | 0.195 / 0.171 | 0.000 / 0.000 | 0.130 / 0.122 | 0.142 | 1.000 1.15e-05 | 1856
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "line", "family": "qline", "hbar": [0.005], "T_ramp": [10.0, 30.0, 100.0], "hx": [0.0], "static": true, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 1.0, "n_line": 41, "phi": 0.3, "center": [0.0, 0.0], "dE": 3.0, "Lbox": 3.0, "N": 0, "pmax": 3.0, "dt": 0.004, "W0": 0.5, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 8, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 2000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:0", "seed": 12345, "tag": "", "out": "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_static_dE3_h0.005"}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  qline static Tr=300 dE=3.0   | 0.005   | 0.195 / 0.171 | 0.000 / 0.000 | 0.130 / 0.122 | 0.142 | 1.000 1.15e-05 | 1856
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+[14:36:54] done

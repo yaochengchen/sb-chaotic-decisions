@@ -1,0 +1,10 @@
+jacobi_quick  ln(ell) fitted = 1.150  (mean squared log error 0.015)
+gamma T_ramp dt | agreeA | mu_exit | Lam50 Lam90 | I_tot weyl_share | ln eps*_meas ln eps*_pred | x50
+0.375    300 4e-03 | 1.0 | -0.133 |  6.45 10.75 |  10.07 0.992 |   -9.88   -9.61 |   0.66
+0.375   1000 4e-03 | 1.0 | -0.175 |  9.73 17.49 |  21.32 0.999 |  -16.16  -16.32 |   0.58
+0.375   1000 2e-03 | 1.0 | -0.181 |  9.79 17.74 |  21.88 0.999 |  -16.05  -16.61 |   0.50
+
+A  integrator sanity: min label agreement = 1.0  (expect >= 0.99)
+B  collapse: spread of ln eps* across configs = 6.28; spread of x50 = 0.16; ratio = 0.03  (geometry explains sensitivity if ratio << 1, e.g. < 0.2)
+C  one-parameter prediction: max |ln eps*_pred - ln eps*_meas| = 0.56  (pass if < 1)
+D  attribution: see weyl_share and median mu at exit per row (decision before mu = 0 with high weyl_share = 'Weyl makes the decision, the pump sets when').

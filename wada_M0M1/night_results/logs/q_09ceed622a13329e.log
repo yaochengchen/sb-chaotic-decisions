@@ -1,0 +1,7 @@
+step 4000/50000; elapsed 60.9s
+step 7940/50000; elapsed 121.0s
+step 11750/50000; elapsed 181.5s
+step 15610/50000; elapsed 241.5s
+step 19450/50000; elapsed 301.6s
+step 23360/50000; elapsed 361.6s
+{"job": "q_09ceed622a13329e", "state": "ok", "seconds": 382.364532164298}

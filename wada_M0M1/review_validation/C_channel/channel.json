@@ -1,0 +1,324 @@
+{
+  "args": {
+    "hbar": [
+      0.001,
+      0.0025,
+      0.005,
+      0.01,
+      0.02
+    ],
+    "gamma": 0.5,
+    "kappa": 1.0,
+    "ntheta": 1024,
+    "out": "review_validation/C_channel"
+  },
+  "eclassical": 0.8391734950083306,
+  "equantum_HH": 0.6339745962155614,
+  "assumptions": "The phenomenological energy-budget recipe is unchanged. Exact frozen saddle geometry is substituted; phase-volume variant uses Omega_s=(2*pi*hbar*budget)^2/2. Observed data never set a model parameter.",
+  "rows": [
+    {
+      "recipe": "HH_harmonic",
+      "hbar": 0.001,
+      "mu_classical": -0.16659969835736124,
+      "mu_quantum": -0.14892316231987074,
+      "delta_mu": 0.017676536037490503,
+      "observed_2d": 0.02,
+      "relative_error": -0.11617319812547489
+    },
+    {
+      "recipe": "HH_harmonic",
+      "hbar": 0.0025,
+      "mu_classical": -0.24035336914433522,
+      "mu_quantum": -0.21485143226628228,
+      "delta_mu": 0.02550193687805294,
+      "observed_2d": 0.031,
+      "relative_error": -0.17735687490151808
+    },
+    {
+      "recipe": "HH_harmonic",
+      "hbar": 0.005,
+      "mu_classical": -0.317148171966868,
+      "mu_quantum": -0.2834981645162461,
+      "delta_mu": 0.03365000745062191,
+      "observed_2d": 0.043,
+      "relative_error": -0.21744168719483925
+    },
+    {
+      "recipe": "HH_harmonic",
+      "hbar": 0.01,
+      "mu_classical": -0.41847952179744463,
+      "mu_quantum": -0.3740780707687821,
+      "delta_mu": 0.04440145102866255,
+      "observed_2d": 0.06,
+      "relative_error": -0.2599758161889574
+    },
+    {
+      "recipe": "HH_harmonic",
+      "hbar": 0.02,
+      "mu_classical": -0.5521870395081747,
+      "mu_quantum": -0.4935989736260705,
+      "delta_mu": 0.05858806588210419,
+      "observed_2d": 0.083,
+      "relative_error": -0.2941196881674194
+    },
+    {
+      "recipe": "quartic_barrier_only",
+      "hbar": 0.001,
+      "mu_classical": -0.158989197432604,
+      "mu_quantum": -0.1428611408194786,
+      "delta_mu": 0.016128056613125413,
+      "observed_2d": 0.02,
+      "relative_error": -0.1935971693437294
+    },
+    {
+      "recipe": "quartic_barrier_only",
+      "hbar": 0.0025,
+      "mu_classical": -0.22429283096273744,
+      "mu_quantum": -0.20208083579371922,
+      "delta_mu": 0.022211995169018228,
+      "observed_2d": 0.031,
+      "relative_error": -0.2834840268058636
+    },
+    {
+      "recipe": "quartic_barrier_only",
+      "hbar": 0.005,
+      "mu_classical": -0.2887452405842762,
+      "mu_quantum": -0.26096127131174046,
+      "delta_mu": 0.027783969272535736,
+      "observed_2d": 0.043,
+      "relative_error": -0.3538611797084712
+    },
+    {
+      "recipe": "quartic_barrier_only",
+      "hbar": 0.01,
+      "mu_classical": -0.36787335433600665,
+      "mu_quantum": -0.33406347973127765,
+      "delta_mu": 0.03380987460472901,
+      "observed_2d": 0.06,
+      "relative_error": -0.4365020899211832
+    },
+    {
+      "recipe": "quartic_barrier_only",
+      "hbar": 0.02,
+      "mu_classical": -0.4607797613584055,
+      "mu_quantum": -0.42180603882510775,
+      "delta_mu": 0.03897372253329773,
+      "observed_2d": 0.083,
+      "relative_error": -0.5304370779120756
+    },
+    {
+      "recipe": "quartic_barrier_and_frequency",
+      "hbar": 0.001,
+      "mu_classical": -0.158989197432604,
+      "mu_quantum": -0.14019527647427882,
+      "delta_mu": 0.01879392095832519,
+      "observed_2d": 0.02,
+      "relative_error": -0.06030395208374062
+    },
+    {
+      "recipe": "quartic_barrier_and_frequency",
+      "hbar": 0.0025,
+      "mu_classical": -0.22429283096273744,
+      "mu_quantum": -0.19656711195101478,
+      "delta_mu": 0.02772571901172266,
+      "observed_2d": 0.031,
+      "relative_error": -0.10562196736378515
+    },
+    {
+      "recipe": "quartic_barrier_and_frequency",
+      "hbar": 0.005,
+      "mu_classical": -0.2887452405842762,
+      "mu_quantum": -0.25144009501741005,
+      "delta_mu": 0.03730514556686615,
+      "observed_2d": 0.043,
+      "relative_error": -0.1324384751891593
+    },
+    {
+      "recipe": "quartic_barrier_and_frequency",
+      "hbar": 0.01,
+      "mu_classical": -0.36787335433600665,
+      "mu_quantum": -0.31772246951048017,
+      "delta_mu": 0.05015088482552649,
+      "observed_2d": 0.06,
+      "relative_error": -0.16415191957455855
+    },
+    {
+      "recipe": "quartic_barrier_and_frequency",
+      "hbar": 0.02,
+      "mu_classical": -0.4607797613584055,
+      "mu_quantum": -0.39414848407553754,
+      "delta_mu": 0.06663127728286794,
+      "observed_2d": 0.083,
+      "relative_error": -0.19721352671243453
+    },
+    {
+      "recipe": "quartic_phase_volume",
+      "hbar": 0.001,
+      "mu_classical": -0.15567876715361287,
+      "mu_quantum": -0.13732062592907393,
+      "delta_mu": 0.018358141224538937,
+      "observed_2d": 0.02,
+      "relative_error": -0.08209293877305313
+    },
+    {
+      "recipe": "quartic_phase_volume",
+      "hbar": 0.0025,
+      "mu_classical": -0.219722246315214,
+      "mu_quantum": -0.19265627030222207,
+      "delta_mu": 0.027065976012991932,
+      "observed_2d": 0.031,
+      "relative_error": -0.12690399958090537
+    },
+    {
+      "recipe": "quartic_phase_volume",
+      "hbar": 0.005,
+      "mu_classical": -0.2829993389998905,
+      "mu_quantum": -0.24660579838366364,
+      "delta_mu": 0.03639354061622685,
+      "observed_2d": 0.043,
+      "relative_error": -0.1536385903203058
+    },
+    {
+      "recipe": "quartic_phase_volume",
+      "hbar": 0.01,
+      "mu_classical": -0.3607996808101819,
+      "mu_quantum": -0.3119170530625441,
+      "delta_mu": 0.0488826277476378,
+      "observed_2d": 0.06,
+      "relative_error": -0.18528953753937005
+    },
+    {
+      "recipe": "quartic_phase_volume",
+      "hbar": 0.02,
+      "mu_classical": -0.4523982486673917,
+      "mu_quantum": -0.3875127391828488,
+      "delta_mu": 0.06488550948454291,
+      "observed_2d": 0.083,
+      "relative_error": -0.2182468736802059
+    },
+    {
+      "recipe": "quartic_1d_harmonic",
+      "hbar": 0.001,
+      "mu_classical": -0.11324530837899678,
+      "mu_quantum": -0.13043051900179448,
+      "delta_mu": -0.017185210622797695,
+      "observed_2d": null,
+      "relative_error": null
+    },
+    {
+      "recipe": "quartic_1d_harmonic",
+      "hbar": 0.0025,
+      "mu_classical": -0.16093308150454144,
+      "mu_quantum": -0.18486467970134757,
+      "delta_mu": -0.023931598196806125,
+      "observed_2d": null,
+      "relative_error": null
+    },
+    {
+      "recipe": "quartic_1d_harmonic",
+      "hbar": 0.005,
+      "mu_classical": -0.2089227701358394,
+      "mu_quantum": -0.239273296657975,
+      "delta_mu": -0.0303505265221356,
+      "observed_2d": null,
+      "relative_error": null
+    },
+    {
+      "recipe": "quartic_1d_harmonic",
+      "hbar": 0.01,
+      "mu_classical": -0.26954410130310846,
+      "mu_quantum": -0.30734710926109976,
+      "delta_mu": -0.0378030079579913,
+      "observed_2d": null,
+      "relative_error": null
+    },
+    {
+      "recipe": "quartic_1d_harmonic",
+      "hbar": 0.02,
+      "mu_classical": -0.344560469423956,
+      "mu_quantum": -0.39021196504181305,
+      "delta_mu": -0.04565149561785703,
+      "observed_2d": null,
+      "relative_error": null
+    }
+  ],
+  "fits": {
+    "HH_harmonic": {
+      "exponent": 0.3999999999999496,
+      "prefactor": 0.28015421632103626
+    },
+    "quartic_1d_harmonic": {
+      "exponent": 0.32769926356313944,
+      "prefactor": 0.1686755499825954
+    },
+    "quartic_barrier_and_frequency": {
+      "exponent": 0.4234995676411988,
+      "prefactor": 0.35092848070595356
+    },
+    "quartic_barrier_only": {
+      "exponent": 0.29751502908254424,
+      "prefactor": 0.12999100842165848
+    },
+    "quartic_phase_volume": {
+      "exponent": 0.4224629617233427,
+      "prefactor": 0.34041126179786524
+    },
+    "observed_2d": {
+      "exponent": 0.47534503548113394,
+      "prefactor": 0.5340897228719068
+    },
+    "observed_1d_Tr300": {
+      "exponent": 0.47020443312642746,
+      "prefactor": 0.4216260686888985
+    }
+  },
+  "quadrature_checks": [
+    {
+      "mu": -0.5,
+      "Omega": 0.010908307824288166,
+      "relative_quadrature_change": 5.8131277569373196e-11
+    },
+    {
+      "mu": -0.3,
+      "Omega": 0.0004818197492476418,
+      "relative_quadrature_change": 2.230327034169477e-11
+    },
+    {
+      "mu": -0.1,
+      "Omega": 1.3931641350509843e-06,
+      "relative_quadrature_change": 1.4765966227514582e-11
+    },
+    {
+      "mu": -0.01,
+      "Omega": 1.2255235214919567e-11,
+      "relative_quadrature_change": 1.2932543924648598e-11
+    }
+  ],
+  "delta_convergence": [
+    {
+      "hbar": 0.001,
+      "delta_mu_fine": 0.01835814122446286,
+      "absolute_change": 7.607803276243885e-14
+    },
+    {
+      "hbar": 0.0025,
+      "delta_mu_fine": 0.0270659760128511,
+      "absolute_change": 1.408317906737011e-13
+    },
+    {
+      "hbar": 0.005,
+      "delta_mu_fine": 0.036393540615983516,
+      "absolute_change": 2.433331314222187e-13
+    },
+    {
+      "hbar": 0.01,
+      "delta_mu_fine": 0.048882627747166396,
+      "absolute_change": 4.714006962558415e-13
+    },
+    {
+      "hbar": 0.02,
+      "delta_mu_fine": 0.06488550948341082,
+      "absolute_change": 1.1320944182102721e-12
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "fits": {
+    "HH_harmonic": {
+      "exponent": 0.3999999999999496,
+      "prefactor": 0.28015421632103626
+    },
+    "quartic_1d_harmonic": {
+      "exponent": 0.32769926356313944,
+      "prefactor": 0.1686755499825954
+    },
+    "quartic_barrier_and_frequency": {
+      "exponent": 0.4234995676411988,
+      "prefactor": 0.35092848070595356
+    },
+    "quartic_barrier_only": {
+      "exponent": 0.29751502908254424,
+      "prefactor": 0.12999100842165848
+    },
+    "quartic_phase_volume": {
+      "exponent": 0.4224629617233427,
+      "prefactor": 0.34041126179786524
+    },
+    "observed_2d": {
+      "exponent": 0.47848192943016377,
+      "prefactor": 0.5444190912756068
+    },
+    "observed_1d_Tr300": {
+      "exponent": 0.47020443312642746,
+      "prefactor": 0.4216260686888985
+    }
+  },
+  "delta_convergence": [
+    {
+      "hbar": 0.001,
+      "delta_mu_fine": 0.01835814122446286,
+      "absolute_change": 7.607803276243885e-14
+    },
+    {
+      "hbar": 0.0025,
+      "delta_mu_fine": 0.0270659760128511,
+      "absolute_change": 1.408317906737011e-13
+    },
+    {
+      "hbar": 0.005,
+      "delta_mu_fine": 0.036393540615983516,
+      "absolute_change": 2.433331314222187e-13
+    },
+    {
+      "hbar": 0.01,
+      "delta_mu_fine": 0.048882627747166396,
+      "absolute_change": 4.714006962558415e-13
+    },
+    {
+      "hbar": 0.02,
+      "delta_mu_fine": 0.06488550948341082,
+      "absolute_change": 1.1320944182102721e-12
+    }
+  ]
+}

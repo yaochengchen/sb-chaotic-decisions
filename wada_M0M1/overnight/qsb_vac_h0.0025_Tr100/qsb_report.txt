@@ -1,0 +1,11 @@
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"mode": "vacuum", "family": "origin_p", "hbar": [0.0025], "T_ramp": [100.0], "hx": [0.0, -0.005, -0.01, -0.02], "static": false, "T_static": 300.0, "K": 3, "gamma": 0.5, "kappa": 1.0, "P": 4.0, "mu0": -1.0, "mu1": 0.5, "ramp_shape": "linear", "T_hold": 100.0, "hole_frac": 0.3, "L": 0.3, "n_line": 41, "phi": 0.3, "center": [0.0, 0.0], "dE": 0.3, "Lbox": 3.0, "N": 0, "pmax": 3.0, "dt": 0.004, "W0": 0.5, "W0_edge": 0.5, "edge_frac": 0.85, "batch": 8, "rec_dt": 0.25, "stop_norm": 0.0001, "snap_mu": [-0.8, -0.5, -0.35, -0.2, 0.0, 0.3], "n_twa": 8000, "dt_cl": 0.004, "chunk": 1000000, "device": "cuda:1", "seed": 12345, "tag": "", "out": "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_vac_h0.0025_Tr100"}
+
+VACUUM  hbar T_ramp hx | P_q | P_TWA | p_lowest q / TWA | mu_dec q / TWA | resolved left | N
+  0.0025  100    0       | 0.3333;0.3333;0.3333 | 0.3334;0.3332;0.3334 | 0.333 / 0.333 | +0.030 / -0.002 | 1.000 8.29e-05 | 2336
+  0.0025  100    -0.005  | 0.0753;0.8494;0.0753 | 0.1270;0.7494;0.1236 | 0.849 / 0.749 | -0.014 / -0.028 | 1.000 8.77e-05 | 2336
+  0.0025  100    -0.01   | 0.0044;0.9910;0.0044 | 0.0348;0.9310;0.0343 | 0.991 / 0.931 | -0.082 / -0.079 | 1.000 9.56e-05 | 2336
+  0.0025  100    -0.02   | 0.0000;0.9999;0.0000 | 0.0011;0.9979;0.0010 | 1.000 / 0.998 | -0.189 / -0.190 | 1.000 9.77e-05 | 2336
+checks: hx = 0 -> P_k = 1/K (quantum exactly by symmetry up to grid; TWA within sampling);
+        resolved_q + left_norm close to 1 (otherwise probability reached the edge absorber).
+classical mu_exit reference (jacobi_n1e4, momentum square L=0.3, not the vacuum): Tr10: +0.345, Tr30: -0.159, Tr100: -0.306, Tr300: -0.388

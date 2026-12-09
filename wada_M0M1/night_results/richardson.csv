@@ -1,0 +1,4 @@
+hbar,Tr,delta_dt,delta_half,delta_quarter,observed_order,sign_consistent,note
+0.0025,300.0,0.03198798451462359,0.031988090719738516,0.031988117285656203,1.999204794220598,True,Empirical ratio of deterministic delay differences; small differences may be dominated by quantile interpolation.
+0.005,300.0,0.04233846697199517,0.042338519226517435,0.0423385322976596,1.9991706871137713,True,Empirical ratio of deterministic delay differences; small differences may be dominated by quantile interpolation.
+0.01,300.0,0.055159239587112774,0.05515923274461487,0.05515923103636988,2.002008191606186,True,Empirical ratio of deterministic delay differences; small differences may be dominated by quantile interpolation.

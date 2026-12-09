@@ -1,0 +1,3 @@
+elapsed 1.140 h; {'ok': 1278}
+CPU worker processes 110; GPU workers 2 x 4 CPU threads
+

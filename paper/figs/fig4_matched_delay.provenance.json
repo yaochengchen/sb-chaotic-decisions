@@ -1,0 +1,45 @@
+{
+  "data": {
+    "quantum_summary.csv": "0a0faeb12e3257247a9c7aa7bd2a6cca94c01bd0ae7b4f1075a1d8b17fa55836",
+    "transverse_interventions.csv": "3f7d0e0d2f9dfcb66418a97286a395e05eeda7d1f223196447382c718ae97e7b",
+    "analysis.json": "f60c527ab0784bb5c6052140f4196b68a83531c8cc5f8cb710db07749de46646"
+  },
+  "panels": {
+    "delay_Tr30": [
+      "q_c24b78d5c28d3f94",
+      "q_cdf99b9423e2c78c",
+      "q_b26dbbab527f3d2a",
+      "q_7eccf71feff28593",
+      "q_8efc0f25e37630a5",
+      "q_9f760d71ee2c4a74"
+    ],
+    "delay_Tr100": [
+      "q_0e3a88631e0ccafc",
+      "q_e1f7d06bb9aea4cb",
+      "q_214e1db4e2ac8c39",
+      "q_b1e8d624f05bc5ca",
+      "q_29291f8290fe24da",
+      "q_8bb1c84caa75b352"
+    ],
+    "delay_Tr300": [
+      "q_3e33931f9116b85b",
+      "q_37a5ceacd03675f1",
+      "q_18b150f4576b9826",
+      "q_0e2488d447ec00d5",
+      "q_03e75ef17a20bbd9",
+      "q_05904d3ac8a1d202"
+    ],
+    "intervention_eta0.05": [
+      "q_22b0b8c8e0b0a0a7",
+      "q_41dd174d356565d9",
+      "q_19fdc18a17e5a102",
+      "q_d35ed73ac9f9e8bd"
+    ],
+    "intervention_eta0.1": [
+      "q_e79582e28a317c85",
+      "q_c443b089ba971e32",
+      "q_861f6a4ce96c9104",
+      "q_668258fa9669b5be"
+    ]
+  }
+}

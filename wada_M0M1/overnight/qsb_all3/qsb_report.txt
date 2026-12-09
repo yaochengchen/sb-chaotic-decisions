@@ -1,0 +1,188 @@
+qsb_wave.py 0.1.0 (2026-10-30)
+args: {"collect_from": ["/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_conv_line_h0.001_Tr10_dthalf", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_conv_line_h0.0025_Tr10_dthalf", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_conv_line_h0.005_Tr30_bigN", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_conv_line_h0.005_Tr30_dthalf", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_conv_vac_h0.005_Tr100_dthalf", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_dir_Tr10_phi0.05", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_dir_Tr10_phi0.12", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_dir_Tr10_phi0.19", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_dir_Tr10_phi0.26", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_dir_Tr10_phi0.33", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_dir_Tr10_phi0.40", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_dir_Tr10_phi0.47", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_lad_Tr10_h0.0016_phi0.12", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_lad_Tr10_h0.0016_phi0.3", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_lad_Tr10_h0.0016_phi0.40", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_lad_Tr15_h0.001_phi0.12", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_lad_Tr15_h0.001_phi0.3", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_lad_Tr15_h0.001_phi0.40", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_lad_Tr20_h0.0005_phi0.12", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_lad_Tr20_h0.0005_phi0.3", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_lad_Tr20_h0.0005_phi0.40", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_lad_Tr5_h0.0025_phi0.12", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_lad_Tr5_h0.0025_phi0.3", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_lad_Tr5_h0.0025_phi0.40", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.0005_Tr10", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.0005_Tr10_phi0.12", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.0005_Tr10_phi0.40", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.0005_Tr30", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.001_Tr10_phi0.12", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.001_Tr10_phi0.3", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.001_Tr10_phi0.40", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.001_Tr30", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.0025_Tr10", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.0025_Tr100", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.0025_Tr30", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.0025_Tr300", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.005_Tr10", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.005_Tr100", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.005_Tr30", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.005_Tr300", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.01_Tr10", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.01_Tr100", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.01_Tr30", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.01_Tr300", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.02_Tr10", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.02_Tr100", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_line_h0.02_Tr30", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_static_dE0.3_W00.25", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_static_dE0.3_h0.005", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_static_dE0.3_h0.01", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_static_dE0.3_hf0.1_h0.005", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_static_dE0.3_hf0.1_h0.01", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_static_dE0.3_phi0.15", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_static_dE0.3_phi0.45", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_static_dE0.3_phi0.75", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_static_dE0.3_phi1.0", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_static_dE3_W00.25", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_static_dE3_W01.0", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_static_dE3_h0.005", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_static_dE3_h0.01", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_static_dE3_phi0.15", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_static_dE3_phi0.45", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_static_dE3_phi0.75", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_static_dE3_phi1.0", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_vac_h0.001_Tr100", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_vac_h0.0025_Tr10", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_vac_h0.0025_Tr100", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_vac_h0.0025_Tr30", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_vac_h0.0025_Tr300", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_vac_h0.005_Tr10", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_vac_h0.005_Tr100", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_vac_h0.005_Tr30", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_vac_h0.005_Tr300", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_vac_h0.01_Tr10", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_vac_h0.01_Tr100", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_vac_h0.01_Tr30", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_vac_h0.01_Tr300", "/home/cyc/software/garbage_papers/geodesic/wada_M0M1/overnight/qsb_vac_h0.02"], "static": false}
+
+LINE  series | hbar | f_unc q / TWA | f_allK q / TWA | H q / TWA | L1 | resolved_q left_norm | N
+  origin_p Tr=10               | 0.0025  | 0.707 / 0.732 | 0.448 / 0.467 | 0.584 / 0.607 | 0.029 | 1.000 5.52e-05 | 2336.0
+  origin_p Tr=10               | 0.005   | 0.878 / 1.000 | 0.528 / 0.537 | 0.730 / 0.770 | 0.045 | 1.000 6.40e-05 | 1184.0
+  origin_p Tr=10               | 0.01    | 1.000 / 1.000 | 0.732 / 1.000 | 0.852 / 0.916 | 0.078 | 1.000 6.65e-05 | 608.0
+  origin_p Tr=10               | 0.02    | 1.000 / 1.000 | 1.000 / 1.000 | 0.958 / 1.016 | 0.107 | 1.000 7.36e-05 | 320.0
+  origin_p Tr=30               | 0.0025  | 1.000 / 1.000 | 1.000 / 1.000 | 0.979 / 0.992 | 0.048 | 1.000 4.20e-05 | 2336.0
+  origin_p Tr=30               | 0.005   | 1.000 / 1.000 | 1.000 / 1.000 | 1.030 / 1.042 | 0.061 | 1.000 4.70e-05 | 1184.0
+  origin_p Tr=30               | 0.01    | 1.000 / 1.000 | 1.000 / 1.000 | 1.048 / 1.070 | 0.084 | 1.000 5.41e-05 | 608.0
+  origin_p Tr=30               | 0.02    | 1.000 / 1.000 | 1.000 / 1.000 | 1.066 / 1.086 | 0.101 | 1.000 6.87e-05 | 320.0
+  origin_p Tr=100              | 0.0025  | 1.000 / 1.000 | 1.000 / 1.000 | 1.070 / 1.079 | 0.089 | 1.000 3.42e-05 | 2336.0
+  origin_p Tr=100              | 0.005   | 1.000 / 1.000 | 1.000 / 1.000 | 1.078 / 1.088 | 0.122 | 1.000 4.48e-05 | 1184.0
+  origin_p Tr=100              | 0.01    | 1.000 / 1.000 | 1.000 / 1.000 | 1.064 / 1.094 | 0.178 | 1.000 5.73e-05 | 608.0
+  origin_p Tr=100              | 0.02    | 1.000 / 1.000 | 1.000 / 1.000 | 1.066 / 1.097 | 0.161 | 1.000 7.09e-05 | 320.0
+  origin_p Tr=300              | 0.0025  | 1.000 / 1.000 | 1.000 / 1.000 | 1.081 / 1.091 | 0.113 | 1.000 3.51e-05 | 2336.0
+  origin_p Tr=300              | 0.005   | 1.000 / 1.000 | 1.000 / 1.000 | 1.089 / 1.095 | 0.086 | 1.000 4.53e-05 | 1184.0
+  origin_p Tr=300              | 0.01    | 1.000 / 1.000 | 1.000 / 1.000 | 1.080 / 1.097 | 0.117 | 1.000 5.96e-05 | 608.0
+  origin_p Tr=30 _bigN         | 0.005   | 1.000 / 1.000 | 1.000 / 1.000 | 1.030 / 1.042 | 0.061 | 1.000 4.70e-05 | 1760.0
+  origin_p Tr=10 _dthalf       | 0.001   | 0.585 / 0.585 | 0.292 / 0.292 | 0.405 / 0.418 | 0.017 | 1.000 4.71e-05 | 6144.0
+  origin_p Tr=10 _dthalf       | 0.0025  | 0.707 / 0.732 | 0.448 / 0.467 | 0.584 / 0.607 | 0.029 | 1.000 5.48e-05 | 2336.0
+  origin_p Tr=30 _dthalf       | 0.005   | 1.000 / 1.000 | 1.000 / 1.000 | 1.030 / 1.042 | 0.061 | 1.000 4.59e-05 | 1184.0
+  origin_p Tr=10 _phi0.05      | 0.0025  | 0.610 / 0.610 | 0.600 / 0.600 | 0.538 / 0.550 | 0.018 | 1.000 5.50e-05 | 2336.0
+  origin_p Tr=10 _phi0.05      | 0.005   | 0.659 / 0.683 | 0.815 / 0.857 | 0.651 / 0.685 | 0.037 | 1.000 6.34e-05 | 1184.0
+  origin_p Tr=10 _phi0.05      | 0.01    | 0.805 / 1.000 | 0.879 / 0.951 | 0.788 / 0.860 | 0.085 | 1.000 6.20e-05 | 608.0
+  origin_p Tr=10 _phi0.05      | 0.02    | 1.000 / 1.000 | 1.000 / 1.000 | 0.924 / 0.988 | 0.113 | 1.000 7.39e-05 | 320.0
+  origin_p Tr=5 _phi0.12       | 0.0025  | 0.683 / 0.683 | 0.750 / 0.750 | 0.629 / 0.641 | 0.022 | 1.000 5.32e-05 | 2336.0
+  origin_p Tr=10 _phi0.12      | 0.0005  | 0.512 / 0.512 | 0.238 / 0.238 | 0.359 / 0.363 | 0.008 | 1.000 4.33e-05 | 12288.0
+  origin_p Tr=10 _phi0.12      | 0.001   | 0.537 / 0.537 | 0.364 / 0.364 | 0.428 / 0.433 | 0.010 | 1.000 4.36e-05 | 6144.0
+  origin_p Tr=10 _phi0.12      | 0.0016  | 0.585 / 0.585 | 0.458 / 0.458 | 0.480 / 0.488 | 0.014 | 1.000 5.45e-05 | 3840.0
+  origin_p Tr=10 _phi0.12      | 0.0025  | 0.610 / 0.610 | 0.600 / 0.600 | 0.540 / 0.553 | 0.020 | 1.000 5.99e-05 | 2336.0
+  origin_p Tr=10 _phi0.12      | 0.005   | 0.659 / 0.683 | 0.741 / 0.893 | 0.663 / 0.701 | 0.041 | 1.000 6.32e-05 | 1184.0
+  origin_p Tr=10 _phi0.12      | 0.01    | 1.000 / 1.000 | 0.683 / 0.951 | 0.799 / 0.870 | 0.084 | 1.000 6.54e-05 | 608.0
+  origin_p Tr=10 _phi0.12      | 0.02    | 1.000 / 1.000 | 1.000 / 1.000 | 0.930 / 0.993 | 0.111 | 1.000 7.38e-05 | 320.0
+  origin_p Tr=15 _phi0.12      | 0.001   | 0.512 / 0.512 | 0.571 / 0.619 | 0.471 / 0.488 | 0.023 | 1.000 4.87e-05 | 6144.0
+  origin_p Tr=20 _phi0.12      | 0.0005  | 0.537 / 0.537 | 0.955 / 0.955 | 0.527 / 0.537 | 0.021 | 1.000 5.03e-05 | 12288.0
+  origin_p Tr=10 _phi0.19      | 0.0025  | 0.610 / 0.610 | 0.520 / 0.600 | 0.549 / 0.564 | 0.023 | 1.000 5.69e-05 | 2336.0
+  origin_p Tr=10 _phi0.19      | 0.005   | 0.683 / 0.732 | 0.714 / 0.767 | 0.684 / 0.726 | 0.043 | 1.000 6.43e-05 | 1184.0
+  origin_p Tr=10 _phi0.19      | 0.01    | 1.000 / 1.000 | 0.659 / 1.000 | 0.817 / 0.884 | 0.080 | 1.000 6.56e-05 | 608.0
+  origin_p Tr=10 _phi0.19      | 0.02    | 1.000 / 1.000 | 1.000 / 1.000 | 0.939 / 1.000 | 0.109 | 1.000 7.37e-05 | 320.0
+  origin_p Tr=10 _phi0.26      | 0.0025  | 0.634 / 0.659 | 0.500 / 0.519 | 0.568 / 0.590 | 0.027 | 1.000 5.34e-05 | 2336.0
+  origin_p Tr=10 _phi0.26      | 0.005   | 0.805 / 0.902 | 0.606 / 0.595 | 0.712 / 0.754 | 0.045 | 1.000 6.18e-05 | 1184.0
+  origin_p Tr=10 _phi0.26      | 0.01    | 1.000 / 1.000 | 0.707 / 1.000 | 0.839 / 0.903 | 0.078 | 1.000 6.60e-05 | 608.0
+  origin_p Tr=10 _phi0.26      | 0.02    | 1.000 / 1.000 | 1.000 / 1.000 | 0.951 / 1.011 | 0.109 | 1.000 7.37e-05 | 320.0
+  origin_p Tr=5 _phi0.3        | 0.0025  | 0.707 / 0.707 | 0.586 / 0.586 | 0.598 / 0.609 | 0.021 | 1.000 5.19e-05 | 2336.0
+  origin_p Tr=10 _phi0.3       | 0.0005  | 0.415 / 0.439 | 0.176 / 0.167 | 0.296 / 0.301 | 0.011 | 1.000 5.03e-05 | 12288.0
+  origin_p Tr=10 _phi0.3       | 0.001   | 0.585 / 0.585 | 0.292 / 0.292 | 0.405 / 0.418 | 0.017 | 1.000 4.46e-05 | 6144.0
+  origin_p Tr=10 _phi0.3       | 0.0016  | 0.634 / 0.634 | 0.385 / 0.385 | 0.492 / 0.508 | 0.023 | 1.000 4.97e-05 | 3840.0
+  origin_p Tr=15 _phi0.3       | 0.001   | 0.756 / 0.805 | 0.387 / 0.455 | 0.570 / 0.598 | 0.031 | 1.000 5.45e-05 | 6144.0
+  origin_p Tr=20 _phi0.3       | 0.0005  | 0.659 / 0.659 | 0.593 / 0.630 | 0.529 / 0.538 | 0.017 | 1.000 4.78e-05 | 12288.0
+  origin_p Tr=30 _phi0.3       | 0.0005  | 0.854 / 0.854 | 0.714 / 0.800 | 0.729 / 0.746 | 0.030 | 1.000 5.31e-05 | 12288.0
+  origin_p Tr=30 _phi0.3       | 0.001   | 0.951 / 0.951 | 0.974 / 1.000 | 0.858 / 0.874 | 0.039 | 1.000 4.24e-05 | 6144.0
+  origin_p Tr=10 _phi0.33      | 0.0025  | 0.732 / 0.756 | 0.433 / 0.452 | 0.597 / 0.620 | 0.028 | 1.000 5.72e-05 | 2336.0
+  origin_p Tr=10 _phi0.33      | 0.005   | 0.927 / 1.000 | 0.500 / 0.585 | 0.742 / 0.784 | 0.045 | 1.000 6.17e-05 | 1184.0
+  origin_p Tr=10 _phi0.33      | 0.01    | 1.000 / 1.000 | 0.756 / 1.000 | 0.861 / 0.924 | 0.079 | 1.000 6.38e-05 | 608.0
+  origin_p Tr=10 _phi0.33      | 0.02    | 1.000 / 1.000 | 1.000 / 1.000 | 0.962 / 1.020 | 0.108 | 1.000 7.36e-05 | 320.0
+  origin_p Tr=5 _phi0.40       | 0.0025  | 0.634 / 0.634 | 0.615 / 0.615 | 0.545 / 0.560 | 0.023 | 1.000 5.05e-05 | 2336.0
+  origin_p Tr=10 _phi0.40      | 0.0005  | 0.366 / 0.390 | 0.200 / 0.188 | 0.299 / 0.305 | 0.010 | 1.000 4.86e-05 | 12288.0
+  origin_p Tr=10 _phi0.40      | 0.001   | 0.537 / 0.537 | 0.318 / 0.318 | 0.427 / 0.436 | 0.014 | 1.000 4.54e-05 | 6144.0
+  origin_p Tr=10 _phi0.40      | 0.0016  | 0.732 / 0.732 | 0.300 / 0.367 | 0.527 / 0.544 | 0.021 | 1.000 4.77e-05 | 3840.0
+  origin_p Tr=10 _phi0.40      | 0.0025  | 0.805 / 0.829 | 0.394 / 0.382 | 0.625 / 0.649 | 0.028 | 1.000 5.54e-05 | 2336.0
+  origin_p Tr=10 _phi0.40      | 0.005   | 1.000 / 1.000 | 0.488 / 0.634 | 0.769 / 0.810 | 0.046 | 1.000 6.04e-05 | 1184.0
+  origin_p Tr=10 _phi0.40      | 0.01    | 1.000 / 1.000 | 0.756 / 1.000 | 0.880 / 0.942 | 0.079 | 1.000 6.44e-05 | 608.0
+  origin_p Tr=10 _phi0.40      | 0.02    | 1.000 / 1.000 | 1.000 / 1.000 | 0.972 / 1.028 | 0.106 | 1.000 7.35e-05 | 320.0
+  origin_p Tr=15 _phi0.40      | 0.001   | 0.927 / 0.951 | 0.395 / 0.487 | 0.693 / 0.714 | 0.033 | 1.000 5.47e-05 | 6144.0
+  origin_p Tr=20 _phi0.40      | 0.0005  | 0.415 / 0.415 | 0.471 / 0.471 | 0.372 / 0.386 | 0.017 | 1.000 4.78e-05 | 12288.0
+  origin_p Tr=10 _phi0.47      | 0.0025  | 0.878 / 0.878 | 0.389 / 0.417 | 0.642 / 0.670 | 0.031 | 1.000 5.37e-05 | 2336.0
+  origin_p Tr=10 _phi0.47      | 0.005   | 1.000 / 1.000 | 0.512 / 0.659 | 0.785 / 0.827 | 0.047 | 1.000 6.22e-05 | 1184.0
+  origin_p Tr=10 _phi0.47      | 0.01    | 1.000 / 1.000 | 0.780 / 1.000 | 0.891 / 0.954 | 0.079 | 1.000 6.43e-05 | 608.0
+  origin_p Tr=10 _phi0.47      | 0.02    | 1.000 / 1.000 | 1.000 / 1.000 | 0.978 / 1.032 | 0.107 | 1.000 7.35e-05 | 320.0
+  qline static Tr=300 dE=0.3 hf=0.1 | 0.005   | 0.585 / 0.512 | 0.750 / 0.810 | 0.557 / 0.482 | 0.078 | 1.000 3.35e-05 | 1216.0
+  qline static Tr=300 dE=0.3 hf=0.1 | 0.01    | 0.683 / 0.610 | 0.929 / 0.720 | 0.669 / 0.556 | 0.113 | 1.000 4.13e-05 | 640.0
+  qline static Tr=300 dE=0.3   | 0.005   | 0.220 / 0.220 | 0.889 / 0.778 | 0.195 / 0.194 | 0.005 | 1.000 2.42e-05 | 1216.0
+  qline static Tr=300 dE=0.3   | 0.01    | 0.244 / 0.244 | 0.900 / 0.900 | 0.240 / 0.239 | 0.006 | 1.000 2.65e-05 | 640.0
+  qline static Tr=300 dE=0.3 _W00.25 | 0.005   | 0.220 / 0.220 | 0.889 / 0.778 | 0.195 / 0.194 | 0.005 | 1.000 2.51e-05 | 1216.0
+  qline static Tr=300 dE=0.3 _phi0.15 | 0.005   | 0.205 / 0.205 | 0.625 / 0.500 | 0.186 / 0.187 | 0.004 | 1.000 2.35e-05 | 1216.0
+  qline static Tr=300 dE=0.3 _phi0.45 | 0.005   | 0.195 / 0.195 | 0.625 / 0.625 | 0.148 / 0.148 | 0.004 | 1.000 2.05e-05 | 1216.0
+  qline static Tr=300 dE=0.3 _phi0.75 | 0.005   | 0.195 / 0.195 | 0.750 / 0.750 | 0.164 / 0.164 | 0.003 | 1.000 1.89e-05 | 1216.0
+  qline static Tr=300 dE=0.3 _phi1.0 | 0.005   | 0.158 / 0.158 | 0.667 / 0.667 | 0.141 / 0.141 | 0.004 | 1.000 2.02e-05 | 1216.0
+  qline static Tr=300 dE=3.0   | 0.005   | 0.195 / 0.171 | 0.000 / 0.000 | 0.130 / 0.122 | 0.142 | 1.000 1.15e-05 | 1856.0
+  qline static Tr=300 dE=3.0   | 0.01    | 0.268 / 0.268 | 0.000 / 0.000 | 0.184 / 0.171 | 0.189 | 1.000 3.08e-05 | 960.0
+  qline static Tr=300 dE=3.0 _W00.25 | 0.005   | 0.195 / 0.171 | 0.000 / 0.000 | 0.138 / 0.122 | 0.188 | 1.000 1.24e-05 | 1856.0
+  qline static Tr=300 dE=3.0 _W01.0 | 0.005   | 0.171 / 0.171 | 0.000 / 0.000 | 0.125 / 0.122 | 0.106 | 1.000 6.61e-06 | 1856.0
+  qline static Tr=300 dE=3.0 _phi0.15 | 0.005   | 0.244 / 0.195 | 0.200 / 0.000 | 0.187 / 0.135 | 0.158 | 1.000 1.49e-05 | 1856.0
+  qline static Tr=300 dE=3.0 _phi0.45 | 0.005   | 0.122 / 0.122 | 0.600 / 0.600 | 0.135 / 0.104 | 0.030 | 1.000 8.19e-06 | 1824.0
+  qline static Tr=300 dE=3.0 _phi0.75 | 0.005   | 0.293 / 0.268 | 0.667 / 0.727 | 0.279 / 0.261 | 0.054 | 1.000 2.30e-05 | 1856.0
+  qline static Tr=300 dE=3.0 _phi1.0 | 0.005   | 0.293 / 0.146 | 0.583 / 0.667 | 0.251 / 0.136 | 0.083 | 1.000 2.49e-05 | 1856.0
+
+hbar scaling  ln f_unc = c + slope ln hbar   (prediction: slope = alpha/2 from runs_v3)
+  origin_p Tr=10               f_unc_q    slope=0.312  (alpha/2 ref 0.480, n=2)
+  origin_p Tr=10 _dthalf       f_unc_q    slope=0.207  (alpha/2 ref 0.480, n=2)
+  origin_p Tr=10 _dthalf       f_unc_twa  slope=0.244  (alpha/2 ref 0.480, n=2)
+  origin_p Tr=10 _phi0.05      f_unc_q    slope=0.200  (alpha/2 ref 0.480, n=3)
+  origin_p Tr=10 _phi0.05      f_unc_twa  slope=0.163  (alpha/2 ref 0.480, n=2)
+  origin_p Tr=10 _phi0.12      f_unc_q    slope=0.113  (alpha/2 ref 0.480, n=5)
+  origin_p Tr=10 _phi0.12      f_unc_twa  slope=0.127  (alpha/2 ref 0.480, n=5)
+  origin_p Tr=10 _phi0.19      f_unc_q    slope=0.163  (alpha/2 ref 0.480, n=2)
+  origin_p Tr=10 _phi0.19      f_unc_twa  slope=0.263  (alpha/2 ref 0.480, n=2)
+  origin_p Tr=10 _phi0.26      f_unc_q    slope=0.344  (alpha/2 ref 0.480, n=2)
+  origin_p Tr=10 _phi0.26      f_unc_twa  slope=0.455  (alpha/2 ref 0.480, n=2)
+  origin_p Tr=10 _phi0.3       f_unc_q    slope=0.375  (alpha/2 ref 0.480, n=3)
+  origin_p Tr=10 _phi0.3       f_unc_twa  slope=0.324  (alpha/2 ref 0.480, n=3)
+  origin_p Tr=30 _phi0.3       f_unc_q    slope=0.156  (alpha/2 ref 0.405, n=2)
+  origin_p Tr=30 _phi0.3       f_unc_twa  slope=0.156  (alpha/2 ref 0.405, n=2)
+  origin_p Tr=10 _phi0.33      f_unc_q    slope=0.341  (alpha/2 ref 0.480, n=2)
+  origin_p Tr=10 _phi0.40      f_unc_q    slope=0.510  (alpha/2 ref 0.480, n=4)
+  origin_p Tr=10 _phi0.40      f_unc_twa  slope=0.487  (alpha/2 ref 0.480, n=4)
+  qline static Tr=300 dE=0.3 hf=0.1 f_unc_q    slope=0.222  (alpha/2 ref nan, n=2)
+  qline static Tr=300 dE=0.3 hf=0.1 f_unc_twa  slope=0.252  (alpha/2 ref nan, n=2)
+  qline static Tr=300 dE=0.3   f_unc_q    slope=0.152  (alpha/2 ref nan, n=2)
+  qline static Tr=300 dE=0.3   f_unc_twa  slope=0.152  (alpha/2 ref nan, n=2)
+  qline static Tr=300 dE=3.0   f_unc_q    slope=0.459  (alpha/2 ref nan, n=2)
+  qline static Tr=300 dE=3.0   f_unc_twa  slope=0.652  (alpha/2 ref nan, n=2)
+quantum Wada signature: f_allK should approach the classical Wada measure as hbar -> 0;
+  ramped origin family W_verified (runs_v3): Tr10: 0.28, Tr30: 0.686, Tr50: 0.961, Tr100: 0.987, Tr150: 0.986, Tr200: 0.988, Tr300: 0.985
+  static q-plane: dE=0.3 W_v 0.995, dE=3 W_v 0.578; dE=0.3 with hf=0.1 W_v 0.758
+
+VACUUM  hbar T_ramp hx | P_q | P_TWA | p_lowest q / TWA | mu_dec q / TWA | resolved left | N
+  0.005   100    0       | 0.3333;0.3333;0.3333 | 0.3334;0.3241;0.3425 | 0.333 / 0.333 | -0.021 / -0.066 | 1.000 9.99e-05 | 1184.0
+  0.005   100    -0.01   | 0.0348;0.9304;0.0348 | 0.0949;0.8137;0.0914 | 0.930 / 0.814 | -0.100 / -0.111 | 1.000 9.19e-05 | 1184.0
+  0.001   100    0       | 0.3333;0.3333;0.3333 | 0.3140;0.3490;0.3370 | 0.333 / 0.314 | +0.084 / +0.064 | 1.000 9.91e-05 | 6144.0
+  0.001   100    -0.005  | 0.0100;0.9799;0.0100 | 0.0460;0.9200;0.0340 | 0.980 / 0.920 | -0.008 / -0.004 | 1.000 9.09e-05 | 6144.0
+  0.001   100    -0.01   | 0.0000;0.9999;0.0000 | 0.0020;0.9945;0.0035 | 1.000 / 0.995 | -0.070 / -0.067 | 1.000 8.14e-05 | 6144.0
+  0.001   100    -0.02   | 0.0000;0.9999;0.0000 | 0.0000;1.0000;0.0000 | 1.000 / 1.000 | -0.193 / -0.191 | 1.000 8.22e-05 | 6144.0
+  0.0025  10     0       | 0.3333;0.3333;0.3333 | 0.3307;0.3390;0.3302 | 0.333 / 0.331 | +0.500 / +0.500 | 1.000 8.74e-05 | 2336.0
+  0.0025  10     -0.005  | 0.2223;0.5552;0.2223 | 0.2274;0.5355;0.2371 | 0.555 / 0.535 | +0.500 / +0.500 | 1.000 8.87e-05 | 2336.0
+  0.0025  10     -0.01   | 0.1168;0.7663;0.1168 | 0.1254;0.7380;0.1366 | 0.766 / 0.738 | +0.500 / +0.500 | 1.000 8.77e-05 | 2336.0
+  0.0025  10     -0.02   | 0.0143;0.9714;0.0143 | 0.0170;0.9604;0.0226 | 0.971 / 0.960 | +0.482 / +0.480 | 1.000 9.03e-05 | 2336.0
+  0.0025  100    0       | 0.3333;0.3333;0.3333 | 0.3334;0.3332;0.3334 | 0.333 / 0.333 | +0.030 / -0.002 | 1.000 8.29e-05 | 2336.0
+  0.0025  100    -0.005  | 0.0753;0.8494;0.0753 | 0.1270;0.7494;0.1236 | 0.849 / 0.749 | -0.014 / -0.028 | 1.000 8.77e-05 | 2336.0
+  0.0025  100    -0.01   | 0.0044;0.9910;0.0044 | 0.0348;0.9310;0.0343 | 0.991 / 0.931 | -0.082 / -0.079 | 1.000 9.56e-05 | 2336.0
+  0.0025  100    -0.02   | 0.0000;0.9999;0.0000 | 0.0011;0.9979;0.0010 | 1.000 / 0.998 | -0.189 / -0.190 | 1.000 9.77e-05 | 2336.0
+  0.0025  30     0       | 0.3333;0.3333;0.3333 | 0.3319;0.3205;0.3476 | 0.333 / 0.332 | +0.277 / +0.247 | 1.000 8.20e-05 | 2336.0
+  0.0025  30     -0.005  | 0.1755;0.6488;0.1755 | 0.2011;0.5945;0.2044 | 0.649 / 0.595 | +0.254 / +0.230 | 1.000 8.72e-05 | 2336.0
+  0.0025  30     -0.01   | 0.0568;0.8863;0.0568 | 0.0843;0.8286;0.0871 | 0.886 / 0.829 | +0.187 / +0.181 | 1.000 8.57e-05 | 2336.0
+  0.0025  30     -0.02   | 0.0009;0.9981;0.0009 | 0.0066;0.9866;0.0067 | 0.998 / 0.987 | +0.026 / +0.029 | 1.000 8.86e-05 | 2336.0
+  0.0025  300    0       | 0.3333;0.3333;0.3333 | 0.3286;0.3339;0.3375 | 0.333 / 0.329 | -0.077 / -0.109 | 1.000 9.64e-05 | 2336.0
+  0.0025  300    -0.005  | 0.0266;0.9467;0.0266 | 0.0890;0.8269;0.0841 | 0.947 / 0.827 | -0.127 / -0.137 | 1.000 9.34e-05 | 2336.0
+  0.0025  300    -0.01   | 0.0001;0.9996;0.0001 | 0.0131;0.9695;0.0174 | 1.000 / 0.970 | -0.190 / -0.190 | 1.000 9.29e-05 | 2336.0
+  0.0025  300    -0.02   | 0.0000;0.9999;0.0000 | 0.0001;0.9995;0.0004 | 1.000 / 1.000 | -0.281 / -0.282 | 1.000 8.35e-05 | 2336.0
+  0.005   10     0       | 0.3333;0.3333;0.3333 | 0.3317;0.3402;0.3280 | 0.333 / 0.332 | +0.500 / +0.500 | 1.000 9.36e-05 | 1184.0
+  0.005   10     -0.005  | 0.2546;0.4908;0.2546 | 0.2637;0.4730;0.2632 | 0.491 / 0.473 | +0.500 / +0.500 | 1.000 9.99e-05 | 1184.0
+  0.005   10     -0.01   | 0.1727;0.6545;0.1727 | 0.1874;0.6176;0.1950 | 0.655 / 0.618 | +0.500 / +0.500 | 1.000 9.87e-05 | 1184.0
+  0.005   10     -0.02   | 0.0528;0.8944;0.0528 | 0.0660;0.8586;0.0754 | 0.894 / 0.859 | +0.488 / +0.480 | 1.000 7.96e-05 | 1184.0
+  0.005   100    0       | 0.3333;0.3333;0.3333 | 0.3334;0.3241;0.3425 | 0.333 / 0.333 | -0.021 / -0.066 | 1.000 9.63e-05 | 1184.0
+  0.005   100    -0.005  | 0.1519;0.6961;0.1519 | 0.1899;0.6140;0.1961 | 0.696 / 0.614 | -0.042 / -0.076 | 1.000 9.18e-05 | 1184.0
+  0.005   100    -0.01   | 0.0348;0.9304;0.0348 | 0.0949;0.8137;0.0914 | 0.930 / 0.814 | -0.100 / -0.111 | 1.000 8.70e-05 | 1184.0
+  0.005   100    -0.02   | 0.0003;0.9993;0.0003 | 0.0146;0.9706;0.0147 | 0.999 / 0.971 | -0.191 / -0.194 | 1.000 8.82e-05 | 1184.0
+  0.005   30     0       | 0.3333;0.3333;0.3333 | 0.3342;0.3239;0.3419 | 0.333 / 0.334 | +0.218 / +0.175 | 1.000 8.07e-05 | 1184.0
+  0.005   30     -0.005  | 0.2243;0.5514;0.2243 | 0.2431;0.5068;0.2501 | 0.551 / 0.507 | +0.206 / +0.167 | 1.000 8.30e-05 | 1184.0
+  0.005   30     -0.01   | 0.1183;0.7633;0.1183 | 0.1469;0.7010;0.1521 | 0.763 / 0.701 | +0.165 / +0.139 | 1.000 8.98e-05 | 1184.0
+  0.005   30     -0.02   | 0.0116;0.9767;0.0116 | 0.0411;0.9216;0.0372 | 0.977 / 0.922 | +0.024 / +0.029 | 1.000 7.85e-05 | 1184.0
+  0.005   300    0       | 0.3333;0.3333;0.3333 | 0.3295;0.3362;0.3342 | 0.333 / 0.330 | -0.128 / -0.170 | 1.000 9.38e-05 | 1184.0
+  0.005   300    -0.005  | 0.0911;0.8176;0.0911 | 0.1511;0.7067;0.1421 | 0.818 / 0.707 | -0.155 / -0.185 | 1.000 9.76e-05 | 1184.0
+  0.005   300    -0.01   | 0.0066;0.9867;0.0066 | 0.0478;0.9054;0.0469 | 0.987 / 0.905 | -0.208 / -0.217 | 1.000 9.34e-05 | 1184.0
+  0.005   300    -0.02   | 0.0000;0.9998;0.0000 | 0.0031;0.9929;0.0040 | 1.000 / 0.993 | -0.294 / -0.291 | 1.000 9.86e-05 | 1184.0
+  0.01    10     0       | 0.3333;0.3333;0.3333 | 0.3326;0.3386;0.3287 | 0.333 / 0.333 | +0.500 / +0.500 | 1.000 9.84e-05 | 608.0
+  0.01    10     -0.005  | 0.2782;0.4435;0.2782 | 0.2890;0.4251;0.2859 | 0.444 / 0.425 | +0.500 / +0.500 | 1.000 8.79e-05 | 608.0
+  0.01    10     -0.01   | 0.2190;0.5618;0.2190 | 0.2359;0.5269;0.2372 | 0.562 / 0.527 | +0.500 / +0.500 | 1.000 9.41e-05 | 608.0
+  0.01    10     -0.02   | 0.1109;0.7781;0.1109 | 0.1333;0.7249;0.1419 | 0.778 / 0.725 | +0.483 / +0.445 | 1.000 8.31e-05 | 608.0
+  0.01    100    0       | 0.3333;0.3333;0.3333 | 0.3346;0.3339;0.3315 | 0.333 / 0.335 | -0.082 / -0.144 | 1.000 9.36e-05 | 608.0
+  0.01    100    -0.005  | 0.2082;0.5835;0.2082 | 0.2435;0.5128;0.2437 | 0.584 / 0.513 | -0.093 / -0.151 | 1.000 9.19e-05 | 608.0
+  0.01    100    -0.01   | 0.0962;0.8075;0.0962 | 0.1605;0.6859;0.1536 | 0.808 / 0.686 | -0.127 / -0.167 | 1.000 8.84e-05 | 608.0
+  0.01    100    -0.02   | 0.0087;0.9825;0.0087 | 0.0554;0.8874;0.0573 | 0.983 / 0.887 | -0.204 / -0.216 | 1.000 9.15e-05 | 608.0
+  0.01    30     0       | 0.3333;0.3333;0.3333 | 0.3315;0.3309;0.3376 | 0.333 / 0.332 | +0.152 / +0.091 | 1.000 8.95e-05 | 608.0
+  0.01    30     -0.005  | 0.2563;0.4872;0.2563 | 0.2647;0.4536;0.2816 | 0.487 / 0.454 | +0.145 / +0.084 | 1.000 7.82e-05 | 608.0
+  0.01    30     -0.01   | 0.1742;0.6515;0.1742 | 0.2094;0.5779;0.2127 | 0.652 / 0.578 | +0.121 / +0.070 | 1.000 8.92e-05 | 608.0
+  0.01    30     -0.02   | 0.0500;0.8999;0.0500 | 0.1014;0.7939;0.1047 | 0.900 / 0.794 | +0.020 / +0.007 | 1.000 9.25e-05 | 608.0
+  0.01    300    0       | 0.3333;0.3333;0.3333 | 0.3277;0.3372;0.3350 | 0.333 / 0.328 | -0.190 / -0.246 | 1.000 9.77e-05 | 608.0
+  0.01    300    -0.005  | 0.1653;0.6694;0.1653 | 0.2079;0.5926;0.1995 | 0.669 / 0.593 | -0.203 / -0.252 | 1.000 9.93e-05 | 608.0
+  0.01    300    -0.01   | 0.0470;0.9060;0.0470 | 0.1065;0.7792;0.1143 | 0.906 / 0.779 | -0.238 / -0.269 | 1.000 9.92e-05 | 608.0
+  0.01    300    -0.02   | 0.0007;0.9984;0.0007 | 0.0253;0.9480;0.0267 | 0.999 / 0.948 | -0.313 / -0.323 | 1.000 9.46e-05 | 608.0
+  0.02    30     0       | 0.3333;0.3333;0.3333 | 0.3305;0.3470;0.3225 | 0.333 / 0.331 | +0.077 / -0.014 | 1.000 8.27e-05 | 320.0
+  0.02    30     -0.005  | 0.2785;0.4428;0.2785 | 0.2930;0.4160;0.2910 | 0.443 / 0.416 | +0.073 / -0.017 | 1.000 9.85e-05 | 320.0
+  0.02    30     -0.01   | 0.2179;0.5640;0.2179 | 0.2385;0.5015;0.2600 | 0.564 / 0.501 | +0.059 / -0.025 | 1.000 7.98e-05 | 320.0
+  0.02    30     -0.02   | 0.1079;0.7840;0.1079 | 0.1630;0.6635;0.1735 | 0.784 / 0.663 | -0.003 / -0.050 | 1.000 9.63e-05 | 320.0
+  0.02    100    0       | 0.3333;0.3333;0.3333 | 0.3265;0.3355;0.3380 | 0.333 / 0.327 | -0.152 / -0.236 | 1.000 9.31e-05 | 320.0
+  0.02    100    -0.005  | 0.2515;0.4970;0.2515 | 0.2775;0.4405;0.2820 | 0.497 / 0.441 | -0.157 / -0.239 | 1.000 9.33e-05 | 320.0
+  0.02    100    -0.01   | 0.1692;0.6616;0.1692 | 0.2105;0.5890;0.2005 | 0.662 / 0.589 | -0.172 / -0.250 | 1.000 9.42e-05 | 320.0
+  0.02    100    -0.02   | 0.0494;0.9010;0.0494 | 0.1180;0.7445;0.1375 | 0.901 / 0.745 | -0.230 / -0.272 | 1.000 9.25e-05 | 320.0
+  0.02    300    0       | 0.3333;0.3333;0.3333 | 0.3235;0.3410;0.3355 | 0.333 / 0.324 | -0.260 / -0.332 | 1.000 9.38e-05 | 320.0
+  0.02    300    -0.005  | 0.2220;0.5559;0.2220 | 0.2535;0.4910;0.2555 | 0.556 / 0.491 | -0.266 / -0.336 | 1.000 9.63e-05 | 320.0
+  0.02    300    -0.01   | 0.1180;0.7638;0.1180 | 0.1590;0.6820;0.1590 | 0.764 / 0.682 | -0.284 / -0.345 | 1.000 9.49e-05 | 320.0
+  0.02    300    -0.02   | 0.0146;0.9706;0.0146 | 0.0715;0.8525;0.0760 | 0.971 / 0.853 | -0.338 / -0.374 | 1.000 9.39e-05 | 320.0
+checks: hx = 0 -> P_k = 1/K (quantum exactly by symmetry up to grid; TWA within sampling);
+        resolved_q + left_norm close to 1 (otherwise probability reached the edge absorber).
+classical mu_exit reference (jacobi_n1e4, momentum square L=0.3, not the vacuum): Tr10: +0.345, Tr30: -0.159, Tr100: -0.306, Tr300: -0.388
