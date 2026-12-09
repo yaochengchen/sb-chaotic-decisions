@@ -36,7 +36,7 @@ Some original run notes inside `wada_M0M1\` (`README_*.txt`, `README_night_valid
 
 | File | Purpose | Analysis |
 |---|---|---|
-| `qsb_1d.py` (0.1.1) | Wave equation + TWA on the 1-D radial cut (CPU multiprocessing) | J |
+| `qsb_1d.py` (0.2) | Wave equation + TWA on the 1-D radial cut, with the hard-entry and the matched reference (CPU multiprocessing) | J |
 | `qsb_twa_map.py` (0.1.0) | TWA map over (T_r, ħ, direction), bootstrap over lines, junction exclusion | K |
 | `qsb_pool.py` | Pools several direction lines with bootstrap errors (Tables VII/IX) | K |
 | `qsb_collect.py` | Merges `qsb_summary.csv` of several `qsb_*` folders → `qsb_all*` | K, L |

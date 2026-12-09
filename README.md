@@ -30,7 +30,7 @@ limits).
 │  ├─ runs_wada/ runs_v2/ runs_v3/ runs_v3b/    classical basins, Wada tests, uncertainty exponents
 │  ├─ jacobi_*/ dg_*/ m3_quick/ qtst_eval/ ms_quick/   Jacobi fields, four-state units, bias, multi-spin test
 │  ├─ overnight/                    wave packets and truncated-Wigner ensembles (hard-entry readout)
-│  ├─ qsb_1d/                       one-dimensional control
+│  ├─ qsb_1d/ qsb_1d_matched/       one-dimensional control (hard-entry reference; with the matched reference)
 │  ├─ review_validation/            holdout, capture and channel checks
 │  └─ night_results/                matched quantum delay, transverse-curvature test, holdouts
 └─ references/SB_related_papers.pdf annotated reading guide on simulated bifurcation
@@ -54,7 +54,7 @@ SM = Supplementary Material of the paper.
 | Sec. 5, Table 3, SM S3 | Four-state units of first and second order | `jacobi_K4_P6*`, `jacobi_K4_P4*`, `dg_fine`, `dg_K4P4_Tf400`, `dg_L0` | `jacobi_quick.py`, `decision_geometry.py` |
 | Sec. 6, Table 4 | Bias: slow ramps raise the probability of the deepest well; flux estimate at the saddles | `m3_quick`, `qtst_eval` | `m3_quick.py`, `qtst_eval.py` |
 | Secs. 7.5–7.6, SM S1, Table 5, Fig. 4 | Quantum readout delayed relative to a matched truncated-Wigner reference; transverse-curvature test | `night_results` | `night_*.py`, `qsb_wave.py`, `paper/build_submission_figures.py` |
-| SM S6, Fig. 5(d) | Channel estimate of the delay; one-dimensional control | `review_validation/C_channel`, `qsb_1d`, `overnight/qsb_all3` | `review_channel.py`, `qsb_1d.py` |
+| SM S6, Fig. 5(d) | Channel estimate of the delay; one-dimensional control | `review_validation/C_channel`, `qsb_1d`, `qsb_1d_matched`, `overnight/qsb_all3` | `review_channel.py`, `qsb_1d.py` |
 | Sec. 7.4, SM S8, Tables S4–S6, Fig. 5(a–c), Fig. S2 | Vacuum-noise crossover and entropy collapse; wave packets on Wada basins | `overnight/qsb_line_*`, `qsb_dir_*`, `qsb_lad_*`, `qsb_static_*`, `qsb_all3`, `qsb_pool_*3`, `twa_map2a`, `twa_map2b`, `runs_v3b` | `qsb_wave.py`, `qsb_collect.py`, `qsb_pool.py`, `qsb_twa_map.py`, `make_figures.py --only 5 6` |
 | SM S7, Table S3 | Biased vacuum: probability of the deepest well, quantum against truncated Wigner | `overnight/qsb_vac_*`, `qtst_eval` | `qsb_wave.py`, `qtst_eval.py` |
 | SM S4 | Small Ising instances do not show the single-unit law | `ms_quick` | `ms_quick.py` |

@@ -280,18 +280,21 @@ cd ..\paper ; python build_submission_figures.py                            # re
 **Data**
 - `wada_M0M1\review_validation\C_channel\`: `channel.json`, `channel.csv`, `channel_comparison.png/pdf` (four budgets: HH harmonic, quartic barrier only, quartic barrier + transverse frequency, full central phase volume).
 - `wada_M0M1\qsb_1d\`: `qsb_1d_report.txt`, `qsb_1d_summary.csv`, `qsb_1d.png` (radial cut along the escape direction, ħ = 0.02…5×10⁻⁴ × T_r = 30/100/300, 2×10⁴ TWA trajectories).
+- `wada_M0M1\qsb_1d_matched\`: the same 18 runs with `qsb_1d.py` v0.2 (2026-12-09), which adds the matched reference (the Wigner trajectories are absorbed by the same absorber as the wave; decision at an absorbed probability of one half). Its v0.1 columns are identical to those of `qsb_1d\`. Notes: `wada_M0M1\qsb_1d_matched_results.md`.
 - 2-D delays with the older hard-entry reference (points of Fig. 6(d)): `overnight\qsb_all3\` (VACUUM block, `qsb_fits.json`).
 
 **Run**
 ```
 python review_channel.py --out review_validation/C_channel ; python test_review_validation.py
 python qsb_1d.py --hbar 0.02 0.01 0.005 0.0025 0.001 0.0005 --out qsb_1d
+python qsb_1d.py --hbar 0.02 0.01 0.005 0.0025 0.001 0.0005 --T-ramp 30 100 300 --out qsb_1d_matched   # v0.2: adds the matched reference
 python make_figures.py --only 6     # the Fig. 6(d) values are written in make_figures.py (transcribed from the reports above)
 ```
 
 **Conclusions**
 - The parameter-free channel estimate δμ ≃ 0.099(54γ²ħ)^{2/5} gives the sign and size (0.018–0.059 vs the earlier hard-entry measurements 0.020–0.083, means over T_r = 30–300). Full-landscape continuations give effective exponents 0.4235 (barrier + transverse frequency) and 0.4225 (phase volume); replacing only the quartic barrier lowers it to 0.298. None explains the ramp dependence of β. Numerical errors (angular points doubled: < 1.2×10⁻¹²; Cartesian check 0.044%) are negligible; the discrepancy is in the energy budget itself.
 - The 1-D control has no transverse channel and the delay **reverses sign**, as predicted: at T_r = 300, δμ = −0.062, −0.051, −0.037, −0.026, −0.015, −0.0095 (ħ = 0.02…5×10⁻⁴), against the 1-D estimate −0.061…−0.014. The T_r = 30/100 rows are unusable because the 1-D cut has an extra shallow well on the ridge side where part of the packet stays.
+- With the matched reference the 1-D shift is negative in all 18 runs; at T_r = 300, δμ = −0.064, −0.052, −0.039, −0.028, −0.019, −0.015 (ħ = 0.02…5×10⁻⁴). The sign reversal does not depend on the readout.
 - The 1-D cut is not an exact reduction of the 2-D dynamics; neither the sign reversal nor the budget is by itself a complete causal explanation.
 
 **Version note.** `k4p6_Tr1000_and_1d_results.md` stated at the time that "δμ = 0.61√ħ comes from the transverse zero-point energy at the saddle"; this was downgraded by night_results (matched soft reference, ramp-dependent exponents) to a finite-range description. The paper now only claims a transverse-channel contribution.
