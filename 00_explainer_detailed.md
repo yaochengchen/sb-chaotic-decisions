@@ -32,7 +32,7 @@ Two theoretical tools are used.
 - In short: **"Weyl curvature selects, Ricci curvature times."**
 - The author stresses that every potential system is a geodesic flow after the lift, so the lift itself is not a result; the geometry earns its place through the Jacobi (geodesic-deviation) equation, which turns the curvature met along the way into a *quantitative prediction* of the sensitivity.
 
-**A Hénon–Heiles system with a moving energy ($K=3$, $P=4$).** For $\mu<0$ and small $\lvert z\rvert$, rescaling turns the central region into the (rotated) Hénon–Heiles potential plus a quartic correction that vanishes as $\mu\to0^-$. The barrier, about $\lvert\mu\rvert^3/54\gamma^2$, collapses quickly as the pump rises; equivalently the scaled energy $E_{\mathrm{HH}}(t)=9\gamma^2E(t)/\lvert\mu(t)\rvert^3$ is **swept upward through the escape threshold 1/6**, opening the escape window before $\mu$ crosses zero. Numerically $E_{\mathrm{HH}}=0.1707,\,0.1689,\,0.1678$ at the saddle for $\mu=-0.035,-0.020,-0.010$, approaching $1/6$.
+**A Hénon–Heiles system with a swept energy ($K=3$, $P=4$).** For $\mu<0$ and small $\lvert z\rvert$, rescaling turns the central region into the (rotated) Hénon–Heiles potential plus a quartic correction that vanishes as $\mu\to0^-$. The barrier, about $\lvert\mu\rvert^3/54\gamma^2$, collapses quickly as the pump rises; equivalently the scaled energy $E_{\mathrm{HH}}(t)=9\gamma^2E(t)/\lvert\mu(t)\rvert^3$ is **swept upward through the escape threshold 1/6**, opening the escape window before $\mu$ crosses zero. Numerically $E_{\mathrm{HH}}=0.1707,\,0.1689,\,0.1678$ at the saddle for $\mu=-0.035,-0.020,-0.010$, approaching $1/6$.
 
 ## 3. Main result I — exponential classical sensitivity and its geodesic prediction (Secs. III–VI)
 

@@ -20,6 +20,8 @@ ln(ell) fitted on the T_r <= 300 runs of the same unit (they replace the n = 400
 2026-12-08: axis symbols made unique. The momentum coordinate along a packet line is u (Figs. 5(b), 6(b); it was s,
 which is the Weyl eigenvalue in Fig. 1) and the ratio sqrt(hbar/2)/eps* is zeta (Fig. 6(c); it was x, which is
 Lambda + ln eps in Fig. 3). Only axis labels changed; the npz key "s" of the line files is unchanged.
+2026-12-09: Fig. 1 legends no longer overlap the curves (wider y ranges in panels (b) and (c); the saddle marker
+line of panel (c) stops below the legend). The plotted curves are unchanged.
 
 Printed / file                 data read from disk                                values transcribed from main.tex tables
  Fig. 1 fig1_schematic.pdf     -- (analytic potential and curvature)              --
@@ -144,7 +146,7 @@ def fig1(out, png):
     for m, cc in zip(mus, cm):
         Ur = -0.5 * m * r ** 2 - GAMMA * r ** K_ + KAPPA * r ** P_ / P_
         ax.plot(r, Ur, color=cc, label=rf"$\mu={m:g}$")
-    ax.set_ylim(-1.25, 0.45)
+    ax.set_ylim(-1.8, 0.45)          # room below the deepest curve for the legend
     ax.set_xlim(0, 2)
     ax.axhline(0, color=OI["grey"], lw=0.4)
     ax.set_xlabel(r"$r$ (along $\cos3\theta=-1$)")
@@ -162,10 +164,10 @@ def fig1(out, png):
     ax.plot(r, weyl, color=OI["vermilion"], label=r"Weyl $s$ (any $\mu$)")
     hR45 = 0.5 * P_ * KAPPA * r ** (P_ - 2) + 0.45
     ax.fill_between(r, hR45, weyl, where=weyl > hR45, color=OI["vermilion"], alpha=0.18, lw=0)
-    ax.axvline(rr[0], color=OI["grey"], lw=0.5, ls="-")
+    ax.axvline(rr[0], ymax=0.42, color=OI["grey"], lw=0.5, ls="-")   # stops below the legend
     ax.text(rr[0] + 0.02, -0.55, "saddle", fontsize=6.5, va="bottom", color=OI["grey"])
     ax.set_xlim(0, 1.2)
-    ax.set_ylim(-0.6, 3.1)
+    ax.set_ylim(-0.6, 4.7)           # room above the curves for the legend
     ax.axhline(0, color=OI["grey"], lw=0.4)
     ax.set_xlabel(r"$r$ (along $\cos3\theta=-1$)")
     ax.set_ylabel("curvature", labelpad=1)

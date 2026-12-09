@@ -7,7 +7,10 @@ paper/*Notes.bib
 __pycache__/
 *.pyc
 
-# files of the journal submission
+# manuscript and files of the journal submission (the repository holds code, results and figures)
+paper/main.*
+paper/refs.bib
+paper/supplementary_material.*
 paper/cover_letter.*
 paper/highlights.tex
 paper/CSF_submission.md
